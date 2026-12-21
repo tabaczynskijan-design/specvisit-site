@@ -69,8 +69,8 @@ Welding inspection and supplier acceptance in Poland and Europe
  Poland
  Base. We cover the whole of Poland. Within 150 km of Kraków travel is included in the day rate.
  Experience: steel structures, power plant piping to PED, steel ducts, pipe manifolds and the power sector.
- Launch prices
- Introductory prices for our first year, net, valid until 30 June 2027. Invoiced in EUR or PLN. We confirm scope and price before the job.
+ Prices
+ Net prices. Invoiced in EUR or PLN. We confirm scope and price before the job.
  Document review
  Remote: WPS and WPQR, welder qualifications, material certificates, NDT plan, ITP or final dossier. List of gaps with the clause of the standard within 3 working days.
  €250–450 Inspection day in Poland
@@ -87,7 +87,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  A day at a manufacturer in Poland with an assessment report for the buyer. Abroad at the day rate plus travel.
  from €550 Questions buyers ask
  What does a visit cost?
- An inspection day in Poland is €550–750 net including travel up to 150 km from Kraków; abroad €750–950 per day plus travel. Launch prices, valid until 30 June 2027.
+ An inspection day in Poland is €550–750 net including travel up to 150 km from Kraków; abroad €750–950 per day plus travel.
  Is a same-day return possible?
  Often yes: by car in Poland, Czechia, Slovakia and parts of Germany, by plane where there is a morning flight from Kraków and the factory is close to the airport. We check this before quoting.
  What report do I get?
@@ -1605,8 +1605,8 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Polska
  Baza. Obsługujemy całą Polskę. Do 150 km od Krakowa dojazd jest w cenie dnia.
  Doświadczenie: konstrukcje stalowe, rurociągi elektrociepłowni według PED, kanały stalowe, kolektory rurowe i energetyka.
- Cennik startowy
- Ceny promocyjne na start firmy, netto, ważne do 30 czerwca 2027 r. Fakturujemy w EUR lub PLN. Zakres i cenę potwierdzamy przed zleceniem.
+ Cennik
+ Ceny netto. Fakturujemy w EUR lub PLN. Zakres i cenę potwierdzamy przed zleceniem.
  Przegląd dokumentacji
  Zdalnie: WPS i WPQR, kwalifikacje spawaczy, atesty, plan NDT, ITP lub teczka końcowa. Lista braków z odniesieniem do normy w 3 dni robocze.
  250–450 € Dzień inspekcji w Polsce
@@ -1623,7 +1623,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Dzień u wytwórcy w Polsce z raportem oceny dla kupującego. Za granicą według stawki dziennej plus koszty podróży.
  od 550 € O co pytają kupujący
  Ile kosztuje wizyta?
- Dzień inspekcji w Polsce 550–750 € netto z dojazdem do 150 km od Krakowa, za granicą 750–950 € za dzień plus koszty podróży. Ceny startowe, ważne do 30 czerwca 2027 r.
+ Dzień inspekcji w Polsce 550–750 € netto z dojazdem do 150 km od Krakowa, za granicą 750–950 € za dzień plus koszty podróży.
  Czy da się wrócić tego samego dnia?
  Często tak: samochodem w Polsce, Czechach, na Słowacji i w części Niemiec, samolotem tam, gdzie jest poranny lot z Krakowa, a zakład leży blisko lotniska. Sprawdzamy to przed wyceną.
  Jaki raport dostanę?
