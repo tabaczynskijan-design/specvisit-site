@@ -1,0 +1,73 @@
+# SpecVisit on OVH web hosting
+Options -Indexes
+RedirectMatch 404 /\.git
+DirectoryIndex index.html
+AddDefaultCharset utf-8
+AddType image/webp .webp
+AddType application/xml .xml
+AddType text/plain .txt
+AddType image/svg+xml .svg
+AddType font/woff2 .woff2
+
+RewriteEngine On
+# other SpecVisit domains, if they point to this hosting
+RewriteCond %{HTTP_HOST} specvisit\.pl$ [NC]
+RewriteRule ^(.*)$ https://specvisit.com/pl/ [R=301,L]
+RewriteCond %{HTTP_HOST} specvisit\.de$ [NC]
+RewriteRule ^(.*)$ https://specvisit.com/de/ [R=301,L]
+RewriteCond %{HTTP_HOST} specvisit\.dk$ [NC]
+RewriteRule ^(.*)$ https://specvisit.com/da/ [R=301,L]
+RewriteCond %{HTTP_HOST} specvisit\.nl$ [NC]
+RewriteRule ^(.*)$ https://specvisit.com/nl/ [R=301,L]
+RewriteCond %{HTTP_HOST} specvisit\.(eu|info|net)$ [NC]
+RewriteRule ^(.*)$ https://specvisit.com/ [R=301,L]
+# one address: https and no www (OVH: port 80 means plain http)
+RewriteCond %{SERVER_PORT} ^80$ [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://specvisit.com/$1 [R=301,L]
+# old addresses
+RewriteRule ^industrial-piping-inspection/?$ /en-13480-piping-ndt-pressure-test/ [R=301,L]
+RewriteRule ^pl/inspekcja-rurociagow/?$ /pl/en-13480-rurociagi-ndt-proba/ [R=301,L]
+RewriteRule ^de/rohrleitungspruefung/?$ /de/en-13480-rohrleitungen-zfp-druckpruefung/ [R=301,L]
+RewriteRule ^pressure-vessel-inspection/?$ /en-13445-pressure-vessel-ndt/ [R=301,L]
+RewriteRule ^pl/inspekcja-zbiornikow-cisnieniowych/?$ /pl/en-13445-zbiorniki-cisnieniowe-ndt/ [R=301,L]
+RewriteRule ^de/druckbehaelterpruefung/?$ /de/en-13445-druckbehaelter-zfp/ [R=301,L]
+RewriteRule ^welded-steel-inspection/?$ /en-1090-exc2-exc3-ndt/ [R=301,L]
+RewriteRule ^pl/kontrola-konstrukcji-spawanych/?$ /pl/en-1090-exc2-exc3-ndt/ [R=301,L]
+RewriteRule ^de/pruefung-von-schweisskonstruktionen/?$ /de/en-1090-exc2-exc3-zfp/ [R=301,L]
+RewriteRule ^heavy-fabrication-inspection/?$ /en-1090-exc2-exc3-ndt/ [R=301,L]
+RewriteRule ^pl/kontrola-duzych-konstrukcji/?$ /pl/en-1090-exc2-exc3-ndt/ [R=301,L]
+RewriteRule ^de/pruefung-grosser-stahlbauteile/?$ /de/en-1090-exc2-exc3-zfp/ [R=301,L]
+RewriteRule ^process-skid-inspection/?$ /en-13480-piping-ndt-pressure-test/ [R=301,L]
+RewriteRule ^pl/inspekcja-modulu-procesowego/?$ /pl/en-13480-rurociagi-ndt-proba/ [R=301,L]
+RewriteRule ^de/pruefung-von-prozessmodulen/?$ /de/en-13480-rohrleitungen-zfp-druckpruefung/ [R=301,L]
+RewriteRule ^case-studies/?$ /experience/ [R=301,L]
+RewriteRule ^pl/realizacje/?$ /pl/doswiadczenie/ [R=301,L]
+RewriteRule ^de/referenzen/?$ /de/erfahrung/ [R=301,L]
+RewriteRule ^pre-shipment-tube-inspection/?$ /pre-shipment-inspection-poland/ [R=301,L]
+RewriteRule ^pl/kontrola-rur-przed-wysylka/?$ /pl/kontrola-przed-wysylka/ [R=301,L]
+RewriteRule ^de/versandkontrolle-rohre/?$ /de/versandkontrolle-polen/ [R=301,L]
+RewriteRule ^mechanical-completion-walkdown/?$ /en-13480-piping-ndt-pressure-test/ [R=301,L]
+RewriteRule ^pl/kontrola-po-montazu/?$ /pl/en-13480-rurociagi-ndt-proba/ [R=301,L]
+RewriteRule ^de/montagekontrolle/?$ /de/en-13480-rohrleitungen-zfp-druckpruefung/ [R=301,L]
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 30 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType image/svg+xml "access plus 30 days"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 1 day"
+ExpiresByType application/javascript "access plus 1 day"
+ExpiresByType text/html "access plus 1 hour"
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/plain application/xml image/svg+xml
+</IfModule>

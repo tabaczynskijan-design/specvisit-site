@@ -1,0 +1,3071 @@
+# SpecVisit: full text of the main pages
+
+## One-day supplier inspection, report the same day | SpecVisit
+URL: https://specvisit.com/
+
+Welding inspection and supplier acceptance in Poland and Europe
+ We represent the buyer at the manufacturer’s works. We verify workmanship, production progress and acceptance documents, witness tests and check that the product is ready for shipment. The report states what we checked, which non-conformities we found and which issues need a decision before acceptance. Inspections are carried out by Jan Tabaczyński, International Welding Engineer (IWE).
+ Report on the day of the visit
+ IWE, VT level 2 with PED approval
+ From Kraków: Poland and Europe
+ Inspection day from €550
+ Check availability and visit cost See sample reports What we check on a short visit
+ Production status (expediting)
+ Progress against the schedule, photos, risks to the delivery date. One-off or regular visits on request.
+ Pre-shipment inspection
+ Every item against the packing list, marking, end caps, fixing to the frame. You know what ships and what stays.
+ Cleanliness and protection of pipes before shipment
+ We check the cleanliness of accessible internal surfaces and the protection of pipe and nozzle ends as required by the order, including corrosion inhibitor where specified.
+ Pressure test
+ We witness the test with our own check gauge: pressure, holding time, tightness, record.
+ Skid or module with piping
+ Before acceptance we check that equipment is complete, nozzles are in position and connections match the approved drawing.
+ Remarks on the handover file, from our inspections Document Remark 
+ RT report, weld S23 Film not readable, test to be repeated 
+ RT report, weld S18 Exposure for the wrong pipe diameter 
+ Piping file RT film missing for weld S3.4 
+ 3.1 certificates, 6 items 3 items without stamped heat number 
+ Packing list Two uncontrolled versions, different weights 
+ Remarks from real inspections, without client or project data First check of the documents
+ We compare the list of required documents with the acceptance dossier provided. We point out missing reports, outdated revisions and inconsistent identification.
+ Also
+ Supplier or bidder audit before the order: certificates, welders, equipment, sample documentation
+ ITP witness and hold points, factory acceptance tests (FAT)
+ Welder skill tests and qualification on site
+ Welding inspection to PED, EN 13480, EN 13445, EN 1090 and EN ISO 3834
+ Review of NDT reports and witnessing tests at the laboratory, also with a level 3 inspector
+ How it works
+ 1 You send the details
+ Factory address, order, drawing or ITP, packing list. An e-mail is enough.
+ 2 We confirm date and cost
+ We check travel and whether a same-day return is possible. You know the price before you book.
+ 3 Visit at the supplier
+ Usually 4 to 8 hours on site. Findings are agreed with the supplier and with you as we go.
+ 4 Report with photos
+ On the day: what was checked, what is open and what needs your decision.
+ Work we have done
+ Netherlands, Maasvlakte Offshore monopiles: client representative at the manufacturer.
+ Italy, Bergamo and Trieste Offshore structures to DNV, offshore crane structures at a shipyard.
+ Bulgaria, Varna Inspection of skid fabrication.
+ Romania, Ploiești Site inspection of piping welds.
+ Hungary, Tapolca Inspection of steel structures delivered from China.
+ Poland, Bydgoszcz Power plant piping to PED: welding coordination for a subcontractor.
+ Germany and Norway Boilers and piping, steel bridges: welding quality on the contractor side.
+ Zabrze, Panowice EN 1090 implementation and audits.
+ Slovakia and Romania, Poprad and Bistrița Welding wire complaint, trials of a new welding wire.
+ Experience and photos 
+ Who carries out the inspections
+ Jan Tabaczyński, engineer in foundry and welding engineering, International Welding Engineer (IWE). He has worked on both sides of acceptance: in Germany, Norway and Bydgoszcz for the contractor, with subcontractors to the main contractor; in Italy and the Netherlands for the client, as client representative at the manufacturer.
+ Qualifications
+ Engineer in foundry and welding engineering AGH University of Krakow, Wrocław University of Science and Technology International Welding Engineer (IWE) Gliwice, diploma 2023, no expiry Visual testing VT level 2, EN ISO 9712, multi-sector, with PED approval Valid until May 2028 Visual testing level 2, EN ISO 9712, with PED approval Valid until May 2028 SCC for supervisors Valid until September 2028 VCA for supervisors (VOL) Valid until February 2036 Coverage
+ Based in Kraków. We drive to Germany, Czechia, Slovakia, Austria and Hungary, and fly wherever there is a direct flight from Kraków.
+ Coverage Project locations Base
+ By car
+ Direct flight
+ On request
+ Airport with a flight from Kraków
+ Worked here
+ Place of work
+ Poland
+ Base. We cover the whole of Poland. Within 150 km of Kraków travel is included in the day rate.
+ Experience: steel structures, power plant piping to PED, steel ducts, pipe manifolds and the power sector.
+ Launch prices
+ Introductory prices for our first year, net, valid until 30 June 2027. Invoiced in EUR or PLN. We confirm scope and price before the job.
+ Document review
+ Remote: WPS and WPQR, welder qualifications, material certificates, NDT plan, ITP or final dossier. List of gaps with the clause of the standard within 3 working days.
+ €250–450 Inspection day in Poland
+ Up to 8 hours at the manufacturer, report on the day. Travel up to 150 km from Kraków included, further by distance.
+ €550–750 Inspection abroad
+ Plus travel and accommodation at cost. By car: DE, CZ, SK, AT, HU. By direct flight from Kraków: IT, NL, DK, NO, RO, BG and others.
+ €750–950 / day Pressure test witness
+ Up to 4 hours at a manufacturer in Poland, with our own check gauge. Record with Pt, holding time and result.
+ from €390 Welder tests and qualification
+ Skill test before production or qualification test to EN ISO 9606-1 on site. Specimen testing at the laboratory’s rates.
+ from €150 / welder Order surveillance
+ Inspection plan, document review, up to two visits (start of production and final), progress report, NCR close-out and release for shipment.
+ €1,490–2,490 Supplier audit or bidder verification
+ A day at a manufacturer in Poland with an assessment report for the buyer. Abroad at the day rate plus travel.
+ from €550 Questions buyers ask
+ What does a visit cost?
+ An inspection day in Poland is €550–750 net including travel up to 150 km from Kraków; abroad €750–950 per day plus travel. Launch prices, valid until 30 June 2027.
+ Is a same-day return possible?
+ Often yes: by car in Poland, Czechia, Slovakia and parts of Germany, by plane where there is a morning flight from Kraków and the factory is close to the airport. We check this before quoting.
+ What report do I get?
+ A report in English or Polish with photos: scope, items checked, non-conformities, open points and a recommendation. Sent on the day of the visit.
+ How soon can you go?
+ Usually within a few working days. Send the date and we confirm availability.
+ Do you carry out NDT?
+ Visual testing yes (VT level 2 to EN ISO 9712). RT, UT, MT and PT are done by a laboratory; we check extent and reports and witness tests on request.
+ Standards we work to
+ PED
+ Categories I–IV, modules, approvals EN 13480
+ Piping: NDT 5–100 %, test 1.43 × PS EN 13445
+ Vessels: testing groups 1–4 EN 12952
+ Water-tube boilers: drums, headers, tubes EN 1090
+ Structures: EXC2 10 %, EXC3 20 % EN ISO 3834
+ Quality requirements for welding DNV-OS-C401
+ Offshore: inspection categories NDT reports
+ VT, PT, MT, UT, RT: what a report contains
+
+## How to arrange a supplier inspection in Poland | SpecVisit
+URL: https://specvisit.com/supplier-inspection-poland/
+
+How to arrange an inspection at a supplier in Poland
+ Put the right to inspect in your purchase order and ask for the welding documents first. Then send an inspector when welding starts, before painting and before loading.
+ Ask for a quote Within the marked circle an inspection day costs from €550 including travel.
+ Five steps, in this order
+ Write it into the order. Include access to the workshop, hold points, the documents you want and who pays for a second visit if the goods are not ready. Use the clause below. 
+ Ask for the papers before the visit. You need the drawings, welding procedures (WPS and WPQR), welder certificates, material certificates and the NDT plan. Many problems show up here, before anyone travels. 
+ Pick the date by production stage. Agree that the supplier tells you when the first weld, the painting and the loading will happen. A calendar date alone often means an empty visit. 
+ Let the inspector talk to the shop directly. Decide beforehand who may stop the work and who may release the goods. 
+ Close the open points before the truck leaves. Every finding needs an answer and proof. After loading, you lose your strongest argument. 
+ Inspection clause
+ Paste this into your order Copy The buyer or an inspector named by the buyer may enter the workshop during working hours to check the work, the materials and the records for this order. The supplier gives at least 5 working days’ notice of: (1) the first production welds, (2) the start of painting, (3) loading. Painting and loading start only after written release or after the agreed date has passed without a visit. If the goods are not ready on the notified date, the supplier pays the cost of the repeat visit. The supplier sends the WPS, WPQR, welder certificates, material certificates and NDT plan before the first production weld.
+ Have your lawyer check the clause against your contract terms.
+ When to send the inspector
+ Stage You can still fix Too late for 
+ First welds Procedure, settings, preheating, welder certificates Nothing yet 
+ Before painting Weld defects, missing NDT, dimensions Welds inside closed sections 
+ Before loading Missing parts, marking, packing, papers Defects hidden under paint 
+ With one visit only, go before painting. With two, add the first welds.
+ Who can do it
+ Inspector Good when Watch out for 
+ Large inspection company You need several disciplines, countries or a notified body Ask for the name and certificates of the person who will come 
+ Local welding engineer You want one person from the drawings to the loading One person has one calendar, so book early 
+ Your own engineer Product knowledge matters most Flights and a hotel for a one-day check 
+ The supplier’s own inspector Routine checks between visits They check their own company’s work 
+ What you get in the report
+ Every finding says where it is, what the requirement is and what happens next. This is a made-up example:
+ Item Finding Requirement Next step 
+ Weld 14, drawing 203 Undercut 0.8 mm over 40 mm EN ISO 5817, level B Repair and repeat visual testing before painting 
+ When we are not the right choice
+ You need a notified body to certify the product. We can prepare the file, but only a notified body can issue the certificate.
+ You need X-ray or ultrasonic testing. That takes a laboratory. We check its scope and its reports.
+ You need several inspectors on the same day.
+ Inspections at manufacturers in Poland
+ Visits at the agreed ITP points, report on the day, in English or Polish.
+ Template for this stage: Inspection report 
+ Short answers
+ Will a Polish supplier accept my inspector?
+ Suppliers that export are usually used to it. Put the right to inspect in the order, because without it they may refuse or charge you.
+ Does the inspector have to speak Polish?
+ It helps. Many quality managers speak English, but the welder who can explain a defect often does not.
+ Which regions do you cover?
+ All of Poland. Our base is Kraków, so Silesia is close. Travel to the Baltic coast is quoted separately.
+ Can an inspection be done remotely?
+ The documents, yes. Welds, no. A photo shows only what someone chose to show.
+
+## PED 2014/68/EU: categories, modules, welding requirements | SpecVisit
+URL: https://specvisit.com/ped-pressure-equipment-directive-categories/
+
+Pressure Equipment Directive 2014/68/EU: categories and welding requirements
+ Category I–IV follows from the type of equipment, the fluid group, PS and V or DN (Article 13, Annex II). From category II, welding procedures and welders are approved by a third party; from category III, NDT personnel as well (Annex I, 3.1.2 and 3.1.3).
+ Ask for a quote Check your requirements Vessels, group 1 gases: category limits from Annex II, Table 1.
+ Inspection points
+ 1 Fluid group
+ Group 1 or 2 under Article 13 and the CLP classification; mixtures by their most dangerous component.
+ 2 PS and V or DN
+ Maximum allowable pressure and volume or nominal size from the documentation, not from the quotation.
+ 3 Category and module
+ The right table of Annex II and the module from Article 14; notified body number on the nameplate.
+ 4 Third-party approvals
+ WPQR and welders from category II, NDT personnel from category III (Annex I, 3.1.2 and 3.1.3).
+ 5 Material certificates
+ For main pressure parts in categories II to IV, a 3.1 certificate to EN 10204 (Annex I, 4.3).
+ 6 Test and documents
+ Test pressure, test record, EU declaration of conformity and instructions for use.
+ When equipment falls under the PED (Article 4(1))
+ Equipment and fluid Group 1 fluids Group 2 fluids 
+ Vessel: gas, vapour, liquid with vapour pressure > 0.5 bar V > 1 L and PS·V > 25 bar·L, or PS > 200 bar (table 1) V > 1 L and PS·V > 50 bar·L, or PS > 1000 bar (table 2) 
+ Vessel: liquid with vapour pressure ≤ 0.5 bar V > 1 L and PS·V > 200 bar·L, or PS > 500 bar (table 3) PS > 10 bar and PS·V > 10 000 bar·L, or PS > 1000 bar (table 4) 
+ Piping: gas, vapour, liquid with vapour pressure > 0.5 bar DN > 25 (table 6) DN > 32 and PS·DN > 1000 bar (table 7) 
+ Piping: liquid with vapour pressure ≤ 0.5 bar DN > 25 and PS·DN > 2000 bar (table 8) PS > 10 bar, DN > 200 and PS·DN > 5000 bar (table 9) 
+ Heated equipment, steam or water > 110 °C, V > 2 L table 5 table 5 
+ The PED covers equipment with PS > 0.5 bar. Below the limits in the table, equipment is made to sound engineering practice (Article 4(3)) and carries no CE marking.
+ Group 1 covers dangerous fluids as classified under the CLP Regulation: explosives, flammable gases, oxidising gases, flammable liquids, toxic substances (Article 13(1)(a)). Group 2 covers all others, for example water, steam, nitrogen, air.
+ Conformity assessment modules (Article 14)
+ Category Modules Notified body 
+ I A No 
+ II A2, D1, E1 Yes 
+ III B + D, B + F, B + E, B + C2, H Yes 
+ IV B + D, B + F, G, H1 Yes 
+ Annex I: requirements for manufacturing
+ Point Requirement Categories 
+ 3.1.2 Permanent joining procedures and personnel approved by a third party: a notified body or a recognised third-party organisation (RTPO) II, III, IV 
+ 3.1.3 NDT personnel approved by a third-party organisation recognised by a Member State III, IV 
+ 3.1.4 Heat treatment where manufacturing changes the material properties all 
+ 3.1.5 Traceability of the material of pressure parts from receipt to final test all 
+ 3.2.2 and 7.4 Hydrostatic test: the greater of 1.25 × the maximum loading in service (with PS and TS) and 1.43 × PS all, category I series on a statistical basis 
+ 4.3 Material manufacturer’s document; for main pressure parts a certificate of specific product control (in practice EN 10204 3.1) II, III, IV 
+ What we check at a PED manufacturer
+ The category in the documents: fluid group, PS, V or DN and the right table of Annex II
+ The module and the notified body: number on the nameplate, scope of the certificate
+ WPQRs and welder certificates: who issued them, whether the range covers material, thickness, diameter and position
+ NDT personnel certificates to EN ISO 9712, and RTPO approval for categories III and IV
+ 3.1 certificates of main pressure parts and transfer of heat numbers
+ Heat treatment: procedure, chart, thermocouples
+ Pressure test: calculated Pt, gauges, hold time, report
+ EU declaration of conformity, nameplate and instructions for use
+ Harmonised standards give a presumption of conformity: EN 13480 for piping, EN 13445 for vessels, EN 12952 for water-tube boilers. Quality requirements for welding are in EN ISO 3834 .
+ Independent check of the PED category
+ We determine the category from the fluid group, PS and V or DN using Annex II. A wrong category means the wrong module, missing third-party approvals and the wrong certificates.
+ Template for this stage: ITP, inspection and test plan 
+ Short answers
+ Does the PED category set the extent of NDT?
+ For piping, yes: EN 13480-5, table 8.2-1, changes the extent with the category. For vessels, the testing group and the joint coefficient in EN 13445-5 decide, not the category.
+ Who approves a WPQR in category I?
+ The PED does not require a third party here (Annex I, 3.1.2). EN 13480-4, table 9.3.1-1, requires qualification to EN ISO 15614-1 or 15613 for category I, unless the design specification allows EN ISO 15611 or 15612.
+ What about equipment below the PED limits?
+ Article 4(3): designed and made to sound engineering practice, with instructions for use and manufacturer identification, without CE marking and without an EU declaration of conformity.
+ Is SpecVisit a notified body?
+ No. We work for the buyer as client representative. We check the product and the documents before the notified body sees them and before the product ships.
+ Sources
+ Directive 2014/68/EU (PED), OJ L 189, 27.6.2014 
+ Guidelines related to Directive 2014/68/EU, European Commission
+
+## EN 13480: NDT extent, pressure test, piping documents | SpecVisit
+URL: https://specvisit.com/en-13480-piping-ndt-pressure-test/
+
+Industrial piping to EN 13480: NDT, pressure test, documents
+ EN 13480-5, table 8.2-1: VT on 100 % of welds; RT or UT on 5 % of circumferential welds in categories I and II and 10 % in category III for steel groups 1.1, 1.2 and 8.1. Hydrostatic test: the greater of 1.43 × PS and 1.25 × PS × ftest / f, held for at least 30 minutes.
+ Ask for a quote Check your requirements Inspection points
+ 1 Flange
+ Bolt holes in line, sealing face clean and without arc strikes.
+ 2 Branch
+ No drilling burrs inside, full weld around the saddle.
+ 3 Butt weld
+ Counts towards the NDT percentage. The weld number and the welder’s mark must be readable.
+ 4 Elbow
+ No step between the inner walls, heat number matches the certificate.
+ 5 Root
+ In stainless steel: no dark oxide, purge gas measured with an oxygen meter.
+ 6 End of the line
+ Inside the pressure test boundary, vented, bolts tightened.
+ NDT extent for circumferential welds (table 8.2-1)
+ Material group Category I Category II Category III 
+ 1.1, 1.2, 8.1 (e.g. P235GH, P265GH, 1.4404) RT/UT 5 % RT/UT 5 % RT/UT 10 % 
+ 1.3 to 1.5, 2, 4, 5.1, 5.2, 8.2, 8.3, 9, 10 (e.g. 13CrMo4-5, duplex), wall ≤ 30 mm MT/PT 5 %, RT/UT 10 % MT/PT 5 %, RT/UT 10 % MT/PT 5 %, RT/UT 10 % 
+ as above, wall > 30 mm MT/PT 10 %, RT/UT 10 % MT/PT 10 %, RT/UT 10 % MT/PT 10 %, RT/UT 10 % 
+ 3, 5.3, 5.4, 6, 7 (e.g. P91), wall ≤ 30 mm MT/PT 10 %, RT/UT 25 % MT/PT 25 %, RT/UT 25 % MT/PT 100 %, RT/UT 25 % 
+ as above, wall > 30 mm MT/PT 25 %, RT/UT 25 % MT/PT 25 %, RT/UT 25 % MT/PT 100 %, RT/UT 25 % 
+ EN 13480-5:2017+A1:2019, table 8.2-1. Material groups to CEN ISO/TR 15608. VT always 100 %. Higher values apply with creep or fatigue and with a pneumatic test at 1.1 × PS. Groups 5.3, 5.4 and 6 above 30 mm: additional UT for transverse defects (EN ISO 17640, level C).
+ Branch, fillet and longitudinal welds
+ Weld Requirement Clause 
+ Branch Volumetric testing only for branches > DN 100 and thickness > 15 mm, both criteria. Groups 1.1, 1.2, 8.1: 10 % in cat. III table 8.2-1 
+ Socket and fillet MT/PT: groups 1.1, 1.2, 8.1: 10 % in cat. III; groups 3, 5.3, 5.4, 6, 7: 25 % in cat. I and II, 100 % in cat. III table 8.2-1 
+ Longitudinal, z ≤ 0.7 VT only table 8.3-1 
+ Longitudinal, 0.7 < z ≤ 0.85 VT 100 %, MT/PT 10 %, RT/UT 10 % table 8.3-1 
+ Longitudinal, z > 0.85 VT, MT/PT and RT/UT 100 % each table 8.3-1 
+ Built-up pipe ends 100 % for internal and surface imperfections 7.3.5 
+ How sample welds are selected
+ A batch is one welder and one WPS. Sample welds are random and representative of the batch (8.1.2). 
+ Every welder in the sample. At least one weld examined over its whole length. 
+ A defect in a sample weld. Two more welds from the same batch, same method (8.1.3). 
+ Another defect. Two more again. If one of these fails too, the whole batch is tested. 
+ Repair. Same NDT methods. No more than two repairs in the same area, then the weld is cut out (8.6). 
+ Quality level and NDT personnel
+ Service VT MT/PT RT/UT 
+ Standard C C C 
+ Fatigue B B C 
+ Creep B B B 
+ Levels to EN ISO 5817, EN 13480-5 table 8.4.2-1. UT is done and evaluated by a person certified at least to level 2 of EN ISO 9712. VT needs no EN ISO 9712 certificate, but knowledge of the standards (8.4.3). MT is recommended for ferritic steels, PT for austenitic-ferritic steels.
+ Welding to EN 13480-4
+ Topic Requirement Clause 
+ Welders EN ISO 9606-1, operators EN ISO 14732. In cat. II and III no prolongation under EN ISO 9606-1, 9.3 c) 9.1.1 
+ Coordination and quality Welding coordinator (EN ISO 14731), manufacturer meets EN ISO 3834-3 9.1.2, 5.2.6 
+ WPQR, cat. II and III EN ISO 15614-1 or 15613, approved by an independent organisation: notified body or RTPO table 9.3.1-1 
+ WPQR, cat. I EN ISO 15614-1 or 15613; EN ISO 15611 or 15612 only if the design specification allows table 9.3.1-1 
+ Weld quality Level C to EN ISO 5817; level B for the surface with creep or fatigue 9.2 
+ Preheat Temperature from the WPS for tacking and throughout welding, checked by instrument or crayon 9.11.1 
+ Backing rings Permanent rings not allowed in cat. III; in cat. I and II gap up to 0.4 mm 9.12.2 
+ Temporary attachments Qualified WPS, removed by cutting or grinding, not by hammering, not below the calculated thickness 9.13.2 
+ PWHT, groups 1.1 to 1.3 From 35 mm controlling thickness: 550 to 600 °C, w minutes, at least 60 min table 9.14.1-1 
+ Identification Welder’s symbol next to the weld or a record in the documents 9.15 
+ Pressure test (EN 13480-5, 9.3.2)
+ Pt not less than the greater of 1.25 × PS × ftest / f and 1.43 × PS
+ Raise to about 50 % of Pt, then in steps of about 10 %
+ Hold Pt for at least 30 minutes, then reduce to PS and examine all welds
+ Gauge range about 2 × test pressure, not less than 1.5 × and not more than 4 ×, calibrated
+ A relief valve set at 1.1 × Pt is recommended
+ Austenitic steel: halides in the water up to 50 mg/l
+ Welds exposed, not insulated; a corrosion primer is allowed
+ After a repair the test is repeated
+ Pneumatic test only where a hydrostatic test is harmful or impractical, with extra NDT to table 9.3.3-1
+ Witnessing the test. We attend pressure tests as witness, with our own check gauges. Pt, holding time, gauge numbers and the result of the inspection go into the record.
+ Final documents (table 9.4-1)
+ P&ID and summary of design and operating conditions
+ Drawings, isometrics, supports
+ Parts lists and material certificates (in cat. I at the manufacturer’s decision)
+ Documents for valves and accessories
+ Welding, NDT and heat treatment documents
+ Pressure test report
+ Marking information
+ Declaration of design compliance and declaration of fabrication compliance
+ Operating instructions; for cat. I to III an EU declaration of conformity under the PED
+ NDT and documents for piping
+ Paste this into your order Copy NDT extent to EN 13480-5:2017+A1:2019, table 8.2-1, for the category stated on the isometrics. The buyer or its inspector takes part in selecting the welds for testing. Each NDT report states the weld number, welder’s symbol, date and time of welding and of testing. Final documents to table 9.4-1 are a condition for release for shipment.
+ Pressure test with an inspector present
+ We witness the test with our own check gauge. We check the test boundaries, venting, Pt, holding time and the inspection of welds at PS.
+ Template for this stage: Pressure test report 
+ Short answers
+ Who selects the welds for testing?
+ The manufacturer, at random and representative of each batch (8.1.2). If the contract says so, the selection is agreed with the buyer’s inspector. The inspector checks that the sample covers every welder.
+ How much NDT for category 0?
+ Clause 8.2.1: for category 0 and piping up to 0.5 bar the extent shall ensure weld quality; with volumetric testing at least 2 % is recommended. For cat. I in groups 1.1, 1.2 and 8.1 the contract may accept 2 % where the manufacturer has good experience.
+ EN 13480 or ASME B31.3?
+ For the EU market, PED piping is usually made to EN 13480, the harmonised standard. B31.3 may be used, but then the manufacturer must show compliance with the PED essential requirements itself, for example for tests and certificates.
+ Sources
+ EN 13480-4:2017, Metallic industrial piping, fabrication and installation
+ EN 13480-5:2017+A1:2019, Metallic industrial piping, inspection and testing
+ Directive 2014/68/EU (PED), OJ L 189, 27.6.2014
+
+## EN 13445: testing groups, NDT, tolerances, pressure test | SpecVisit
+URL: https://specvisit.com/en-13445-pressure-vessel-ndt/
+
+Pressure vessels to EN 13445: testing groups, NDT, pressure test
+ The NDT extent follows from the testing group (EN 13445-5, table 6.6.1-1), and the group from the joint coefficient z in the calculation. Groups 1 and 2: z = 1. Group 3: z = 0.85, 25 % or 10 % of governing welds. Group 4: z = 0.7, VT only, with strict limits.
+ Ask for a quote Check your requirements Inspection points
+ 1 Longitudinal weld
+ Governing weld for the joint coefficient z. NDT extent by testing group, 100 % in group 1.
+ 2 Head-to-shell weld
+ Misalignment with a 1 : 4 taper, head shape and thickness after forming.
+ 3 Weld crossing
+ Volumetric testing covers the crossings of longitudinal and circumferential welds.
+ 4 Nozzle
+ Full penetration where the drawing requires it; height, angle and flange bolt holes.
+ 5 Nameplate
+ PS, TS, V, year and serial number; from category II the notified body number. Characters at least 5 mm.
+ 6 Support
+ Weld to the pressure shell: qualified WPS and a welder with the right range.
+ Testing groups (table 6.6.1-1)
+ Group Materials z NDT of governing welds Limits from testing 
+ 1a 1 to 10 1 100 % none 
+ 1b 1.1, 1.2, 8.1 1 100 % none 
+ 2a 8.2, 9.1, 9.2, 9.3, 10 1 100 %, 10 % after experience 30 mm (9.1, 9.2), 16 mm (9.3, 8.2, 10); fully mechanised welding 
+ 2b 1.1, 1.2, 8.1 1 100 %, 10 % after experience 50 mm (1.1, 8.1), 35 mm (1.2); fully mechanised welding 
+ 3a 8.2, 9.1, 9.2, 10 0.85 25 % 30 mm (9.1, 9.2), 16 mm (8.2, 10) 
+ 3b 1.1, 1.2, 8.1 0.85 10 % 50 mm (1.1, 8.1), 30 mm (1.2) 
+ 4 1.1, 8.1 0.7 0 %, VT only 16 mm; −10 to +300 °C (1.1), −105 to +300 °C (8.1) 
+ EN 13445-5:2021+A1:2024. VT 100 % in all groups. The percentage applies to the welds of each vessel. NDT of other welds: table 6.6.2-1. In the creep range only groups 1c and 3c (Annex F).
+ Group 4 only for group 2 fluids, PS ≤ 20 bar, PS·V ≤ 20 000 bar·L above 100 °C or ≤ 50 000 bar·L up to 100 °C, fewer than 500 full pressure cycles, single-compartment vessel of one material group. It needs a higher test pressure.
+ Experience for group 2 (6.6.1.2.4): 25 consecutive vessels or 50 m of governing welds for groups 1.1, 1.2 and 8.1; 50 vessels or 100 m for others. A weld repair during the demonstration means starting again.
+ We first compare z in the calculation with the testing group on the drawing. A calculation with z = 1 and testing as in group 3 means the wall is too thin for the testing done.
+ Work out the NDT extent for your vessel 
+ Tolerances (EN 13445-4, clause 6)
+ Dimension Tolerance Clause 
+ Mean external diameter from circumference ± 1.5 % 6.4.1 
+ Out-of-roundness O = 2 (Dmax − Dmin) / (Dmax + Dmin) 1.5 % for e/D < 0.01; 1.0 % for e/D ≥ 0.01 6.4.2 
+ Deviation from the shell axis 0.5 % of the length 6.4.3 
+ Surface misalignment at the weld taper of 1 in 4 across the weld width 6.3.1 
+ Welding (EN 13445-4)
+ Topic Requirement Clause 
+ Welding quality EN ISO 3834-3 as a minimum, coordination to EN ISO 14731 4.1 
+ Welders EN ISO 9606-1, operators EN ISO 14732; cat. II to IV: the examiner is a competent third party 8.4 
+ Production test plates for governing shell longitudinal and circumferential welds; specimens depend on material group and thickness, e.g. 1.1 and 1.2 at 12 to 35 mm: 3 weld impact specimens and a macro 9.1, table 9.3-1 
+ PWHT to table 11.1-1 11 
+ Pressure test (EN 13445-5, 10.2.3)
+ Groups 1 to 3: Pt is the greater of 1.25 × Pd × fa / fTd and 1.43 × PS, measured at the highest point of the chamber
+ Hold for at least 30 minutes
+ Criteria: no general plastic yielding and no leaks
+ Gauges calibrated at least once a year, range 1.5 × to 4 × the test pressure
+ Group 4: higher pressure to the formulae in 10.2.3.3.2
+ Report: vessel, inspector, Pt, medium and temperature, hold time, gauges, conclusions (10.2.3.10)
+ Witnessing the test. We attend pressure tests as witness, with our own check gauges. Pt, holding time, gauge numbers and the result of the inspection go into the record.
+ Marking (EN 13445-5, clause 11)
+ Nameplate at least 1 mm thick, characters at least 5 mm, pressure in bar. No direct stamping on plates thinner than 6 mm or quenched and tempered steel thinner than 12 mm.
+ What to ask for
+ Drawing with testing group and joint coefficient z
+ Strength calculation and design assessment where the module requires it
+ 3.1 certificates for main pressure parts
+ WPS, WPQR and welder qualifications
+ NDT reports with a weld map
+ Production test plate reports
+ PWHT chart
+ Pressure test report and a photo of the nameplate
+ EU declaration of conformity and instructions
+ NDT and documents for vessels
+ Paste this into your order Copy The vessel is made to EN 13445 in the testing group shown on the drawing, consistent with the joint coefficient used in the calculation. NDT to EN 13445-5, tables 6.6.1-1 and 6.6.2-1. Reports on production test plates, NDT, PWHT and the pressure test are a condition for release for shipment.
+ Water-tube boilers: EN 12952 .
+ NDT reports against the weld map
+ Every report is checked against the weld map and the testing group on the drawing: extent, method, acceptance criteria, weld crossings, operator certificate.
+ Template for this stage: ITP, inspection and test plan 
+ Short answers
+ Does the PED category set the NDT for a vessel?
+ Not directly. The testing group and joint coefficient do. The category sets the module and the role of the notified body, see PED .
+ Who may test vessels in categories III and IV?
+ NDT personnel certified to EN ISO 9712 and approved by a third-party organisation recognised by a Member State (PED Annex I, 3.1.3).
+ Is group 4 the cheap option?
+ Only for small, simple vessels with group 2 fluid: up to 16 mm, PS ≤ 20 bar, with PS·V and cycle limits. No RT or UT, but a higher test pressure and a thicker wall (z = 0.7).
+ Sources
+ EN 13445-4:2021, Unfired pressure vessels, fabrication
+ EN 13445-5:2021+A1:2024, Inspection and testing
+ Directive 2014/68/EU (PED), OJ L 189, 27.6.2014
+
+## EN 12952: water-tube boilers, NDT extent and pressure test | SpecVisit
+URL: https://specvisit.com/en-12952-water-tube-boilers/
+
+Water-tube boilers to EN 12952: NDT and pressure test
+ EN 12952-6 requires visual testing of all welds and sets NDT separately for drums, headers and tubes. Circumferential tube welds over 25 mm thick or over 142 mm in diameter are tested 100 %, for steel groups 1 and 8 10 %.
+ Ask for a quote Check your requirements Inspection points
+ 1 Drum: longitudinal and circumferential welds
+ 100 % MT and 100 % RT or UT (Table 9.1-1).
+ 2 Downcomer nozzle on the drum
+ Full penetration: e ≥ 25 mm 100 % MT and UT; 15 ≤ e < 25 mm 100 % MT and 10 % UT; do < 142 mm no volumetric testing.
+ 3 Downcomer circumferential weld
+ e > 25 mm or do > 142 mm: 100 %, groups 1 and 8: 10 %. Others: 10 % RT or UT.
+ 4 Membrane wall
+ Fin-to-tube welds: 100 % VT. Circumferential welds of wall tubes: 10 % sample covering every welder.
+ 5 Tube stubs on the header
+ e ≥ 25 mm: 100 % surface and volumetric testing; 15 ≤ e < 25 mm: 10 %.
+ 6 Bottom header and test
+ Longitudinal and circumferential welds: 100 % RT or UT. Assembly test: the higher of 1.43 × PS and 1.25 × PS × Rp0.2 at 20 °C / Rp0.2 at t.
+ Extent of NDT (EN 12952-6, tables 9.1-1 to 9.1-3)
+ Weld Surface testing Volumetric testing 
+ Drum: longitudinal and circumferential 100 % MT 100 % RT or UT 
+ Drum: full-penetration nozzles, e ≥ 25 mm 100 % 100 % UT 
+ Drum: nozzles, 15 ≤ e < 25 mm 100 % 10 % UT 
+ Header: longitudinal and circumferential 100 %; groups 1 and 8 up to 25 mm: 10 % of circumferential 100 % RT or UT 
+ Header: nozzles, e ≥ 25 mm 100 % 100 % 
+ Header: nozzles, 15 ≤ e < 25 mm 10 % 10 % 
+ Tube: circumferential, e > 25 mm or do > 142 mm 100 %, groups 1 and 8: 10 % 100 %, groups 1 and 8: 10 % 
+ Tube: other circumferential – 10 % RT or UT 
+ Load-carrying / other attachments 100 % / 10 % – 
+ Fin-to-tube welds, membrane walls VT 100 % only – 
+ EN 12952-6:2011. The surface method is MT; PT only where the standard allows it, for example with poor access. Nozzles on drums and headers with do < 142 mm need no volumetric testing. For steel groups 4 and 6, certain welds may be tested by UT only.
+ The 10 % sample and its extension
+ The sample covers every welder. At least 10 % of each welder’s welds to the same WPS on the component (9.1.1). 
+ A rejected weld: two more. For each rejected weld, two more welds of the same type are tested (9.1.5). 
+ Repair. After repair, the same PWHT as the original weld and the same NDT again. 
+ When to test. For steel groups 1.1 and 1.2, NDT before or after PWHT. For the others after PWHT, except circumferential tube welds in groups 5.1 and 5.2 below 120 mm diameter and 13 mm thickness.
+ Production test plates for drums (EN 12952-6, clause 8)
+ One test plate per welding procedure qualification, per drum and per header, for longitudinal welds. For circumferential welds, an extra plate only if the procedure differs from the longitudinal seam: then one per procedure per year.
+ Pressure test (EN 12952-3, 5.7.4.3)
+ pt is the greater of 1.43 × PS and 1.25 × PS × Rp0.2 at 20 °C / Rp0.2 at calculation temperature. A boiler assembly has one test pressure, chosen so that no component is overstressed. The medium is water of a quality that causes no corrosion or deposits (EN 12952-6, 10.2).
+ What we check on boilers
+ Tube and plate certificates, transfer of heat numbers
+ Tube bending: bending procedure qualification and ovality
+ Membrane walls: fin penetration, undercut, panel distortion
+ Weld map and NDT per welder
+ PWHT charts and thermocouple layout
+ Clean tube bores, caps on the ends
+ Pressure test and final documents (EN 12952-6, clause 11)
+ Boiler tube welds
+ Circumferential tube welds, membrane wall fins, header nozzles. The 10 % sample has to cover every welder and every WPS.
+ Template for this stage: Pressure test report 
+ Short answers
+ Who may test boiler welds?
+ Personnel certified to EN ISO 9712 (EN 12952-6, 9.2). For PED categories III and IV, NDT personnel must be approved by a third-party organisation.
+ Can UT replace RT?
+ For ferritic steels the standard prefers UT (9.1.1). For groups 4 and 6 in drums and headers it allows UT only.
+ Are membrane walls tested by NDT?
+ Fin-to-tube welds: 100 % visual testing (table 9.1-3, note g). Circumferential tube welds follow the same table.
+ Sources
+ EN 12952-6:2011, Water-tube boilers, inspection during construction, documentation and marking
+ EN 12952-3:2011, Water-tube boilers, design and calculation
+ EN 12952-5, Water-tube boilers, workmanship
+ Directive 2014/68/EU (PED), OJ L 189, 27.6.2014
+
+## EN 1090-2: EXC2 and EXC3, NDT extent, coordination, certificates | SpecVisit
+URL: https://specvisit.com/en-1090-exc2-exc3-ndt/
+
+Steel structures to EN 1090-2: EXC, NDT, coordination
+ EN 1090-2:2018+A1:2024. Weld quality level: EXC2 – C, EXC3 – B (7.6.1). Supplementary NDT of transverse butt welds: EXC2 10 %, EXC3 20 % (Table 24). Testing not before the hold time in Table 23, up to 24 hours.
+ Ask for a quote Check your requirements Inspection points
+ 1 Flange weld
+ Transverse butt weld: NDT 10 % in EXC2 and 20 % in EXC3, time since welding in the report.
+ 2 Web-to-flange weld
+ Transverse fillet weld: with a > 12 mm or t > 30 mm, NDT 5 % in EXC2 and 10 % in EXC3.
+ 3 Column stiffener
+ Stiffener welds: 0 % in EXC2, 5 % in EXC3. Checked before the section is closed.
+ 4 Beam stiffener
+ Longitudinal welds: VT 100 %, NDT 5 % in EXC3.
+ 5 Base plate
+ Dimensions, flatness and holes before grouting. Thickness sets the coordinator’s knowledge level.
+ Execution class
+ Consequences of failure Static loading Fatigue or higher seismic demands 
+ Low, e.g. agricultural building EXC1 EXC2 
+ Medium, e.g. housing and offices EXC2 EXC3 
+ High, e.g. grandstand EXC3 EXC3 
+ EN 1993-1-1, Annex C. National annexes may change the table. EXC4 comes from the design. The class is given in the execution specification.
+ Extent of supplementary NDT (Table 24)
+ Weld EXC1 EXC2 EXC3 
+ Transverse butt and partial penetration welds, butt joints 0 %* 10 % 20 % 
+ Same, cruciform joints 0 %* 10 % 20 % 
+ Same, T joints 0 % 5 % 10 % 
+ Transverse fillet welds, a > 12 mm or t > 30 mm 0 % 5 % 10 % 
+ Transverse fillet welds, a ≤ 12 mm and t ≤ 30 mm 0 % 0 % 5 % 
+ Full penetration longitudinal web to top flange of crane girders 0 % 10 % 20 % 
+ Other longitudinal, stiffener and compression welds 0 % 0 % 5 % 
+ EN 1090-2:2018+A1:2024, Table 24, in addition to 100 % VT (12.4.2.3). * 10 % for steel ≥ S420. EXC4: at least as EXC3. Steel categories A2 and B2 (3.16): at least as EXC3. The percentage applies to the inspection lot, i.e. welds to the same WPS, on a rolling annual basis.
+ How the sample works (12.4.2)
+ First five joints of a new WPS. Quality level B, at least 900 mm tested (12.4.2.2). 
+ Weld of 900 mm or longer. Tested over at least p % of its length, area chosen at random. 
+ Lot shorter than 900 mm in total. At least one weld tested over its full length. 
+ Non-conforming result. Two more samples or areas of the same weld; if one fails, two more. Welder and WPS are taken into account. 
+ Reduced extent. Allowed with consistently good results, at the welding coordinator’s discretion and with a quarterly audit testing programme. 
+ Hold time before NDT (Table 23)
+ Weld size a or s Q ≤ 3 kJ/mm Q > 3 kJ/mm 
+ up to 6 mm cooling only cooling only 
+ over 6 to 12 mm 8 h 16 h 
+ over 12 mm 16 h 24 h 
+ Steel S275 to S460, preheat by Method A of EN 1011-2, Annex C. Method B: up to 20 mm cooling only, over 20 mm 24 h. The time between the end of welding and the start of NDT is stated in the NDT report.
+ Weld quality levels (7.6.1)
+ Execution class Level to EN ISO 5817 
+ EXC1 D 
+ EXC2 C; D for overlap (506), stray arc (601) and end crater pipe (2025) 
+ EXC3 B 
+ EXC4 at least B, requirements for identified welds in the specification 
+ For welds subject to fatigue, the specification may require level B in EXC2 as well (7.6.2).
+ Welding coordination and welders (7.4)
+ Class and steel t ≤ 25 mm 25 < t ≤ 50 mm t > 50 mm 
+ EXC2, S235 to S355 B S C 
+ EXC2, S420 to S700 S C C 
+ EXC3, S235 to S355 S C C 
+ EXC3, S420 to S700 C C C 
+ EXC4, all C C C 
+ Table 14, carbon steels. B, S, C: knowledge level to EN ISO 14731. EXC1: sufficient supervision to EN ISO 3834-4. EXC2 up to S275 over 50 mm: S is sufficient; steels N, NL, M, ML in EXC2 from 25 to 50 mm: S is sufficient. Base plates and end plates: limits of 50 and 75 mm.
+ Welders to EN ISO 9606-1, operators to EN ISO 14732 (7.4.2). The welding coordinator is responsible for qualifying welders and may act as examiner. External examiners should work to EN ISO/IEC 17024 or 17020 (7.4.3).
+ Materials and traceability (5.2)
+ Product Document to EN 10204 
+ Structural steel up to S275 2.2; 3.1 with impact test below 0 °C 
+ Structural steel above S275 3.1; 2.2 for steel below S355 with impact test at 20 °C 
+ Stainless steel, Rp0.2 ≤ 240 MPa 2.2 
+ Stainless steel, Rp0.2 > 240 MPa 3.1 
+ Bolting assemblies to EN 14399 3.1 
+ EN 1090-2, Table 1. EXC3 and EXC4: products traceable from receipt to handover; may be kept by batch.
+ Thermal cutting and shaping (6.4, 6.5)
+ Hardness of free edges of carbon steels from S460: at most 450 HV10; process capability checked on 4 samples with 4 tests each (6.4.4)
+ Flame straightening of steel above S355: documented procedure with maximum temperature and cooling, heating method, temperature measurement and named workers, qualified by tensile, impact and hardness tests (6.5.3)
+ Stainless steel: flame straightening only where unavoidable; ferritic and austenitic-ferritic 500 to 600 °C, under the welding coordinator (Table 10)
+ Hot forming of steel up to S355: 600 to 650 °C; no forming between 250 and 380 °C (6.5.2)
+ Stress relief after cold forming of steel above S355: 530 to 580 °C, 2 min/mm, at least 30 min (6.5.4)
+ EN 1090-1: FPC certificate and surveillance
+ The factory production control certificate is issued by a notified body (system 2+). The welding certificate states scope, execution classes, welding processes, materials and the responsible welding coordinator.
+ Execution class Intervals between surveillance visits, years 
+ EXC1 and EXC2 1, 2, 3, 3 
+ EXC3 and EXC4 1, 1, 2, 3, 3 
+ EN 1090-1:2009+A1:2011, Table B.3. Intervals restart after a major non-compliance. Earlier surveillance after a change of responsible welding coordinator, a new process, material or WPQR, or new essential equipment. In years without a visit the manufacturer makes an annual declaration.
+ What we verify at the manufacturer
+ EN 1090-1 and welding certificates: execution class, processes, material groups, coordinator
+ Welding plan and ITP with type, routine and project-specific testing (12.4.1)
+ Coordinator’s knowledge level against Table 14 or 15
+ Welder qualifications and WPQR for the processes and thicknesses in the order
+ Certificates per Table 1 and transfer of marking after cutting
+ NDT reports: lot, percentage, time since welding, operator certified to EN ISO 9712
+ Flame straightening procedure for steel above S355
+ Find the class and NDT extent 
+ Class and NDT for steelwork
+ Paste this into your order Copy Execution class: EXC[2/3] to EN 1090-2:2018+A1:2024. Supplementary NDT to Table 24 covers the welds of this order. NDT reports state the member, weld, time between the end of welding and testing, and the operator. With the order confirmation the manufacturer sends the EN 1090-1 certificate, the welding certificate and the welding plan.
+ Inspection before painting
+ Once painted, weld defects are no longer visible. Visual testing to EN ISO 5817 and NDT checked against EN 1090-2, Table 24, before coating.
+ Template for this stage: NCR, non-conformance report 
+ Short answers
+ Does the Table 24 percentage apply to a specific order?
+ The standard applies it to the inspection lot on a rolling annual basis (12.4.2.3). If it is to cover the welds of a specific order, write that into the execution specification or the order.
+ Does EXC2 need an IWE as coordinator?
+ Not always. For S235 to S355, level B is enough up to 25 mm, level S from 25 to 50 mm and level C above 50 mm (Table 14). IWE corresponds to level C.
+ How long before NDT?
+ From cooling down to 24 hours, depending on weld size, heat input and preheat method (Table 23). The time is stated in the NDT report.
+ Does EN 1090 require EN ISO 3834?
+ Yes: EXC1 part 4, EXC2 part 3, EXC3 and EXC4 part 2; high-strength steels always part 2 (7.1). See EN ISO 3834 .
+ Sources
+ EN 1090-2:2018+A1:2024, Execution of steel structures and aluminium structures, Part 2
+ EN 1090-1:2009+A1:2011, Conformity assessment of structural components
+ EN 1993-1-1, Annex C
+ EN ISO 14731, EN ISO 9606-1, EN ISO 5817
+
+## EN ISO 3834: welding quality requirements, parts 2–4 | SpecVisit
+URL: https://specvisit.com/en-iso-3834-welding-quality-requirements/
+
+EN ISO 3834: quality requirements for welding
+ EN ISO 3834 says what a manufacturer needs to keep welding under control: review of requirements, welders, coordination, equipment, WPS, consumables, inspection and records. Part 2 is comprehensive, part 3 standard, part 4 elementary.
+ Ask for a quote Check your requirements Which part is required
+ Product standard Required part of EN ISO 3834 Clause 
+ EN 13480-4, piping part 3 as a minimum 5.2.6 
+ EN 13445-4, vessels part 3 as a minimum 4.1 e) 
+ EN 1090-2, EXC1 part 4 7.1 
+ EN 1090-2, EXC2 part 3 7.1 
+ EN 1090-2, EXC3 and EXC4 part 2 7.1 
+ The contract or the client’s specification may ask for more. Then the contract applies.
+ Differences between parts 2, 3 and 4
+ Requirement EN ISO 3834-2 EN ISO 3834-3 EN ISO 3834-4 
+ Welding coordination required (7.3) required (7.3) no; sufficient supervision (7.1) 
+ Technical review yes (5.3) yes (5.3) review of requirements (5) 
+ Equipment maintenance documented plans, tests of new equipment (9.4, 9.5) maintained, records recommended (9.3) in working order (9) 
+ Calibration of instruments all, at specified intervals (16) manufacturer’s responsibility (16) – 
+ Inspection before, during and after welding 14.2 to 14.4 14.2 to 14.4 as specified (12) 
+ Traceability if required (17) if required (17) – 
+ Quality records at least 5 years (18) at least 5 years (18) at least 5 years (14) 
+ EN ISO 3834-2, -3 and -4:2021. Requirements for welders, NDT personnel, WPS and WPQR are listed in EN ISO 3834-5.
+ What we check in an audit
+ Element What we check Evidence 
+ Review of requirements and technical review Whether the manufacturer knows the standard, class or category, NDT extent, PWHT and tests from the order Review checklist, ITP 
+ Welders and operators Qualification to EN ISO 9606-1 and EN ISO 14732: process, material, thickness, diameter, position, validity Welder list, certificates 
+ Welding coordination A person to EN ISO 14731 with defined tasks and a deputy Job assignment 
+ Inspection and NDT personnel EN ISO 9712 certificates, third-party approval for PED categories III and IV Certificates 
+ WPS and WPQR WPS at the station matches the qualification to EN ISO 15614-1 WPS, WPQR 
+ Consumables Storage, baking of basic electrodes, batch marking Oven records, certificates 
+ Parent material Storage, marking, transfer of heat numbers EN 10204 certificates, marking 
+ Equipment Welding sets, furnaces, thermometers, meters: maintenance and calibration Register and certificates 
+ PWHT Procedure, thermocouples, chart Furnace charts 
+ Inspection before, during and after welding Joint preparation, preheat, parameters, VT Reports, weld log 
+ Non-conformities NCRs, repairs to a WPS, corrective actions NCR register 
+ Traceability and records Weld, welder, WPS, heat, NDT report Data book 
+ Usual gaps
+ A coordinator named on the certificate but absent on the shift
+ A WPS at the station that differs from the qualified one, or no WPS for tack welds and attachments
+ A welder outside the range of qualification: thickness, position, material group
+ Basic electrodes without baking and storage records
+ Thermometers and current meters without calibration
+ The EN ISO 3834 certificate does not cover the process used on the product
+ The welding coordinator to EN ISO 14731 needs knowledge suited to the product. In EN 1090-2 the level B, S or C depends on the execution class and material. See EN 1090 .
+ EN ISO 3834 audit in the workshop
+ WPS at the welding station, welder qualification range, electrode drying, calibrated instruments. We verify this on site, not from the certificate.
+ Template for this stage: Inspection report 
+ Short answers
+ Is EN ISO 3834 certification mandatory?
+ The standard itself is not. Product standards require it, EN 13480-4, EN 13445-4 and EN 1090-2, and so do contracts. Third-party certification is voluntary, but buyers usually ask for it.
+ Does EN ISO 3834 replace EN 1090-1?
+ No. EN 1090-1 is the factory production control certificate for CE marking of structures. EN ISO 3834 covers welding only.
+ How do parts 2, 3 and 4 differ?
+ In the extent of requirements, among others for welding coordination, maintenance and calibration of equipment and records. Part 4 does not require welding coordination.
+ Sources
+ EN ISO 3834-1 to -6, Quality requirements for fusion welding of metallic materials
+ EN 13480-4:2017, 5.2.6
+ EN 13445-4:2021, 4.1
+ EN ISO 14731, Welding coordination
+
+## NDT reports: what a VT, PT, MT, UT, RT report must contain | SpecVisit
+URL: https://specvisit.com/ndt-report-review/
+
+NDT reports: what a report should contain and how we review it
+ We review VT, PT, MT, UT and RT reports at the manufacturer, before acceptance. Gaps found in the factory are fixed on the spot instead of sending documents back and forth. In our experience this is the fastest way to close an order.
+ Ask for a quote Check your requirements What a report should contain
+ 1 Test standard and technique
+ Method standard: EN ISO 17637 (VT), EN ISO 3452-1 (PT), EN ISO 17638 (MT), EN ISO 17640 (UT), EN ISO 17636 (RT), and the procedure with its revision.
+ 2 Object identification
+ Drawing, part, weld number, material, thickness and surface condition.
+ 3 Equipment and settings
+ Instrument and probes with calibration, penetrants or particles with batch number, lighting, settings.
+ 4 Acceptance criteria
+ Acceptance level, e.g. EN ISO 5817, EN ISO 23277, EN ISO 23278, EN ISO 11666, EN ISO 10675.
+ 5 Result and extent
+ Indications with location and assessment, welds or lengths tested, 100 % or sample.
+ 6 Personnel and time
+ Operator certified to EN ISO 9712 for the method and sector, date, time after welding, signature.
+ What we check in the reports
+ Extent of testing matches the product standard, ITP and order
+ A report for every weld on the weld map, consistent numbers in the welding log
+ Every welder covered by the sample
+ Acceptance criteria right for the execution class or standard
+ Operator certificate covers method, level and sector
+ Hold time after welding kept
+ Current revisions of procedures and reports
+ Why on site
+ In our experience, delays at acceptance are caused more often by incomplete or inconsistent reports than by weld defects. When we find a gap in the factory, the manufacturer fixes it at once and we confirm the correction before leaving. No e-mail exchange after shipment.
+ Assessing UT and other methods
+ We have experience in the general assessment of NDT reports and in judging whether ultrasonic testing is carried out to the applicable standards: technique, calibration, sensitivity, scanning coverage and recording of indications.
+ Witnessing tests at the laboratory
+ Clients asked us for a witness point at NDT in a laboratory. We then arranged a visit by an inspector certified to level 3 under EN ISO 9712, who verified that UT, PT and MT were performed to the applicable standards. We held the witness point and confirmed the result to the client.
+ Our qualifications
+ Visual testing VT level 2 to EN ISO 9712, multi-sector, with PED approval. RT, UT, MT and PT are carried out by a laboratory; we assess their extent, execution and reports.
+ NDT witness
+ On request we attend NDT as witness at the laboratory or the manufacturer and confirm the result in our report.
+ Template for this stage: ITP, inspection and test plan 
+ Short answers
+ Do you carry out UT, MT, PT and RT?
+ No. A laboratory does. We assess extent, execution and reports, and witness tests on request, also with a level 3 inspector.
+ When is the best time to check the reports?
+ Before final acceptance, at the manufacturer. Gaps can then be closed before shipment.
+ Sources
+ EN ISO 17637, EN ISO 3452-1, EN ISO 17638, EN ISO 17640, EN ISO 17636
+ EN ISO 9712, EN ISO 5817, EN ISO 23277, EN ISO 23278, EN ISO 11666, EN ISO 10675
+
+## Offshore welding inspection to DNV-OS-C401 | SpecVisit
+URL: https://specvisit.com/offshore-welding-inspection/
+
+Offshore welding inspection to DNV rules
+ DNV-OS-C401 links NDT to the importance of each weld. Category I welds are tested 100 %. Final NDT may start no earlier than 48 hours after welding, unless a shorter wait was agreed.
+ Ask for a quote Check your requirements Inspection points
+ 1 Brace weld, crown side
+ Weld profile and toe transition, inspection category from the drawing.
+ 2 Brace weld, acute side
+ Hardest access: risk of lack of fusion and penetration, UT according to category.
+ 3 Node saddle
+ Gap and bevel change around the circumference; checked before the root run.
+ 4 Leg butt weld
+ Full penetration, UT or RT, misalignment within drawing tolerance.
+ How much NDT?
+ Inspection category Butt weld T joint, full penetration Fillet and partial penetration 
+ I: special, essential 100 % MT, 100 % RT 100 % MT, 100 % UT 100 % MT 
+ II: primary 20 % MT, 10 % RT 20 % MT, 20 % UT 20 % MT 
+ III: secondary As set in the NDT plan As set in the NDT plan As set in the NDT plan 
+ Minimum extent in DNVGL-OS-C401, 2017 edition. Visual testing is always 100 %. DNV updates the standard, so use the edition named in your contract.
+ Why 48 hours matter
+ Hydrogen cracks form with a delay. A weld tested 30 minutes after welding may not yet show indications that appear hours later. The wait also applies after a repair, because a repair is a new weld. DNV allows a shorter time by agreement for lower strength grades and plates under 40 mm, if the fabricator can show a low failure rate.
+ Every NDT report should state the time welding ended and the time of testing. This shows whether the hold time was kept.
+ What we check every week
+ New welders and new welding stations, before they start
+ Welding wire: the right type, stored dry, approved for the project
+ Preheating: temperature measured on every part, not only on one
+ Welding settings compared with the WPS
+ Dimensions after tacking, before the final weld
+ Heat numbers moved to each part after cutting
+ NDT plan compared with the weld map, so that no weld is tested twice or missed
+ Supervision and waiting time
+ Paste this into your order Copy The fabricator informs the buyer before any new welder or welding station starts work on this order. NDT starts no earlier than 48 hours after the end of welding, including repair welding, unless a shorter time is approved in writing. NDT reports state the end of welding and the start of testing. Repairs start only after release by the fabricator’s quality inspector, with a WPS at the workplace.
+ UT on offshore structures
+ We check the inspection category of each weld, the NDT extent to DNV-OS-C401, the time between welding and testing, and the laboratory reports.
+ Template for this stage: ITP, inspection and test plan 
+ Short answers
+ Does the laboratory need DNV approval?
+ Read your specification. Some contracts ask for a DNV-approved supplier of NDT, others accept EN ISO/IEC 17025. Settle this before the first test, because a refused report means testing again.
+ Can the same inspector cover onshore steelwork?
+ Yes. The welding is checked in the same way. The differences are the documents, the NDT extent and the acceptance levels.
+ How often should an inspector come?
+ During fabrication of critical parts, weekly visits work well. With longer gaps, the same mistake has time to repeat on the next parts.
+ Sources
+ DNV-OS-C401, Fabrication and testing of offshore structures
+ TWI: which standards set a delay before inspecting welds
+
+## Pre-shipment inspection in Poland: checklist | SpecVisit
+URL: https://specvisit.com/pre-shipment-inspection-poland/
+
+Pre-shipment inspection in Poland
+ Before loading we verify four conditions: NCRs closed, everything on the packing list present, every item marked and protection suited to the transport. We release the shipment only when all four are met.
+ Ask for a quote Inspection points
+ 1 Pipe ends
+ Capped and dry. Spot check of the inside with a cap removed.
+ 2 Marking
+ Number and weight on the item, legible after transport.
+ 3 Label and packing list
+ Same number, weight and revision.
+ 4 Inside
+ No grit and no water. Corrosion protection as specified, with a record.
+ 5 Frame and lifting points
+ Spacers, fixing to the frame, marked lifting points.
+ Checklist for the last day
+ Check Proof to ask for 
+ Open findings List with every point closed, signed and dated 
+ Quantity Packing list with revision number, ticked at the parts 
+ Identity Heat number or part number on spot-checked pieces 
+ Coating Thickness readings and cure, with the gauge number 
+ Inside of tubes and vessels Photo, inhibitor record, caps on all openings 
+ Documents Complete dossier sent before loading, not after 
+ Loading Photo of each package on the truck and the plate number 
+ The day before the inspection, confirm with the supplier that the product is painted, dry and marked. This reduces the risk of a visit without acceptance.
+ Release before loading
+ Paste this into your order Copy Loading starts only after written release by the buyer or its inspector. The supplier sends the packing list with revision number and date, the coating report and the final documents at least 2 working days before loading. The goods must be finished, dry, marked and accessible for inspection on the notified day. If they are not, the supplier pays for the repeat visit.
+ Final inspection before shipment
+ Closed NCRs, completeness against the packing list, marking, protection of ends and internals. Release after the final documents have been checked.
+ Template for this stage: Inspection release note 
+ Short answers
+ How long does it take?
+ Usually one day per truck, if the product is ready and the documents arrived beforehand.
+ Can you attend the loading?
+ Yes. We check each package against the packing list and photograph it on the truck, if the workshop allows photos.
+ What if something is not ready?
+ We do not release items that are not ready. The buyer gets a list of what is missing and decides whether the rest ships.
+
+## Templates: inspection report, NCR, ITP, release | SpecVisit
+URL: https://specvisit.com/templates/
+
+Templates for welding inspection
+ Download, add your logo and use them. Every Word file has two parts: a blank form and a filled-in example.
+ No sign-up and no e-mail needed.
+ Inspection report Inspection report 
+ What was checked, what is wrong and whether the product can move on.
+ Download template (Word) Non-conformance report (NCR) NCR, non-conformance report 
+ Defect, decision, repair and proof of closure on one sheet.
+ Download template (Word) Inspection and test plan (ITP) ITP, inspection and test plan 
+ Who checks what and when. Hold points in one table.
+ Download template (Word) Release note for shipment Inspection release note 
+ Exactly what may be loaded and what stays open.
+ Download template (Word) Checklist: piping acceptance in the shop Piping checklist 
+ Twenty points from the isometric to the end caps. Print it and take it to the shop.
+ Download template (Word) Pressure test report Pressure test report 
+ Required and measured pressure, gauges, course of the test and witness signatures.
+ Download template (Word) Weld log Weld log 
+ Weld, welder, WPS and NDT. Works out the test percentage and the waiting time.
+ Download template (Excel) Which one, and when
+ Stage Document Who fills it in 
+ Before production ITP The supplier proposes, the buyer approves 
+ During welding Weld log The supplier, every day 
+ Inspection visit Inspection report The inspector 
+ Piping acceptance in the shop Checklist Inspector or QC 
+ Pressure test Test report Supplier, signed by witnesses 
+ Defect or deviation NCR Whoever found it 
+ Before loading Release note The inspector or the buyer 
+ Short answers
+ Can I use these templates in my company?
+ Yes, free of charge. You can change the logo, the fields and the language. We only ask that you do not resell them.
+ Does a template replace the standard?
+ No. The standard and the contract decide what the documents must contain. A template helps you leave nothing out.
+ Can you adapt the templates to our order?
+ Yes. We prepare the ITP and the document list as part of a document review .
+
+## Welding inspection report template (Word) | SpecVisit
+URL: https://specvisit.com/inspection-report-template/
+
+Inspection report template
+ A good report answers one question: can the product move on? Everything else is evidence.
+ Download template (Word) All templates No sign-up and no e-mail needed.
+ Example with invented data. The photo is real.
+ SAMPLE Inspection report
+ Report no., revision
+ R-014, 0
+ Date of visit
+ 12.03.2027
+ Purchase order
+ PO-1001
+ Buyer
+ Company A
+ Supplier and place
+ Works, town
+ Product
+ Steel structure, 12 parts
+ Drawings, revision
+ 201–212, rev. 2
+ Requirements
+ EN 1090-2, EXC3; EN ISO 5817, B
+ Stage
+ Before painting
+ Present
+ Inspector, supplier’s QC
+ 1. Result
+ Released
+ Released with conditions: 10 of 12 parts
+ Not released
+ In three sentences
+ Ten parts can go to painting. B4 needs one weld repaired and B7 needs its heat number restored. The shipping date is safe if the repair is finished by 16 March.
+ 2. Progress
+ Group Welds in total Welded After NDT Accepted Accepted, % 
+ Frames 24 24 20 18 75 % 
+ Brackets 36 30 18 12 33 % 
+ Handrails 18 6 0 0 0 % 
+ 3. What was checked
+ No. Area How Extent Result 
+ 1 Material and heat numbers 3.1 certificates against markings 12 of 12 NOK 
+ 2 Welds, visual check Weld gauge, side light 48 of 60 NOK 
+ 3 Dimensions Tape, square, drawing 12 of 12 OK 
+ 4 NDT records Weld list against records 38 of 38 OK 
+ 5 Welders and WPS Range and validity 4 of 4 OK 
+ 6 Material storage Walk through shop and store All OK 
+ 7 Instruments Calibration dates 3 of 3 OK 
+ 4. Findings and actions
+ No. Place and finding Requirement Action Who, by when Status 
+ 1 B4, weld 14: porosity over about 20 cm EN ISO 5817, B Repair to WPS, repeat VT and MT Supplier, 16 March Open 
+ 2 B7: no heat number after cutting EN 1090-2, EXC3 Transfer it from the cutting log Supplier, 13 March Open 
+ 3 From visit R-013: unpacked wire WPS, maker Wire kept in a heated cabinet Checked 12 March Closed 
+ 5. Photos
+ Photo 1, finding 1. Porosity and tape.
+ Photo 2. Measuring a fillet weld.
+ Photo 3. Weld in side light.
+ Photo 4. Part after welding.
+ 6. What was not checked
+ Welds inside closed sections and the coating, which was not applied yet.
+ 7. Next visit
+ After the repair of B4. The supplier gives five working days’ notice.
+ Inspector: name, signature, date Supplier: name, signature, date How to fill it in well
+ 1 Put the result first
+ Within a minute the buyer should know whether to load, wait or reject.
+ 2 Four parts to every finding
+ Where, what is wrong, what is required and what happens next. Without a requirement, a finding is only an opinion.
+ 3 Photo with tape and number
+ One picture from a distance shows where it is. A second one close up shows the defect and its length.
+ 4 Say what you did not check
+ A closed section, no access, a missing document. This protects both sides.
+ Short answers
+ Who signs the report?
+ The inspector who was there. An NDT report, including visual testing, is a separate document signed by a person certified to EN ISO 9712.
+ Does the report release the product for shipment?
+ Not by itself. Release is a separate decision, best made on a release note .
+ How many photos should it have?
+ Enough for someone else to find every defect without you. Usually two per finding and a few general ones.
+
+## NCR template for welding defects (Word) | SpecVisit
+URL: https://specvisit.com/ncr-template-welding/
+
+NCR: non-conformance report template
+ An NCR records that the product does not meet a requirement and makes sure someone decides what to do. Without it, repairs happen quietly.
+ Download template (Word) All templates No sign-up and no e-mail needed.
+ Example with invented data. The photo is real.
+ SAMPLE Non-conformance report (NCR)
+ NCR no.
+ NCR-003
+ Date
+ 12.03.2027
+ Purchase order
+ PO-1001
+ Drawing, revision
+ 204, rev. 2
+ Part, weld
+ B4, 14
+ Related report
+ R-014
+ Found by
+ Buyer’s inspector
+ Stage
+ Before painting
+ 1. Non-conformance
+ Feature Required Found Source 
+ Weld surface No surface pores Pores over about 20 cm EN 1090-2, EXC3; EN ISO 5817, B 
+ Photo
+ Length to be repaired, with tape.
+ 2. Immediate action
+ The part was marked and set aside. Welding at this station was stopped.
+ 3. Supplier’s proposal
+ Use as is, with justification
+ Repair to WPS
+ Replace or reject
+ 4. Buyer’s decision
+ Approved
+ Approved with condition
+ Refused
+ 5. Repair and re-check
+ Step Requirement Record Result 
+ Removal of the defect Grind to sound metal Photo 2 OK 
+ Check of the groove VT and MT before welding MT-021 OK 
+ Welding WPS-07, qualified welder Weld log, S2 OK 
+ Hold time As in the NDT plan 16 h OK 
+ Final testing VT and MT, same methods as before VT-044, MT-022 OK 
+ 6. Cause and prevention
+ Cause What changes Who, by when Did it work 
+ Low gas flow, bent hose Flow measured at the start of each shift Shift foreman, 13 March Yes, 10 shifts without pores 
+ 7. Closing
+ Closed, evidence attached
+ Open
+ Supplier: name, signature, date Buyer: name, signature, date Inspector: name, signature, date An NCR in six steps
+ Stop and mark. A defective part must not go back into production by mistake. 
+ Describe the facts. Place, size, photo and requirement. No blame. 
+ The supplier proposes. Use as is, repair or replace. A repair comes with a WPS. 
+ The buyer decides. In writing, before the repair starts. 
+ Repair and retest. With the same method as before and after the full waiting time. 
+ Close with proof. Report, photo and an action that removes the cause. 
+ Finding in the report or NCR?
+ Situation A finding is enough NCR needed 
+ Spatter, sharp edge, missing marking Yes No 
+ Weld outside the quality level, presented as finished No Yes 
+ Repair without approval or without a WPS No Yes 
+ Dimension out of tolerance that cannot be corrected No Yes 
+ Wrong material or no identification No Yes 
+ This is a practical split. If the contract or the supplier’s quality system says otherwise, the contract applies.
+ How to fill it in well
+ 1 One defect, one NCR
+ If you combine several issues, none of them can be closed.
+ 2 Requirement first, solution second
+ Name the standard, the level or the drawing number. Only then talk about the repair.
+ 3 “Welder error” is not a cause
+ Ask why nobody noticed. Usually the check at the start of the shift is missing.
+ 4 A date and a name for every step
+ An NCR without a date stays open until shipping day.
+ Short answers
+ Who raises an NCR?
+ Whoever found the problem: the supplier’s quality control or the buyer’s inspector. The contract should say who approves the proposal.
+ Is “use as is” acceptable?
+ Yes, if the buyer and the designer agree in writing. For pressure equipment, also ask the notified body if one is involved.
+ How does a repair differ from a corrective action?
+ A repair removes the defect from this one part. A corrective action removes the cause, so it does not appear in the next one.
+ Do many NCRs mean a bad supplier?
+ Not necessarily. A supplier who raises them himself at least sees his problems. The same problem for the third time is the real warning.
+
+## ITP template: inspection and test plan for welding | SpecVisit
+URL: https://specvisit.com/inspection-test-plan-itp-template/
+
+ITP: inspection and test plan template
+ An ITP says what is checked, when, and who has to be there. Hold points matter most: without release, work does not go on.
+ Download template (Word) All templates No sign-up and no e-mail needed.
+ Example with invented data.
+ SAMPLE Inspection and test plan (ITP)
+ ITP no., revision
+ ITP-01, 1
+ Purchase order
+ PO-1001
+ Product
+ Carbon steel piping, 24 spools
+ Standards
+ EN 13480, PED 2014/68/EU
+ Prepared by
+ Supplier
+ Approved by
+ Buyer
+ Notice for H and W
+ 5 working days
+ Third party
+ Notified body
+ H: work stops until released. W: invited to attend, work goes on after the agreed time. R: document review. S: spot checks.
+ Plan
+ No. What is checked Criterion Record Sup. Buyer 3rd party Date, signature 
+ A · Before production 
+ 1 Drawings, category, NDT extent Contract, EN 13480-5 Review record H R R 
+ 2 Welding procedures EN ISO 15614-1 WPQR, WPS H R R 
+ 3 Welder qualifications EN ISO 9606-1 Welder list H R R 
+ 4 NDT personnel EN ISO 9712 Certificates H R – 
+ B · Material 
+ 5 Certificates and markings EN 10204, 3.1 Material list H R R 
+ C · Welding 
+ 6 Bevels and fit-up Drawing, WPS Weld log H W – 
+ 7 First welds: parameters, preheat WPS Parameter sheet H H – 
+ 8 Ongoing welding WPS Weld log S S – 
+ D · Testing 
+ 9 VT, all welds EN ISO 17637, EN ISO 5817 VT record H W – 
+ 10 RT or UT, MT or PT NDT plan NDT records H R R 
+ 11 Final dimensions Drawing Dimension sheet H W – 
+ 12 Pressure test Test procedure Test report H H H 
+ E · Completion 
+ 13 Cleanliness, coating, marking Specification Coating record H W – 
+ 14 Final documents Document list Data book H R R 
+ 15 Release for shipment NCRs closed Release note H H – 
+ Supplier: name, signature, date Buyer: name, signature, date How to fill it in well
+ 1 Few hold points
+ Three or four are enough. With ten, the supplier starts to work around them.
+ 2 Notice in working days
+ Without it you hear about the first weld on the day it is made.
+ 3 Say what happens if nobody comes
+ At H the work waits. At W it goes on and the supplier takes photos.
+ 4 A criterion, not “to the standard”
+ Give the level, the table or the tolerance. Otherwise everyone checks something different.
+ Short answers
+ What is the difference between H and W?
+ H stops the work until it is released. W gives the buyer the chance to attend, but work goes on if he does not.
+ Who prepares the ITP?
+ Usually the supplier, who knows the process. The buyer adds his own points and approves the plan before production starts.
+ Does a small project need an ITP?
+ One page with four stages is enough: documents, first welds, before painting, before loading.
+
+## Inspection release note template (Word) | SpecVisit
+URL: https://specvisit.com/inspection-release-note-template/
+
+Inspection release note
+ This document says exactly what may be loaded and what stays open. It is often called an IRN.
+ Download template (Word) All templates No sign-up and no e-mail needed.
+ Example with invented data.
+ SAMPLE Release note for shipment
+ Release no.
+ RN-006
+ Date
+ 18.03.2027
+ Purchase order
+ PO-1001
+ Supplier
+ Works, town
+ Consignee, destination
+ Company A, site
+ Inspection reports
+ R-013, R-014, R-015
+ 1. What may be loaded
+ Item Mark Description Qty Drawing, rev. Released 
+ 1 B1–B3 Frame 3 201–203, 2 OK 
+ 2 B4 Frame after repair 1 204, 2 OK 
+ 3 B5–B12 Brackets 8 205–212, 2 OK 
+ 2. Checked before loading
+ No. Point Result 
+ 1 All NCRs closed or listed in point 3 OK 
+ 2 Marks on the product match the packing list OK 
+ 3 Surfaces and coating undamaged OK 
+ 4 Openings and pipe ends closed N/A 
+ 5 Supports, lashing and lifting points OK 
+ 6 Final documents complete OK 
+ 3. What stays open
+ No. Description Who, by when 
+ 1 Coating touch-up after transport Erection, 2 April 
+ 4. Decision
+ Released without conditions
+ Released, point 3 to be closed on site
+ Not released
+ This release does not relieve the supplier of responsibility for the product and does not replace declarations required by law.
+ Inspector: name, signature, date Supplier: name, signature, date How to fill it in well
+ 1 Items, not “everything”
+ List the numbers. “Everything” on a truck can mean ten out of twelve.
+ 2 Revision of the packing list
+ A release covers one version. A new version needs a new release.
+ 3 Every condition has an owner and a date
+ Without them the condition disappears on delivery day.
+ 4 Documents before loading
+ Once the truck has left, they are hard to get.
+ Short answers
+ Does release mean final acceptance?
+ No. It only releases the shipment. The contract covers final acceptance and warranty.
+ Who may sign a release?
+ The person named in the contract. If it should be the inspector, authorise him in writing.
+ Can part of a delivery be released?
+ Yes. List the released items and the ones that stay behind.
+
+## Piping inspection checklist (Word) | SpecVisit
+URL: https://specvisit.com/piping-inspection-checklist/
+
+Piping inspection checklist
+ Print it and take it to the shop. It leads from the documents through the welds to the caps on the pipe ends.
+ Download template (Word) All templates No sign-up and no e-mail needed.
+ Example with invented data.
+ SAMPLE Checklist: piping acceptance in the shop
+ Purchase order
+ PO-1001
+ Date, shop
+ 12.03.2027
+ Isometric, revision
+ ISO-07, 1
+ Spool
+ SP-03
+ Material
+ P235GH
+ Standard, category
+ EN 13480, I
+ What to bring
+ Torch
+ Weld gauge
+ Calliper and tape
+ Hi-lo gauge
+ Mirror or borescope
+ Marker and camera
+ Check points
+ No. What to check Compare with Result Notes 
+ A · Documents 
+ 1 Isometric in the current revision Drawing list OK 
+ 2 WPS covers material, diameter and thickness WPQR OK 
+ 3 Welder qualifications valid Certificates OK 
+ B · Material 
+ 4 Heat numbers on pipes and fittings 3.1 certificates OK 
+ 5 Diameter and wall thickness Isometric OK 
+ C · Welds 
+ 6 Weld number and welder’s stamp Weld log OK 
+ 7 Cap: excess metal, undercut, pores, cracks Quality level in the contract NOK Weld 5 
+ 8 Root, where accessible Quality level in the contract OK 
+ 9 Misalignment of edges WPS, standard OK 
+ 10 Arc strikes and spatter removed Specification OK 
+ 11 Temporary attachments removed, areas tested NDT plan N/A 
+ D · Testing 
+ 12 A record for each required weld NDT plan, weld log OK 
+ 13 Time between welding and testing NDT plan OK 
+ E · Dimensions and flanges 
+ 14 Lengths, angles, branch positions Isometric OK 
+ 15 Bolt hole orientation, flange parallelism Isometric OK 
+ 16 Sealing faces without scratches By eye OK 
+ F · Test, cleanliness, shipping 
+ 17 Pressure test with a record Test procedure OK 
+ 18 Inside clean and dry Torch, borescope OK 
+ 19 Caps on all ends By eye NOK 2 missing 
+ 20 Spool number readable after painting Packing list OK 
+ Weld by weld
+ Weld DN × wall WPS Welder Cap Root Excess, mm Result 
+ 4 100 × 3.6 WPS-03 S2 OK OK 1.0 OK 
+ 5 100 × 3.6 WPS-03 S2 Undercut OK 1.2 NOK 
+ Inspector: name, signature, date Supplier: name, signature, date How to fill it in well
+ 1 Start with the isometric
+ If the revision in the shop is old, the rest of the check is pointless.
+ 2 Light from the side
+ Undercut and underfill only show in the shadow.
+ 3 Note the weld number with each finding
+ A finding without a number comes back on site as a dispute.
+ 4 Look inside
+ Filings and flux stay in the pipe and end up in the valves.
+ Short answers
+ Is this checklist enough for acceptance to PED?
+ No. Conformity with PED is the manufacturer’s duty, with a notified body from category II. The list helps the buyer check the product before shipment.
+ Who may fill it in?
+ Anyone who knows the drawing and welding. A visual testing record to EN ISO 17637 is a separate document issued by a person with a VT certificate.
+ How many welds should I check?
+ Visually, all that you can reach. The standard and the contract give the extent of other tests. The requirements check helps.
+
+## Pressure test report template (Word) | SpecVisit
+URL: https://specvisit.com/pressure-test-report-template/
+
+Pressure test report template
+ The report has to show three things: the pressure required, the pressure reached and who saw it.
+ Download template (Word) All templates No sign-up and no e-mail needed.
+ Example with invented data.
+ SAMPLE Pressure test report
+ Report no.
+ PT-009
+ Date
+ 15.03.2027
+ Purchase order
+ PO-1001
+ Line or vessel
+ Line 12, SP-01 to SP-08
+ Drawing, revision
+ ISO-12, 1
+ Test procedure
+ PTP-02, 0
+ Standard, PED category
+ EN 13480-5, II
+ Present
+ Supplier, buyer, third party
+ 1. Before filling
+ No. Point Result 
+ 1 NDT complete and accepted OK 
+ 2 Welds uncovered and accessible OK 
+ 3 Supports can carry the water weight OK 
+ 4 Parts that must not be loaded are isolated OK 
+ 5 Vents at the highest points OK 
+ 6 Area closed, people informed OK 
+ 2. Parameters
+ Parameter Required Measured 
+ Maximum allowable pressure PS, bar 10.0 – 
+ Test pressure, bar min. 14.3 14.5 
+ Medium Water Water 
+ Water temperature, °C As in the procedure 12 
+ Hold time, min 30 35 
+ 3. Instruments
+ Instrument Number Range Calibration valid until 
+ Main gauge M-21 0–25 bar 30.09.2027 
+ Check gauge M-34 0–25 bar 30.09.2027 
+ 4. Course of the test
+ Time Pressure, bar Notes 
+ 10:05 0 System full and vented 
+ 10:20 7.0 Stop, visual check 
+ 10:40 14.5 Start of the hold time 
+ 11:15 14.5 End, no drop 
+ 11:25 10.0 All welds looked at 
+ 5. Result
+ Passed: no leaks, no permanent deformation
+ Failed, described in an NCR
+ 6. After the test
+ Drained
+ Dried
+ Capped
+ Test blinds removed
+ Supplier: name, signature, date Buyer: name, signature, date Third party: name, signature, date How to fill it in well
+ 1 First the limits, then the pressure
+ Mark on the isometric what the test covers. Otherwise nobody knows a year later what was tested.
+ 2 Two gauges
+ One at the pump, one at the other end. Both with valid calibration.
+ 3 A gauge with the right range
+ A 0–100 bar gauge will not show a drop of half a bar.
+ 4 Testing with air is a different matter
+ Compressed gas stores far more energy than water. It needs its own procedure and risk assessment.
+ Short answers
+ What should the hydrostatic test pressure be?
+ PED, Annex I, point 7.4, takes the higher of two values: 1.43 × PS, or 1.25 × the highest loading in service, allowing for pressure and temperature. The product standard shows how to calculate it.
+ Who has to attend the test?
+ Put it in the ITP . The buyer usually has a hold point here. A notified body attends if the conformity module requires it.
+ Does the test replace NDT?
+ No. It shows tightness and strength at that moment. It will not show a lack of penetration that fails years later.
+
+## Weld log template in Excel with NDT percentage | SpecVisit
+URL: https://specvisit.com/weld-log-template/
+
+Weld log in Excel
+ One line per weld: who, with which WPS, when and with what result. The sheet works out the NDT percentage and the time between welding and testing.
+ Download template (Excel) All templates No sign-up and no e-mail needed.
+ Example with invented data.
+ SAMPLE Weld log
+ Order
+ PO-1001
+ Required waiting time
+ 16 h
+ Required NDT scope
+ 20 %
+ Example
+ Weld Heats WPS Welder Welding finished NDT started Result Time 
+ 14 H1021 / H1044 WPS-07 S2 10 Mar, 14:20 11 Mar, 08:30 OK 18.2 h 
+ 15 H1021 / H1044 WPS-07 S2 10 Mar, 15:40 10 Mar, 18:00 OK 2.3 h, too early 
+ 16 H1030 / H1044 WPS-07 S5 10 Mar, 16:10 
+ 17 H1030 / H1051 WPS-09 S5 11 Mar, 09:05 12 Mar, 09:00 Repair 23.9 h 
+ In this example 3 of 4 welds were tested. Weld 15 has to be tested again because the laboratory came too early.
+ How to fill it in well
+ 1 The time, not only the date
+ Without the time you cannot check the waiting time before testing.
+ 2 Two heat numbers per weld
+ One from each side. That is how traceability works.
+ 3 Fill it in the same day
+ A log completed at the end of the job is only a nice table.
+ 4 A repair is a new line
+ Add R1 to the weld number and start counting the time again.
+ Short answers
+ How does the sheet work out the NDT percentage?
+ It divides the number of welds with an NDT start time by the number of all welds. It does the same for each welder.
+ Which waiting time should I enter?
+ The one in the standard or the contract. For structures to EN 1090 see the table of times , for offshore the 48-hour rule .
+ Is a weld log mandatory?
+ Many contracts and quality systems require one. Even where it is not mandatory, it is hard to prove the NDT scope and traceability without it.
+
+## Sample inspection reports: pre-shipment and FAT | SpecVisit
+URL: https://specvisit.com/sample-inspection-reports/
+
+Sample inspection reports
+ This is the report you get after a visit: the result first, then each finding with requirement, action and status. Both examples come from our real reports.
+ Download both reports (PDF) Check availability and visit cost We removed client, project and manufacturer data, drawing and order numbers. The findings are from the original reports.
+ Report 1. Pre-shipment inspection: boiler membrane wall modules
+ Type
+ In-process and pre-shipment inspection
+ Product
+ Boiler membrane wall modules, partial delivery
+ Requirements
+ ASME Sec. I, purchaser technical specification, ITP
+ Scope
+ Painting, internal tube protection with VpCI inhibitor, marking, packing lists, loading
+ Overall result
+ Fulfilled in part
+ Result in brief
+ Three colli accepted and released for dispatch. One module rejected and not released. Two modules not ready for inspection, moved to the next day.
+ No. Finding Requirement Action Status 
+ 1 Module A: internal contamination of tubes, most likely residual blasting media. Local coating defects: wrinkling and runs. Purchaser specification, tube cleaning Clean, repair coating, re-inspect Rejected 
+ 2 Module A: local coating thickness 70 and 72 µm against the manufacturer system of 100 µm. Contract minimum of 50 µm met. Manufacturer coating system Touch-up painting Open 
+ 3 Modules B and C: painted markings missing, paint still wet despite waiting for curing. ITP, marking Inspection the next day Not ready 
+ 4 Crate: 3 of 6 pieces without stamped heat number. Material traceability Numbers stamped on site before loading, no NCR Closed 
+ 5 Packing list: two uncontrolled versions with different net and gross weights. Frame label shows the old weight. Packing list, document control Clarify revision, correct label Open 
+ 6 Tube ends: capping in progress, some openings still open. Specification, protection of openings Check before dispatch of the next colli Open 
+ 7 Readiness: inspector on site from 07:30, items presented at 13:30. Readiness notice Confirm readiness the day before Remark 
+ Recommendations
+ Confirm readiness for inspection the day before
+ Control versions of packing lists and labels
+ Check internal tube cleanliness before painting and inhibitor application
+ Equipment
+ Coating thickness gauge DeFelsko PosiTector 6000 with calibration certificate
+ Photos
+ Inside of a nozzle checked before shipment.
+ Coating thickness measurement on a tube panel.
+ Tube panels before protection and packing.
+ Report 2. FAT: stainless steel nitrogen skid
+ Type
+ Assembly inspection and FAT, follow-up visit
+ Product
+ Skid with stainless steel piping, nitrogen system
+ Requirements
+ Purchaser documentation, ITP, recommendations from the previous visit
+ Scope
+ Piping assembly, welding, NDT, pressure test
+ Overall result
+ Satisfactory, subject to corrective actions
+ Result in brief
+ Workmanship and assembly satisfactory. Pressure test stopped due to unstable pressure; after corrections repeated with no pressure drop. To close: root oxidation, NDT qualifications and test report.
+ No. Finding Requirement Action Status 
+ 1 Several welds with root discoloration and oxidation, insufficient root gas shielding. WPS, stainless steel requirements Improve root purging, clean, pickle and passivate Open 
+ 2 Uncontrolled arc strikes on the internal surface of a component. Good welding practice Repaired on site Closed 
+ 3 Local corrosion after pickling, most likely insufficient rinsing. Stainless steel surface treatment Clean and re-inspect before shipment Open 
+ 4 No in-house qualified NDT personnel, certification in progress. EN ISO 9712 Submit operator qualifications Open 
+ 5 Pressure test: 3 flanged joints with loose bolts, incomplete venting, contamination inside the piping. Test preparation Test stopped, corrected, repeated with no pressure drop Closed 
+ 6 Pressure test report not presented. ITP Submit the report Open 
+ 7 Items of unknown status stored outdoors with surface corrosion. Material storage Clarify allocation, separate from project material Open 
+ Recommendations
+ Pre-test checklist: internal cleanliness, joint tightness, venting
+ On pressure loss, stop the test, remove the cause, repeat
+ Better control of purging gas and heat input on threaded sleeves
+ Equipment
+ Endoscope for weld examination without disassembly
+ Photos
+ Skid with piping and instruments during the FAT.
+
+## Map: where we travel and where we have worked | SpecVisit
+URL: https://specvisit.com/coverage/
+
+Coverage and project locations
+ Based in Kraków. We go where we can drive easily or fly without a change. We do not need a previous job in a country to work there. Tap a country or a point on the map.
+ Coverage Project locations Base
+ By car
+ Direct flight
+ On request
+ Airport with a flight from Kraków
+ Worked here
+ Place of work
+ Poland
+ Base. We cover the whole of Poland. Within 150 km of Kraków travel is included in the day rate.
+ Experience: steel structures, power plant piping to PED, steel ducts, pipe manifolds and the power sector.
+ Travel
+ Country Travel Airports with a flight from Kraków Experience 
+ Poland Car, train Gdańsk, Szczecin Bydgoszcz, Poznań, Zielona Góra, Gdańsk, Szczecin 
+ Germany Car or plane Frankfurt, Munich, Memmingen, Düsseldorf, Stuttgart (seasonal) Halle and Leipzig area 
+ Czechia, Slovakia, Austria, Hungary Car Prague, Vienna, Budapest Poprad 
+ Italy Plane Bergamo, Milan, Venice, Verona, Trieste, Bologna, Pisa, Rome and others Bergamo area, Trieste 
+ Netherlands, Belgium, Luxembourg Plane Eindhoven, Amsterdam, Brussels, Charleroi, Luxembourg Maasvlakte 
+ Denmark Plane Copenhagen Esbjerg, Copenhagen 
+ Norway Plane Sandefjord-Torp, Oslo, Bergen, Stavanger, Trondheim Porsgrunn, Bergen 
+ Sweden, Finland, Lithuania, Latvia, Estonia Plane Stockholm, Gothenburg, Helsinki, Vilnius, Riga, Tallinn – 
+ Romania, Bulgaria Plane Bucharest-Băneasa, Sofia, Varna and Burgas (seasonal) Bistrița, Ploiești, Stara Zagora, Varna 
+ France, Spain, Portugal, Ireland, Greece, Croatia Plane Paris, Lyon, Marseille, Toulouse, Barcelona, Lisbon, Dublin, Athens, Thessaloniki; Croatia seasonal – 
+ Switzerland, United Kingdom On request Zurich, Basel, London and others – 
+ Flights as scheduled in December 2026. Schedules change, so we check the current flight before each job.
+ Places on the map
+ Bergen Norway steel bridge 
+ Porsgrunn Norway steel bridge 
+ Esbjerg Denmark inspection 
+ Copenhagen Denmark inspection 
+ Gdańsk Poland pipe manifolds 
+ Szczecin Poland inspection 
+ Bydgoszcz Poland power plant piping, PED 
+ Poznań Poland power sector 
+ Zielona Góra Poland steel ducts 
+ Leipzig area Germany boilers and piping 
+ Maasvlakte, Rotterdam Netherlands offshore monopiles 
+ Poprad Slovakia welding wire complaint (drums) 
+ Bistrița Romania trials of a new welding wire 
+ Ploiești Romania site inspection of piping welds 
+ Warna Bulgaria inspection of skid fabrication 
+ Stara Zagora Bulgaria process skid 
+ Bergamo area Italy offshore structures, DNV 
+ Triest Italy shipyard: offshore crane structures 
+ Zabrze Poland EN 1090 implementation and audits 
+ Panowice Poland EN 1090 implementation and audits 
+ Przemków Poland welding trials 
+ Tapolca Hungary inspection of structures delivered from China 
+ How far is it from Kraków?
+ In a straight line. By road it is further, usually by 15–30 %.
+ Katowice 70 km 
+ Ostrava 120 km 
+ Košice 175 km 
+ Wrocław 235 km 
+ Warsaw 250 km 
+ Bratislava 295 km 
+ Budapest 295 km 
+ Vienna 330 km 
+ Poznań 335 km 
+ Prague 395 km 
+ Dresden 450 km 
+ Cluj-Napoca 455 km 
+ Gdańsk 485 km 
+ Berlin 530 km 
+ Munich 645 km 
+ Hamburg 785 km 
+ Ruhr area (Essen) 920 km 
+ Milan 950 km 
+ Rotterdam 1 100 km 
+ Short answers
+ Do you go where you have not worked before?
+ Yes. What matters is getting there, not past jobs. If there is a direct flight from Kraków or the site can be reached by car, the travel cost is predictable.
+ Does the country of manufacture change the scope of inspection?
+ Usually not. The standard, the drawing and the contract decide. The language in the shop, the travel and sometimes the site safety induction change.
+ Which language do you use on site?
+ Polish and English. If the shop speaks only its own language, the supplier provides someone who speaks English.
+ How early should I book?
+ The earlier, the better. For a flight, a week is usually enough for a fair ticket price.
+
+## Experience and inspection photos | SpecVisit
+URL: https://specvisit.com/experience/
+
+Experience: on the contractor and the client side
+ Jan Tabaczyński has worked in welding since 2017, in ten countries. In Germany, Norway and Bydgoszcz for the contractor, with subcontractors to the main contractor. In Italy and the Netherlands for the client, as client representative at the manufacturer. Client names stay confidential.
+ Ask for a quote Stages
+ 2017–2023 Poland
+ Steel structure production: welding procedures, production organisation, robotic welding cells; welding advisory for an industrial gas company.
+ 2023 Germany, near Halle and Leipzig
+ Welding quality engineer on boiler and piping erection, for a subcontractor to the main contractor: pressure tests, final documentation.
+ 2023–2024 Norway, Porsgrunn and Bergen
+ Welding engineer on steel bridges, for a subcontractor to the main contractor: inspection plans, documentation, welder tests.
+ 2024–2025 Poland, Bydgoszcz
+ Welding coordinator for power plant piping to PED, for a subcontractor to the main contractor: subcontractors, NCRs, NDT and pressure tests.
+ 2025–2026 Italy, near Bergamo; Netherlands, Maasvlakte
+ Client representative at manufacturers of offshore wind structures to DNV rules: monopiles and support structure parts.
+ 2026 TÜV Rheinland Polska
+ Technical expert in welding.
+ + Other places
+ Gdańsk, Szczecin, Poznań, Zielona Góra, Przemków, Panowice, Zabrze, Poprad, Tapolca, Trieste, Bistrița, Ploiești, Varna, Stara Zagora, Esbjerg and Copenhagen.
+ Contractor side: welding coordination and quality with subcontractors to the main contractor. Client side: surveillance of the manufacturer on behalf of the buyer.
+ Map of past work
+ Coverage Project locations Base
+ By car
+ Direct flight
+ On request
+ Airport with a flight from Kraków
+ Worked here
+ Place of work
+ Poland
+ Base. We cover the whole of Poland. Within 150 km of Kraków travel is included in the day rate.
+ Experience: steel structures, power plant piping to PED, steel ducts, pipe manifolds and the power sector.
+ See the map and distances 
+ Piping and power
+ Power plant piping to PED in Poland, boilers and piping in Germany: welding coordination, NCRs, pressure tests, final documentation.
+ Industrial piping to EN 13480: NDT, pressure test, documents 
+ Offshore
+ Client-side surveillance at manufacturers of monopiles and offshore wind structures to DNV: materials, preheat, parameters, dimensions, NDT extent.
+ Offshore welding inspection to DNV rules 
+ Steel structures and bridges
+ Steel bridges in Norway: inspection plans, document files, welder tests. Before that, several years running steel structure production.
+ Steel structures to EN 1090-2: EXC, NDT, coordination 
+ Boiler module inspection
+ Before boiler modules are shipped we check the coating, marking of parts and protection of nozzles.
+ Water-tube boilers to EN 12952: NDT and pressure test 
+ Procedures and welders
+ We check that welder qualifications cover the joints in the design. We point out gaps and the tests needed.
+ EN ISO 3834: quality requirements for welding 
+ Working with TÜV Rheinland
+ Since November 2026 Jan Tabaczyński has worked with TÜV Rheinland Polska as a technical expert in welding. SpecVisit remains an independent company. Jobs for TÜV are confidential and are not described here.
+ Inspection photos
+ Photos from our jobs, with no company names or project numbers. Click to enlarge.
+ Fillet weld measured with a gauge.
+ Inside of a nozzle checked with a torch before shipment.
+ Tube panels before protection and packing.
+ Skid with piping and instruments during the FAT.
+ Web butt weld of a bridge girder, Norway.
+ UT of a monopile circumferential weld.
+ Ultrasonic testing (UT) of a longitudinal weld.
+ Monopile production hall.
+ Longitudinal shell weld after grinding.
+ Gauge during a piping pressure test, Germany.
+ RT films with weld identification.
+ Inside a boiler during piping erection.
+ Yard of an offshore steel fabricator in Italy.
+ Offshore structure part in the shop, before welding.
+ Pipe rack at a power plant in winter.
+ Pipe butt weld under a torch.
+ Large-bore elbows before the field weld.
+ Weld preparation on a heavy-wall pipe.
+ Line with a valve on the pipe rack, after painting.
+ Fillet weld on a beam. Side light shows the shape of the cap.
+ Stack and stairs after erection.
+ Piping in the plant, between scaffolds.
+ Calliper check before welding.
+ Light from the side shows what you cannot see from above.
+ The root, seen from inside the pipe.
+ Pores on the weld surface. The tape shows which length to repair.
+ A numbered weld. The documents start from this number.
+ Rust and spatter. Both must go before painting.
+ A pipeline after installation, seen from the walkway.
+ The bevel before welding.
+ Open pipe ends in the yard collect sand.
+ A weld in a place that is hard to see.
+ Common reasons a delivery is stopped
+ Situations from inspections at manufacturers.
+ A new welding station starts before anyone checks the parameters.
+ A repair begins without a procedure and without approval.
+ NDT is done too soon after welding.
+ The heat number disappears when the plate is cut.
+ The corrosion protection is in the documents but not on the product.
+ Two versions of the packing list are in use.
+ Qualifications
+ Engineer in foundry and welding engineering AGH University of Krakow, Wrocław University of Science and Technology International Welding Engineer (IWE) Gliwice, diploma 2023, no expiry Visual testing VT level 2, EN ISO 9712, multi-sector, with PED approval Valid until May 2028 Visual testing level 2, EN ISO 9712, with PED approval Valid until May 2028 SCC for supervisors Valid until September 2028 VCA for supervisors (VOL) Valid until February 2036
+
+## Contact and quote | SpecVisit
+URL: https://specvisit.com/contact/
+
+Inspection enquiry
+ A few sentences are enough: product, standard, location and date. Leave out confidential details. We reply by e-mail with scope, price and date.
+ E-mail Company (optional) What do you need? ITP W and H points at the manufacturer Pressure test witness Document review Supplier audit or bidder verification Expediting Welder tests or qualification Final inspection before shipment Surveillance of a whole order Factory acceptance test (FAT) Review of NDT reports Not sure yet Supplier’s town (optional) Preferred date (optional) Scope of inspection Website Send the enquiry 
+ Jan Tabaczyński
+ Engineer in foundry and welding engineering AGH University of Krakow, Wrocław University of Science and Technology International Welding Engineer (IWE) Gliwice, diploma 2023, no expiry Visual testing VT level 2, EN ISO 9712, multi-sector, with PED approval Valid until May 2028 Visual testing level 2, EN ISO 9712, with PED approval Valid until May 2028 SCC for supervisors Valid until September 2028 VCA for supervisors (VOL) Valid until February 2036 Company details
+ Business Jan Tabaczyński, SpecVisit Registered address ul. Piaskowa 12, 64-300 Nowy Tomyśl, Poland Tax ID (NIP) 7882029900 Inspections start from Kraków E-mail contact@specvisit.com Privacy
+ We collect only what you type into the form and use it only to reply to you. Privacy policy
+
+## Inspekcja u dostawcy w jeden dzień, raport tego samego dnia | SpecVisit
+URL: https://specvisit.com/pl/
+
+Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
+ Reprezentujemy zamawiającego w zakładzie producenta. Weryfikujemy jakość wykonania, postęp produkcji i dokumentację odbiorową, uczestniczymy w próbach i sprawdzamy gotowość wyrobu do wysyłki. W raporcie wskazujemy, co sprawdziliśmy, jakie niezgodności wykryliśmy i które kwestie wymagają decyzji przed odbiorem. Inspekcje prowadzi Jan Tabaczyński, międzynarodowy inżynier spawalnik (IWE).
+ Raport w dniu wizyty
+ IWE, VT 2 z zatwierdzeniem PED
+ Z Krakowa: Polska i Europa
+ Dzień inspekcji od 550 €
+ Sprawdź dostępność i koszt wizyty Zobacz przykładowe raporty Co sprawdzamy podczas krótkiej wizyty
+ Status produkcji (expediting)
+ Stan wykonania względem harmonogramu, zdjęcia, ryzyka dla terminu. Na zlecenie jednorazowo lub cyklicznie.
+ Kontrola przed wysyłką
+ Każda pozycja z listą pakową, oznaczenia, zaślepki, mocowanie na ramie. Wiesz, co jedzie, a co zostaje.
+ Czystość i zabezpieczenie rur przed wysyłką
+ Sprawdzamy czystość dostępnych powierzchni wewnętrznych oraz zabezpieczenie końców rur i króćców zgodnie z zamówieniem, w tym inhibitor korozji, jeśli jest wymagany.
+ Próba ciśnieniowa
+ Udział jako świadek z własnym manometrem kontrolnym: ciśnienie, czas, szczelność, protokół.
+ Skid lub moduł z rurociągami
+ Przed odbiorem sprawdzamy kompletność wyposażenia, położenie króćców i zgodność przyłączy z zatwierdzonym rysunkiem.
+ Uwagi do teczki odbiorowej, z naszych odbiorów Dokument Uwaga 
+ Raport RT, spoina S23 Film nieczytelny, badanie do powtórzenia 
+ Raport RT, spoina S18 Ekspozycja dla złej średnicy rury 
+ Teczka rurociągu Brak filmu RT dla spoiny S3.4 
+ Atesty 3.1, 6 elementów 3 elementy bez nabitego numeru wytopu 
+ Packing list Dwie niekontrolowane wersje, różne masy 
+ Uwagi z rzeczywistych odbiorów, bez danych klienta i projektu Wstępny przegląd dokumentacji
+ Porównujemy wykaz wymaganych dokumentów z przekazaną teczką odbiorową. Wskazujemy brakujące raporty, nieaktualne rewizje i rozbieżności w oznaczeniach.
+ Również
+ Audyt dostawcy lub oferenta przed zamówieniem: certyfikaty, spawacze, sprzęt, przykładowa dokumentacja
+ Punkty W i H z ITP oraz odbiory fabryczne (FAT)
+ Testy i egzaminy spawaczy na miejscu
+ Nadzór spawalniczy według PED, EN 13480, EN 13445, EN 1090 i EN ISO 3834
+ Ocena raportów NDT i świadek badań w laboratorium, także z inspektorem 3. stopnia
+ Jak to działa
+ 1 Przesyłasz dane
+ Adres zakładu, zamówienie, rysunek lub ITP, lista pakowa. Wystarczy e-mail.
+ 2 Potwierdzamy termin i koszt
+ Sprawdzamy dojazd i to, czy powrót tego samego dnia jest możliwy. Cenę znasz przed zleceniem.
+ 3 Wizyta u dostawcy
+ Zwykle 4 do 8 godzin na miejscu. Ustalenia na bieżąco z dostawcą i z Tobą.
+ 4 Raport ze zdjęciami
+ W dniu wizyty: co sprawdzono, co jest otwarte i co wymaga Twojej decyzji.
+ Co już robiliśmy
+ Holandia, Maasvlakte Monopale offshore: przedstawiciel klienta u wytwórcy.
+ Włochy, Bergamo i Triest Konstrukcje offshore według DNV, konstrukcje dźwigów offshore w stoczni.
+ Bułgaria, Warna Inspekcja wykonania skidów.
+ Rumunia, Ploiești Inspekcje spawania rurociągów na budowie.
+ Węgry, Tapolca Inspekcja konstrukcji stalowych po dostawie z Chin.
+ Polska, Bydgoszcz Rurociągi elektrowni według PED: koordynacja spawania u podwykonawcy.
+ Niemcy i Norwegia Kotły i rurociągi, stalowe mosty: jakość spawania po stronie wykonawcy.
+ Zabrze, Panowice Wdrożenia i audyty EN 1090.
+ Słowacja i Rumunia, Poprad i Bistrița Reklamacja drutu spawalniczego, próby nowego drutu.
+ Doświadczenie i zdjęcia 
+ Kto prowadzi inspekcje
+ Jan Tabaczyński, inżynier odlewnictwa i spawalnictwa, międzynarodowy inżynier spawalnik (IWE). Pracował po obu stronach odbioru: w Niemczech, Norwegii i w Bydgoszczy po stronie wykonawcy, u podwykonawców generalnych wykonawców; we Włoszech i w Holandii po stronie klienta, jako przedstawiciel klienta u wytwórcy.
+ Uprawnienia
+ Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036 Obszar działania
+ Baza to Kraków. Samochodem dojeżdżamy do Niemiec, Czech, Słowacji, Austrii i na Węgry, samolotem tam, dokąd lata się z Krakowa bez przesiadki.
+ Zasięg Miejsca realizacji Baza
+ Samochodem
+ Lot bez przesiadki
+ Na zapytanie
+ Lotnisko z lotem z Krakowa
+ Miejsca realizacji
+ Miejsce pracy
+ Polska
+ Baza. Obsługujemy całą Polskę. Do 150 km od Krakowa dojazd jest w cenie dnia.
+ Doświadczenie: konstrukcje stalowe, rurociągi elektrociepłowni według PED, kanały stalowe, kolektory rurowe i energetyka.
+ Cennik startowy
+ Ceny promocyjne na start firmy, netto, ważne do 30 czerwca 2027 r. Fakturujemy w EUR lub PLN. Zakres i cenę potwierdzamy przed zleceniem.
+ Przegląd dokumentacji
+ Zdalnie: WPS i WPQR, kwalifikacje spawaczy, atesty, plan NDT, ITP lub teczka końcowa. Lista braków z odniesieniem do normy w 3 dni robocze.
+ 250–450 € Dzień inspekcji w Polsce
+ Do 8 godzin u wytwórcy, raport w dniu wizyty. Dojazd do 150 km od Krakowa w cenie, dalszy według odległości.
+ 550–750 € Inspekcja za granicą
+ Plus koszty podróży i noclegu według rzeczywistych kosztów. Samochodem: DE, CZ, SK, AT, HU. Lotem bezpośrednim z Krakowa: m.in. IT, NL, DK, NO, RO, BG.
+ 750–950 € / dzień Świadek próby ciśnieniowej
+ Do 4 godzin u wytwórcy w Polsce, z własnym manometrem kontrolnym. Protokół z wartością Pt, czasem utrzymania i wynikiem.
+ od 390 € Testy i egzaminy spawaczy
+ Test umiejętności przed dopuszczeniem do produkcji albo egzamin według EN ISO 9606-1 na miejscu. Badania próbek według cennika laboratorium.
+ od 150 € / spawacz Nadzór nad zamówieniem
+ Plan kontroli, przegląd dokumentacji, do dwóch wizyt (start produkcji i odbiór), raport postępu produkcji, zamknięcie NCR i zwolnienie do wysyłki.
+ 1 490–2 490 € Audyt dostawcy lub weryfikacja oferenta
+ Dzień u wytwórcy w Polsce z raportem oceny dla kupującego. Za granicą według stawki dziennej plus koszty podróży.
+ od 550 € O co pytają kupujący
+ Ile kosztuje wizyta?
+ Dzień inspekcji w Polsce 550–750 € netto z dojazdem do 150 km od Krakowa, za granicą 750–950 € za dzień plus koszty podróży. Ceny startowe, ważne do 30 czerwca 2027 r.
+ Czy da się wrócić tego samego dnia?
+ Często tak: samochodem w Polsce, Czechach, na Słowacji i w części Niemiec, samolotem tam, gdzie jest poranny lot z Krakowa, a zakład leży blisko lotniska. Sprawdzamy to przed wyceną.
+ Jaki raport dostanę?
+ Raport po angielsku lub po polsku, ze zdjęciami: zakres, sprawdzone pozycje, niezgodności, otwarte punkty i zalecenie. Wysyłamy go w dniu wizyty.
+ Jak szybko możecie pojechać?
+ Zwykle w ciągu kilku dni roboczych. Napisz termin, potwierdzimy dostępność.
+ Czy wykonujecie badania NDT?
+ Badania wizualne tak (VT 2 według EN ISO 9712). RT, UT, MT i PT wykonuje laboratorium; sprawdzamy zakres i raporty, a na życzenie jesteśmy świadkiem.
+ Normy, według których pracujemy
+ Dyrektywa PED
+ Kategorie I–IV, moduły, zatwierdzenia EN 13480
+ Rurociągi: NDT 5–100 %, próba 1,43 × PS EN 13445
+ Zbiorniki: grupy badań 1–4 EN 12952
+ Kotły wodnorurowe: walczaki, komory, rury EN 1090
+ Konstrukcje: EXC2 10 %, EXC3 20 % EN ISO 3834
+ Wymagania jakości dla spawania DNV-OS-C401
+ Offshore: kategorie inspekcji Raporty NDT
+ VT, PT, MT, UT, RT: co zawiera raport
+
+## Jak zorganizować inspekcję u dostawcy w Polsce | SpecVisit
+URL: https://specvisit.com/pl/inspekcja-u-dostawcy-w-polsce/
+
+Jak zorganizować inspekcję u dostawcy w Polsce
+ Wpisz prawo do inspekcji do zamówienia i najpierw poproś o dokumenty spawalnicze. Potem wyślij inspektora trzy razy: na start spawania, przed malowaniem i przed załadunkiem.
+ Zapytaj o wycenę W zaznaczonym kręgu dzień inspekcji kosztuje od 550 € z dojazdem.
+ Pięć kroków, w tej kolejności
+ Wpisz inspekcję do zamówienia. Podaj prawo wstępu na halę, punkty zatrzymania, listę dokumentów i to, kto płaci za drugą wizytę, jeśli wyrób nie będzie gotowy. Gotowy zapis jest niżej. 
+ Przed wizytą poproś o dokumenty. Potrzebujesz rysunków, instrukcji i kwalifikacji technologii (WPS i WPQR), uprawnień spawaczy, atestów i planu badań NDT. Wiele problemów wychodzi już tutaj, zanim ktokolwiek wyjedzie. 
+ Termin dopasuj do etapu produkcji. Ustal, że dostawca powiadomi Cię o pierwszej spoinie, malowaniu i załadunku. Sama data w kalendarzu często kończy się pustym wyjazdem. 
+ Pozwól inspektorowi rozmawiać bezpośrednio z halą. Wcześniej zdecyduj, kto może wstrzymać pracę, a kto zwolnić wyrób. 
+ Zamknij uwagi, zanim wyjedzie ciężarówka. Każda uwaga wymaga odpowiedzi i dowodu. Po załadunku tracisz najmocniejszy argument. 
+ Prawo do inspekcji
+ Wklej to do zamówienia Kopiuj Kupujący lub wskazany przez niego inspektor ma prawo wstępu do zakładu w godzinach pracy, aby sprawdzić wykonanie, materiały i zapisy dotyczące tego zamówienia. Dostawca powiadamia z wyprzedzeniem co najmniej 5 dni roboczych o: (1) pierwszych spoinach produkcyjnych, (2) rozpoczęciu malowania, (3) załadunku. Malowanie i załadunek można rozpocząć dopiero po pisemnym zwolnieniu albo gdy uzgodniony termin minął bez wizyty. Jeśli wyrób nie jest gotowy w zgłoszonym terminie, dostawca pokrywa koszt ponownej wizyty. Przed pierwszą spoiną produkcyjną dostawca przesyła WPS, WPQR, uprawnienia spawaczy, atesty materiałowe i plan badań NDT.
+ Poproś prawnika, żeby sprawdził ten zapis z warunkami Twojej umowy.
+ Kiedy wysłać inspektora
+ Etap Co można jeszcze poprawić Na co już za późno 
+ Pierwsze spoiny Technologię, parametry, podgrzewanie, uprawnienia spawaczy Na nic 
+ Przed malowaniem Wady spoin, brakujące NDT, wymiary Spoiny w zamkniętych profilach 
+ Przed załadunkiem Brakujące części, oznaczenia, pakowanie, dokumenty Wady pod farbą 
+ Przy jednej wizycie wybierz moment przed malowaniem. Przy dwóch dodaj pierwsze spoiny.
+ Kto może to zrobić
+ Inspektor Kiedy warto Na co uważać 
+ Duża firma inspekcyjna Potrzebujesz kilku branż, krajów albo jednostki notyfikowanej Zapytaj o nazwisko i certyfikaty osoby, która przyjedzie 
+ Lokalny inżynier spawalnik Chcesz jednej osoby od rysunków do załadunku Jedna osoba ma jeden kalendarz, więc rezerwuj wcześnie 
+ Twój własny inżynier Najważniejsza jest znajomość wyrobu Podróż i hotel dla jednodniowej kontroli 
+ Kontroler dostawcy Codzienne kontrole między wizytami Sprawdza pracę własnej firmy 
+ Co dostajesz w raporcie
+ Każda uwaga mówi, gdzie jest problem, jakie jest wymaganie i co dalej. To wymyślony przykład:
+ Miejsce Uwaga Wymaganie Co dalej 
+ Spoina 14, rysunek 203 Podtopienie 0,8 mm na długości 40 mm EN ISO 5817, poziom B Naprawa i ponowne badanie wizualne przed malowaniem 
+ Kiedy nie jesteśmy właściwym wyborem
+ Potrzebujesz certyfikatu jednostki notyfikowanej. Możemy przygotować dokumenty, ale certyfikat wydaje tylko jednostka.
+ Potrzebujesz badań RT lub UT. To robi laboratorium. Sprawdzamy zakres badań i raporty.
+ Potrzebujesz kilku inspektorów tego samego dnia.
+ Inspekcje u wytwórców w Polsce
+ Wizyty w uzgodnionych punktach ITP, raport w dniu wizyty, po polsku lub angielsku.
+ Wzór do tego etapu: Raport z inspekcji 
+ Krótkie odpowiedzi
+ Czy dostawca zgodzi się na mojego inspektora?
+ Firmy, które eksportują, zwykle są do tego przyzwyczajone. Wpisz prawo do inspekcji w zamówieniu, bo bez niego mogą odmówić albo doliczyć koszt.
+ Czy wystarczy kontrola zdalna?
+ Dokumenty można sprawdzić zdalnie, spoin nie. Zdjęcie pokazuje tylko to, co ktoś chciał pokazać.
+ Jakie regiony obsługujecie?
+ Całą Polskę. Siedziba w Krakowie, Śląsk jest blisko. Dojazd na Wybrzeże wyceniamy osobno.
+
+## PED 2014/68/UE: kategorie, moduły, wymagania dla spawania | SpecVisit
+URL: https://specvisit.com/pl/dyrektywa-ped-kategorie-wymagania/
+
+Dyrektywa PED 2014/68/UE: kategorie i wymagania dla spawania
+ Kategoria I–IV wynika z rodzaju urządzenia, grupy płynu, PS oraz V albo DN (art. 13, załącznik II). Od kategorii II technologie spawania i spawaczy zatwierdza strona trzecia, od kategorii III także personel NDT (załącznik I, pkt 3.1.2 i 3.1.3).
+ Zapytaj o wycenę Sprawdź wymagania Zbiorniki, gazy grupy 1: granice kategorii z załącznika II, tablica 1.
+ Punkty kontroli
+ 1 Grupa płynu
+ Grupa 1 lub 2 według art. 13 i klasyfikacji CLP; mieszaniny według składnika najbardziej niebezpiecznego.
+ 2 PS i V albo DN
+ Ciśnienie maksymalne dopuszczalne i pojemność lub średnica nominalna z dokumentacji, nie z oferty.
+ 3 Kategoria i moduł
+ Właściwa tablica załącznika II i moduł z art. 14; numer jednostki notyfikowanej na tabliczce.
+ 4 Zatwierdzenia strony trzeciej
+ WPQR i spawacze od kategorii II, personel NDT od kategorii III (załącznik I, 3.1.2 i 3.1.3).
+ 5 Atesty materiałowe
+ Dla głównych części ciśnieniowych kategorii II–IV certyfikat 3.1 według EN 10204 (załącznik I, 4.3).
+ 6 Próba i dokumenty
+ Ciśnienie próby, protokół, deklaracja zgodności UE i instrukcja użytkowania.
+ Kiedy urządzenie podlega PED (art. 4 ust. 1)
+ Urządzenie i medium Płyny grupy 1 Płyny grupy 2 
+ Zbiornik: gaz, para, ciecz o prężności pary > 0,5 bar V > 1 L i PS·V > 25 bar·L albo PS > 200 bar (tablica 1) V > 1 L i PS·V > 50 bar·L albo PS > 1000 bar (tablica 2) 
+ Zbiornik: ciecz o prężności pary ≤ 0,5 bar V > 1 L i PS·V > 200 bar·L albo PS > 500 bar (tablica 3) PS > 10 bar i PS·V > 10 000 bar·L albo PS > 1000 bar (tablica 4) 
+ Rurociąg: gaz, para, ciecz o prężności pary > 0,5 bar DN > 25 (tablica 6) DN > 32 i PS·DN > 1000 bar (tablica 7) 
+ Rurociąg: ciecz o prężności pary ≤ 0,5 bar DN > 25 i PS·DN > 2000 bar (tablica 8) PS > 10 bar, DN > 200 i PS·DN > 5000 bar (tablica 9) 
+ Urządzenie ogrzewane, para lub woda > 110 °C, V > 2 L tablica 5 tablica 5 
+ PED obejmuje urządzenia o PS > 0,5 bar. Poniżej progów z tabeli urządzenie wykonuje się według dobrej praktyki inżynierskiej (art. 4 ust. 3), bez znaku CE.
+ Grupa 1 to płyny niebezpieczne według rozporządzenia CLP: wybuchowe, gazy łatwopalne, gazy utleniające, ciecze łatwopalne, substancje toksyczne (art. 13 ust. 1 lit. a). Grupa 2 to wszystkie pozostałe, na przykład woda, para wodna, azot, powietrze.
+ Moduły oceny zgodności (art. 14)
+ Kategoria Moduły Jednostka notyfikowana 
+ I A Nie 
+ II A2, D1, E1 Tak 
+ III B + D, B + F, B + E, B + C2, H Tak 
+ IV B + D, B + F, G, H1 Tak 
+ Załącznik I: wymagania dla wytwarzania
+ Punkt Wymaganie Kategorie 
+ 3.1.2 Technologie łączenia nierozłącznego i personel zatwierdzone przez stronę trzecią: jednostkę notyfikowaną albo uznaną organizację strony trzeciej (RTPO) II, III, IV 
+ 3.1.3 Personel NDT zatwierdzony przez organizację strony trzeciej uznaną przez państwo członkowskie III, IV 
+ 3.1.4 Obróbka cieplna, jeśli wytwarzanie zmienia właściwości materiału wszystkie 
+ 3.1.5 Identyfikowalność materiału części ciśnieniowych od odbioru do próby końcowej wszystkie 
+ 3.2.2 i 7.4 Próba hydrauliczna: większa z wartości 1,25 × najwyższe obciążenie w eksploatacji (z PS i TS) oraz 1,43 × PS wszystkie, kat. I seryjnie statystycznie 
+ 4.3 Dokument producenta materiału; dla głównych części ciśnieniowych certyfikat kontroli określonego produktu (w praktyce EN 10204 3.1) II, III, IV 
+ Co sprawdzamy u wytwórcy urządzeń PED
+ Kategorię w dokumentacji: grupa płynu, PS, V lub DN i właściwa tablica załącznika II
+ Moduł i jednostkę notyfikowaną: numer na tabliczce, zakres certyfikatu
+ WPQR i certyfikaty spawaczy: kto je wystawił, czy zakres obejmuje materiał, grubość, średnicę i pozycję
+ Certyfikaty personelu NDT według EN ISO 9712, dla kategorii III i IV zatwierdzenie RTPO
+ Atesty 3.1 głównych części ciśnieniowych i przeniesienie numerów wytopów
+ Obróbkę cieplną: procedurę, wykres, termopary
+ Próbę ciśnieniową: obliczone Pt, manometry, czas, protokół
+ Deklarację zgodności UE, tabliczkę i instrukcję użytkowania
+ Normy zharmonizowane dają domniemanie zgodności: EN 13480 dla rurociągów, EN 13445 dla zbiorników, EN 12952 dla kotłów wodnorurowych. Wymagania jakości dla spawania opisuje EN ISO 3834 .
+ Niezależna weryfikacja kategorii PED
+ Kategorię wyznaczamy z grupy płynu, PS oraz V albo DN według załącznika II. Błędna kategoria oznacza niewłaściwy moduł, brak wymaganych zatwierdzeń strony trzeciej i niewłaściwe atesty.
+ Wzór do tego etapu: ITP, plan kontroli i badań 
+ Krótkie odpowiedzi
+ Czy kategoria PED decyduje o zakresie NDT?
+ Dla rurociągów tak: EN 13480-5, tablica 8.2-1, zmienia zakres z kategorią. Dla zbiorników decyduje grupa badań i współczynnik złącza z EN 13445-5, a nie kategoria.
+ Kto zatwierdza WPQR w kategorii I?
+ PED nie wymaga tu strony trzeciej (załącznik I, pkt 3.1.2). EN 13480-4, tablica 9.3.1-1, wymaga dla kategorii I kwalifikacji według EN ISO 15614-1 lub 15613, chyba że specyfikacja projektu dopuszcza EN ISO 15611 lub 15612.
+ Co z urządzeniem poniżej progów PED?
+ Art. 4 ust. 3: projekt i wykonanie według dobrej praktyki inżynierskiej, instrukcja użytkowania, oznaczenie producenta, bez znaku CE i bez deklaracji zgodności UE.
+ Czy SpecVisit jest jednostką notyfikowaną?
+ Nie. Pracujemy po stronie kupującego jako przedstawiciel klienta. Sprawdzamy wyrób i dokumenty, zanim zobaczy je jednostka notyfikowana i zanim wyrób wyjedzie.
+ Źródła
+ Dyrektywa 2014/68/UE (PED), Dz.U. UE L 189 z 27.6.2014 
+ Wytyczne dotyczące stosowania dyrektywy 2014/68/UE, Komisja Europejska
+
+## EN 13480: zakres NDT, próba i dokumenty rurociągów | SpecVisit
+URL: https://specvisit.com/pl/en-13480-rurociagi-ndt-proba/
+
+Rurociągi przemysłowe według EN 13480: NDT, próba, dokumenty
+ EN 13480-5, tablica 8.2-1: VT 100 % spoin; RT lub UT spoin obwodowych 5 % w kategorii I i II oraz 10 % w kategorii III dla stali grup 1.1, 1.2 i 8.1. Próba hydrauliczna: większa z wartości 1,43 × PS i 1,25 × PS × ftest / f, co najmniej 30 minut.
+ Zapytaj o wycenę Sprawdź wymagania Punkty kontroli
+ 1 Kołnierz
+ Otwory na śruby w osi, powierzchnia uszczelniająca czysta i bez zajarzeń łuku.
+ 2 Odgałęzienie
+ Bez zadziorów po wierceniu w środku, spoina pełna na całym obwodzie.
+ 3 Spoina czołowa
+ Liczy się do procentu NDT. Numer spoiny i znak spawacza muszą być czytelne.
+ 4 Kolano
+ Bez uskoku ścianek w środku, numer wytopu zgodny z atestem.
+ 5 Grań
+ Przy stali nierdzewnej bez ciemnych tlenków, gaz formujący sprawdzony miernikiem tlenu.
+ 6 Koniec linii
+ Objęty próbą ciśnieniową, odpowietrzony, śruby dokręcone.
+ Zakres NDT spoin obwodowych (tablica 8.2-1)
+ Grupa materiału Kategoria I Kategoria II Kategoria III 
+ 1.1, 1.2, 8.1 (np. P235GH, P265GH, 1.4404) RT/UT 5 % RT/UT 5 % RT/UT 10 % 
+ 1.3 do 1.5, 2, 4, 5.1, 5.2, 8.2, 8.3, 9, 10 (np. 13CrMo4-5, duplex), ścianka ≤ 30 mm MT/PT 5 %, RT/UT 10 % MT/PT 5 %, RT/UT 10 % MT/PT 5 %, RT/UT 10 % 
+ jak wyżej, ścianka > 30 mm MT/PT 10 %, RT/UT 10 % MT/PT 10 %, RT/UT 10 % MT/PT 10 %, RT/UT 10 % 
+ 3, 5.3, 5.4, 6, 7 (np. P91), ścianka ≤ 30 mm MT/PT 10 %, RT/UT 25 % MT/PT 25 %, RT/UT 25 % MT/PT 100 %, RT/UT 25 % 
+ jak wyżej, ścianka > 30 mm MT/PT 25 %, RT/UT 25 % MT/PT 25 %, RT/UT 25 % MT/PT 100 %, RT/UT 25 % 
+ EN 13480-5:2017+A1:2019, tablica 8.2-1. Grupy materiałów według CEN ISO/TR 15608. VT zawsze 100 %. Wyższe wartości obowiązują przy pełzaniu lub zmęczeniu i przy próbie pneumatycznej 1,1 × PS. Grupy 5.3, 5.4 i 6 powyżej 30 mm: dodatkowo UT na wady poprzeczne (EN ISO 17640, poziom C).
+ Odgałęzienia, spoiny pachwinowe i wzdłużne
+ Spoina Wymaganie Punkt 
+ Odgałęzienie Badania objętościowe tylko przy odgałęzieniu > DN 100 i grubości > 15 mm, oba warunki. Grupy 1.1, 1.2, 8.1: 10 % w kat. III tabl. 8.2-1 
+ Kielichowa i pachwinowa MT/PT: grupy 1.1, 1.2, 8.1: 10 % w kat. III; grupy 3, 5.3, 5.4, 6, 7: 25 % w kat. I i II, 100 % w kat. III tabl. 8.2-1 
+ Wzdłużna, z ≤ 0,7 Tylko VT tabl. 8.3-1 
+ Wzdłużna, 0,7 < z ≤ 0,85 VT 100 %, MT/PT 10 %, RT/UT 10 % tabl. 8.3-1 
+ Wzdłużna, z > 0,85 VT, MT/PT i RT/UT po 100 % tabl. 8.3-1 
+ Napawane końce rur 100 % badań wewnętrznych i powierzchniowych 7.3.5 
+ Jak wybiera się spoiny do próby
+ Partia to spawacz plus WPS. Spoiny do próby wybiera się losowo i reprezentatywnie dla partii (8.1.2). 
+ Każdy spawacz w próbie. Co najmniej jedna spoina zbadana na całej długości. 
+ Wada w spoinie z próby. Dwie kolejne spoiny z tej samej partii, tą samą metodą (8.1.3). 
+ Kolejna wada. Znowu dwie spoiny. Jeśli i tu jest wada, bada się całą partię. 
+ Naprawa. Te same metody NDT. Najwyżej dwie naprawy w tym samym miejscu, potem wycięcie spoiny (8.6). 
+ Poziom jakości i personel NDT
+ Warunki pracy VT MT/PT RT/UT 
+ Standardowe C C C 
+ Zmęczenie B B C 
+ Pełzanie B B B 
+ Poziomy według EN ISO 5817, EN 13480-5 tablica 8.4.2-1. UT wykonuje i ocenia osoba z co najmniej poziomem 2 EN ISO 9712. Dla VT certyfikat EN ISO 9712 nie jest wymagany, wymagana jest wiedza o normach (8.4.3). MT jest zalecane dla stali ferrytycznych, PT dla austenityczno-ferrytycznych.
+ Spawanie według EN 13480-4
+ Temat Wymaganie Punkt 
+ Spawacze EN ISO 9606-1, operatorzy EN ISO 14732. W kat. II i III bez przedłużania kwalifikacji według EN ISO 9606-1, 9.3 c) 9.1.1 
+ Koordynacja i jakość Koordynator spawania (EN ISO 14731), wytwórca spełnia EN ISO 3834-3 9.1.2, 5.2.6 
+ WPQR, kat. II i III EN ISO 15614-1 lub 15613, zatwierdzone przez niezależną organizację: jednostkę notyfikowaną lub RTPO tabl. 9.3.1-1 
+ WPQR, kat. I EN ISO 15614-1 lub 15613; EN ISO 15611 lub 15612 tylko gdy pozwala specyfikacja projektu tabl. 9.3.1-1 
+ Jakość spoin Poziom C według EN ISO 5817; przy pełzaniu i zmęczeniu powierzchnia na poziomie B 9.2 
+ Podgrzewanie Temperatura z WPS przy sczepianiu i przez całe spawanie, mierzona przyrządem lub kredą 9.11.1 
+ Pierścienie podkładkowe Trwałe zakazane w kat. III; w kat. I i II szczelina do 0,4 mm 9.12.2 
+ Uchwyty tymczasowe Kwalifikowana WPS, usuwane cięciem lub szlifowaniem, nie młotkiem, bez pocienienia poniżej grubości obliczeniowej 9.13.2 
+ PWHT grup 1.1 do 1.3 Od 35 mm grubości miarodajnej: 550 do 600 °C, w minutach równa w, co najmniej 60 min tabl. 9.14.1-1 
+ Identyfikacja Znak spawacza przy spoinie albo zapis w dokumentacji 9.15 
+ Próba ciśnieniowa (EN 13480-5, 9.3.2)
+ Pt nie mniejsze niż większa z wartości 1,25 × PS × ftest / f oraz 1,43 × PS
+ Podnoszenie do około 50 % Pt, potem stopnie po około 10 %
+ Utrzymanie Pt co najmniej 30 minut, potem obniżenie do PS i oględziny wszystkich spoin
+ Manometr o zakresie około 2 × ciśnienie próby, nie mniej niż 1,5 × i nie więcej niż 4 ×, wzorcowany
+ Zalecany zawór bezpieczeństwa nastawiony na 1,1 × Pt
+ Stal austenityczna: halogenki w wodzie do 50 mg/l
+ Spoiny odkryte, bez izolacji, dopuszczalny podkład antykorozyjny
+ Po naprawie próbę powtarza się
+ Próba pneumatyczna tylko gdy hydrauliczna jest szkodliwa lub niewykonalna, z dodatkowymi NDT według tablicy 9.3.3-1
+ Udział w próbie. Uczestniczymy w próbach jako świadek, z własnymi manometrami kontrolnymi. Pt, czas utrzymania, numery manometrów i wynik oględzin trafiają do protokołu.
+ Dokumentacja końcowa (tablica 9.4-1)
+ Schemat P&ID i zestawienie warunków projektowych i pracy
+ Rysunki, izometrie, podpory
+ Wykazy części i atesty materiałów (w kat. I według decyzji wytwórcy)
+ Dokumentacja armatury i osprzętu
+ Dokumenty spawalnicze, NDT i obróbki cieplnej
+ Protokół próby ciśnieniowej
+ Dane oznakowania
+ Deklaracja zgodności projektu i deklaracja zgodności wykonania
+ Instrukcja eksploatacji; dla kat. I do III deklaracja zgodności UE według PED
+ NDT i dokumenty dla rurociągów
+ Wklej to do zamówienia Kopiuj Zakres NDT według EN 13480-5:2017+A1:2019, tablica 8.2-1, dla kategorii podanej na izometrykach. Kupujący lub jego inspektor uczestniczy w wyborze spoin do badań. Raport NDT zawiera numer spoiny, znak spawacza, datę i godzinę spawania oraz badania. Dokumentacja końcowa według tablicy 9.4-1 jest warunkiem zwolnienia do wysyłki.
+ Próba ciśnieniowa z udziałem inspektora
+ Uczestniczymy w próbie jako świadek, z własnym manometrem kontrolnym. Sprawdzamy granice układu, odpowietrzenie, Pt, czas utrzymania i oględziny spoin przy PS.
+ Wzór do tego etapu: Protokół próby ciśnieniowej 
+ Krótkie odpowiedzi
+ Kto wybiera spoiny do badań?
+ Wytwórca, losowo i reprezentatywnie dla każdej partii (8.1.2). Jeśli umowa tak stanowi, wybór uzgadnia się z inspektorem kupującego. Inspektor sprawdza, czy próba obejmuje każdego spawacza.
+ Ile badań dla kategorii 0?
+ Pkt 8.2.1: dla kategorii 0 i rurociągów do 0,5 bar zakres ma zapewnić jakość spoin; przy badaniach objętościowych zaleca się co najmniej 2 %. Dla kat. I ze stali 1.1, 1.2 i 8.1 umowa może przyjąć 2 %, jeśli wytwórca ma dobre doświadczenie.
+ EN 13480 czy ASME B31.3?
+ Na rynek UE rurociąg podlegający PED wykonuje się zwykle według EN 13480, normy zharmonizowanej. B31.3 można stosować, ale wtedy wytwórca sam wykazuje spełnienie zasadniczych wymagań PED, np. dla prób i atestów.
+ Źródła
+ EN 13480-4:2017, Rurociągi przemysłowe metalowe, wytwarzanie i montaż
+ EN 13480-5:2017+A1:2019, Rurociągi przemysłowe metalowe, kontrola i badania
+ Dyrektywa 2014/68/UE (PED), Dz.U. UE L 189 z 27.6.2014
+
+## EN 13445: grupy badań, NDT, tolerancje i próba zbiorników | SpecVisit
+URL: https://specvisit.com/pl/en-13445-zbiorniki-cisnieniowe-ndt/
+
+Zbiorniki ciśnieniowe według EN 13445: grupy badań, NDT, próba
+ Zakres NDT wynika z grupy badań (EN 13445-5, tablica 6.6.1-1), a ta ze współczynnika złącza z w obliczeniach. Grupy 1 i 2: z = 1. Grupa 3: z = 0,85, 25 % lub 10 % spoin miarodajnych. Grupa 4: z = 0,7, tylko VT, z ostrymi ograniczeniami.
+ Zapytaj o wycenę Sprawdź wymagania Punkty kontroli
+ 1 Spoina wzdłużna
+ Spoina miarodajna dla współczynnika złącza z. Zakres NDT według grupy badań, w grupie 1 100 %.
+ 2 Spoina dna z płaszczem
+ Przesunięcie krawędzi z przejściem 1 : 4, kształt i grubość dna po formowaniu.
+ 3 Skrzyżowanie spoin
+ Badanie objętościowe obejmuje skrzyżowania spoin wzdłużnych i obwodowych.
+ 4 Króciec
+ Pełny przetop, jeśli wymaga go rysunek; wysokość, kąt i rozstaw otworów kołnierza.
+ 5 Tabliczka
+ PS, TS, V, rok i numer fabryczny, od kategorii II numer jednostki notyfikowanej. Znaki co najmniej 5 mm.
+ 6 Podpora
+ Spoina do płaszcza ciśnieniowego: kwalifikowana WPS i spawacz z właściwym zakresem.
+ Grupy badań (tablica 6.6.1-1)
+ Grupa Materiały z NDT spoin miarodajnych Ograniczenia z badań 
+ 1a 1 do 10 1 100 % brak 
+ 1b 1.1, 1.2, 8.1 1 100 % brak 
+ 2a 8.2, 9.1, 9.2, 9.3, 10 1 100 %, po doświadczeniu 10 % 30 mm (9.1, 9.2), 16 mm (9.3, 8.2, 10); spawanie w pełni zmechanizowane 
+ 2b 1.1, 1.2, 8.1 1 100 %, po doświadczeniu 10 % 50 mm (1.1, 8.1), 35 mm (1.2); spawanie w pełni zmechanizowane 
+ 3a 8.2, 9.1, 9.2, 10 0,85 25 % 30 mm (9.1, 9.2), 16 mm (8.2, 10) 
+ 3b 1.1, 1.2, 8.1 0,85 10 % 50 mm (1.1, 8.1), 30 mm (1.2) 
+ 4 1.1, 8.1 0,7 0 %, tylko VT 16 mm; od −10 do +300 °C (1.1), od −105 do +300 °C (8.1) 
+ EN 13445-5:2021+A1:2024. VT 100 % we wszystkich grupach. Procent dotyczy spoin każdego zbiornika. NDT pozostałych spoin: tablica 6.6.2-1. W zakresie pełzania tylko grupy 1c i 3c (załącznik F).
+ Grupa 4 tylko dla płynów grupy 2, PS ≤ 20 bar, PS·V ≤ 20 000 bar·L powyżej 100 °C lub ≤ 50 000 bar·L do 100 °C, mniej niż 500 pełnych cykli ciśnienia, zbiornik jednokomorowy z jednej grupy materiału. Wymaga wyższej próby ciśnieniowej.
+ Doświadczenie w grupie 2 (6.6.1.2.4): 25 kolejnych zbiorników albo 50 m spoin miarodajnych dla grup 1.1, 1.2 i 8.1; 50 zbiorników albo 100 m dla pozostałych. Naprawa spawaniem w trakcie oznacza start od zera.
+ Najpierw porównujemy z w obliczeniach z grupą badań na rysunku. Obliczenia z z = 1 przy badaniach jak w grupie 3 oznaczają ściankę za cienką w stosunku do zakresu badań.
+ Policz zakres NDT dla swojego zbiornika 
+ Tolerancje (EN 13445-4, rozdział 6)
+ Wymiar Tolerancja Punkt 
+ Średnica zewnętrzna, średnia z obwodu ± 1,5 % 6.4.1 
+ Owalizacja O = 2 (Dmax − Dmin) / (Dmax + Dmin) 1,5 % przy e/D < 0,01; 1,0 % przy e/D ≥ 0,01 6.4.2 
+ Odchylenie od osi płaszcza 0,5 % długości 6.4.3 
+ Przesunięcie powierzchni na spoinie przejście 1 : 4 na szerokości spoiny 6.3.1 
+ Spawanie (EN 13445-4)
+ Temat Wymaganie Punkt 
+ Jakość spawania co najmniej EN ISO 3834-3, koordynacja według EN ISO 14731 4.1 
+ Spawacze EN ISO 9606-1, operatorzy EN ISO 14732; kat. II do IV: egzaminator to kompetentna strona trzecia 8.4 
+ Płyty próbne produkcyjne dla miarodajnych spoin wzdłużnych i obwodowych płaszcza; próbki zależą od grupy materiału i grubości, np. 1.1 i 1.2 przy 12 do 35 mm: 3 próbki udarności w spoinie i makro 9.1, tabl. 9.3-1 
+ PWHT według tablicy 11.1-1 11 
+ Próba ciśnieniowa (EN 13445-5, 10.2.3)
+ Grupy 1 do 3: Pt to większa z wartości 1,25 × Pd × fa / fTd oraz 1,43 × PS, mierzona w najwyższym punkcie komory
+ Czas co najmniej 30 minut
+ Kryterium: brak ogólnego uplastycznienia i brak wycieków
+ Manometry wzorcowane co najmniej raz w roku, zakres od 1,5 × do 4 × ciśnienia próby
+ Grupa 4: wyższe ciśnienie według wzorów 10.2.3.3.2
+ Protokół: zbiornik, inspektor, Pt, medium i temperatura, czas, manometry, wnioski (10.2.3.10)
+ Udział w próbie. Uczestniczymy w próbach jako świadek, z własnymi manometrami kontrolnymi. Pt, czas utrzymania, numery manometrów i wynik oględzin trafiają do protokołu.
+ Oznakowanie (EN 13445-5, rozdział 11)
+ Tabliczka co najmniej 1 mm grubości, znaki co najmniej 5 mm, ciśnienie w barach. Bez bezpośredniego stemplowania blach cieńszych niż 6 mm i stali ulepszanych cieplnie cieńszych niż 12 mm.
+ O co poprosić
+ Rysunek z grupą badań i współczynnikiem z
+ Obliczenia wytrzymałościowe i ocenę projektu, jeśli wymaga jej moduł
+ Atesty 3.1 głównych części ciśnieniowych
+ WPS, WPQR i uprawnienia spawaczy
+ Raporty NDT z mapą spoin
+ Raporty płyt próbnych
+ Wykres PWHT
+ Protokół próby i zdjęcie tabliczki
+ Deklarację zgodności UE i instrukcję
+ NDT i dokumenty dla zbiorników
+ Wklej to do zamówienia Kopiuj Zbiornik wykonany według EN 13445 w grupie badań podanej na rysunku, zgodnej ze współczynnikiem złącza w obliczeniach. NDT według EN 13445-5, tablice 6.6.1-1 i 6.6.2-1. Raporty płyt próbnych, NDT, PWHT i próby ciśnieniowej są warunkiem zwolnienia do wysyłki.
+ Kotły wodnorurowe: EN 12952 .
+ Raporty NDT względem mapy spoin
+ Każdy raport porównujemy z mapą spoin i grupą badań z rysunku: zakres, metoda, kryterium akceptacji, skrzyżowania spoin, certyfikat badającego.
+ Wzór do tego etapu: ITP, plan kontroli i badań 
+ Krótkie odpowiedzi
+ Czy kategoria PED decyduje o NDT zbiornika?
+ Nie bezpośrednio. Decyduje grupa badań i współczynnik złącza. Kategoria decyduje o module i udziale jednostki notyfikowanej, zob. PED .
+ Kto może badać zbiorniki kategorii III i IV?
+ Personel NDT z certyfikatem EN ISO 9712 i zatwierdzeniem organizacji strony trzeciej uznanej przez państwo członkowskie (PED, załącznik I, pkt 3.1.3).
+ Czy grupa 4 to tańsza opcja?
+ Tylko dla małych, prostych zbiorników z płynem grupy 2: do 16 mm, PS ≤ 20 bar, z limitem PS·V i cykli. Brak RT i UT zastępuje wyższa próba ciśnieniowa i grubsza ścianka (z = 0,7).
+ Źródła
+ EN 13445-4:2021, Nieogrzewane płomieniem zbiorniki ciśnieniowe, wytwarzanie
+ EN 13445-5:2021+A1:2024, Kontrola i badania
+ Dyrektywa 2014/68/UE (PED), Dz.U. UE L 189 z 27.6.2014
+
+## EN 12952: kotły wodnorurowe, zakres NDT i próba | SpecVisit
+URL: https://specvisit.com/pl/en-12952-kotly-wodnorurowe/
+
+Kotły wodnorurowe według EN 12952: NDT i próba
+ EN 12952-6 wymaga badań wizualnych wszystkich spoin i określa NDT osobno dla walczaków, komór i rur. Spoiny obwodowe rur o grubości ponad 25 mm lub średnicy ponad 142 mm bada się w 100 %, dla grup stali 1 i 8 w 10 %.
+ Zapytaj o wycenę Sprawdź wymagania Punkty kontroli
+ 1 Walczak: spoiny wzdłużne i obwodowe
+ 100 % MT oraz 100 % RT albo UT (tablica 9.1-1).
+ 2 Króciec rury opadowej na walczaku
+ Pełny przetop: e ≥ 25 mm 100 % MT i UT; 15 ≤ e < 25 mm 100 % MT i 10 % UT; do < 142 mm bez badań objętościowych.
+ 3 Spoina obwodowa rury opadowej
+ e > 25 mm lub do > 142 mm: 100 %, dla grup 1 i 8: 10 %. Pozostałe: 10 % RT albo UT.
+ 4 Ściana membranowa
+ Spoiny płetw z rurami: 100 % VT. Spoiny obwodowe rur ekranowych: próba 10 % z udziałem każdego spawacza.
+ 5 Króćce rur na komorze
+ e ≥ 25 mm: 100 % badań powierzchniowych i objętościowych; 15 ≤ e < 25 mm: 10 %.
+ 6 Komora dolna i próba
+ Spoiny wzdłużne i obwodowe: 100 % RT albo UT. Próba zespołu: większa z wartości 1,43 × PS i 1,25 × PS × Rp0,2 20 °C / Rp0,2 t.
+ Zakres NDT (EN 12952-6, tablice 9.1-1 do 9.1-3)
+ Spoina Badania powierzchniowe Badania objętościowe 
+ Walczak: wzdłużne i obwodowe 100 % MT 100 % RT albo UT 
+ Walczak: króćce pełnoprzetopowe, e ≥ 25 mm 100 % 100 % UT 
+ Walczak: króćce, 15 ≤ e < 25 mm 100 % 10 % UT 
+ Komora: wzdłużne i obwodowe 100 %; grupy 1 i 8 do 25 mm: 10 % obwodowych 100 % RT albo UT 
+ Komora: króćce, e ≥ 25 mm 100 % 100 % 
+ Komora: króćce, 15 ≤ e < 25 mm 10 % 10 % 
+ Rura: obwodowe, e > 25 mm lub do > 142 mm 100 %, grupy 1 i 8: 10 % 100 %, grupy 1 i 8: 10 % 
+ Rura: pozostałe obwodowe – 10 % RT albo UT 
+ Uchwyty nośne / nienośne 100 % / 10 % – 
+ Płetwy z rurami, ściany membranowe tylko VT 100 % – 
+ EN 12952-6:2011. Metoda powierzchniowa to MT; PT tylko gdzie norma dopuszcza, np. przy braku dostępu. Króćce na walczakach i komorach o do < 142 mm nie wymagają badań objętościowych. Dla grup stali 4 i 6 wybrane spoiny wolno badać tylko UT.
+ Próba 10 % i jej rozszerzanie
+ Próba obejmuje każdego spawacza. Co najmniej 10 % spoin danego spawacza według tej samej WPS na danym elemencie (9.1.1). 
+ Spoina z wadą: dwie kolejne. Za każdą odrzuconą spoinę bada się dwie dodatkowe tego samego typu (9.1.5). 
+ Naprawa. Po naprawie ta sama PWHT co dla spoiny pierwotnej i powtórzenie tego samego NDT. 
+ Kiedy badać. Dla stali grup 1.1 i 1.2 NDT przed albo po PWHT. Dla pozostałych po PWHT, z wyjątkiem spoin obwodowych rur grup 5.1 i 5.2 o średnicy poniżej 120 mm i grubości poniżej 13 mm.
+ Płyty próbne walczaków (EN 12952-6, rozdział 8)
+ Jedna płyta próbna na każdą kwalifikację technologii, na każdy walczak i komorę dla spoin wzdłużnych. Dla spoin obwodowych płyta dodatkowa tylko, gdy technologia jest inna niż dla spoiny wzdłużnej: wtedy jedna na technologię na rok.
+ Próba ciśnieniowa (EN 12952-3, 5.7.4.3)
+ pt to większa z wartości 1,43 × PS albo 1,25 × PS × Rp0,2 w 20 °C / Rp0,2 w temperaturze obliczeniowej. Dla zespołu kotła jest jedno ciśnienie próby, dobrane tak, żeby żaden element nie był przeciążony. Medium to woda o jakości, która nie spowoduje korozji ani osadów (EN 12952-6, 10.2).
+ Co sprawdzamy przy kotłach
+ Atesty rur i blach, przeniesienie numerów wytopów
+ Gięcie rur: kwalifikacja procedury gięcia i owalizacja
+ Ściany membranowe: przetop płetw, podtopienia, odkształcenia paneli
+ Mapę spoin i NDT na każdego spawacza
+ Wykresy PWHT i rozmieszczenie termopar
+ Czystość wnętrza rur, zaślepki na końcach
+ Próbę ciśnieniową i dokumentację końcową (EN 12952-6, rozdział 11)
+ Spoiny rur kotłowych
+ Spoiny obwodowe rur, płetwy ścian membranowych, króćce komór. Próba 10 % musi obejmować każdego spawacza i każdą WPS.
+ Wzór do tego etapu: Protokół próby ciśnieniowej 
+ Krótkie odpowiedzi
+ Kto może badać spoiny kotła?
+ Personel certyfikowany według EN ISO 9712 (EN 12952-6, pkt 9.2). Dla urządzeń PED kategorii III i IV personel NDT musi być zatwierdzony przez organizację strony trzeciej.
+ Czy UT może zastąpić RT?
+ Dla stali ferrytycznych norma preferuje UT (pkt 9.1.1). Dla grup 4 i 6 w walczakach i komorach dopuszcza tylko UT.
+ Czy ściany membranowe bada się NDT?
+ Spoiny płetw z rurami: 100 % badań wizualnych (tablica 9.1-3, przypis g). Obwodowe spoiny rur bada się według tej samej tablicy.
+ Źródła
+ EN 12952-6:2011, Kotły wodnorurowe, kontrola podczas wykonania, dokumentacja i znakowanie
+ EN 12952-3:2011, Kotły wodnorurowe, projektowanie i obliczenia
+ EN 12952-5, Kotły wodnorurowe, wykonanie
+ Dyrektywa 2014/68/UE (PED), Dz.U. UE L 189 z 27.6.2014
+
+## EN 1090-2: EXC2 i EXC3, zakres NDT, koordynacja, atesty | SpecVisit
+URL: https://specvisit.com/pl/en-1090-exc2-exc3-ndt/
+
+Konstrukcje stalowe według EN 1090-2: EXC, NDT, koordynacja
+ EN 1090-2:2018+A1:2024. Poziom jakości spoin: EXC2 – C, EXC3 – B (pkt 7.6.1). Uzupełniające NDT spoin czołowych poprzecznych: EXC2 10 %, EXC3 20 % (tablica 24). Badania najwcześniej po czasie z tablicy 23, do 24 godzin.
+ Zapytaj o wycenę Sprawdź wymagania Punkty kontroli
+ 1 Spoina pasa
+ Spoina czołowa poprzeczna: NDT 10 % w EXC2 i 20 % w EXC3, czas od spawania w raporcie.
+ 2 Spoina środnika z pasem
+ Pachwinowa poprzeczna: przy a > 12 mm lub t > 30 mm NDT 5 % w EXC2 i 10 % w EXC3.
+ 3 Żebro w słupie
+ Spoiny żeber: 0 % w EXC2, 5 % w EXC3. Kontrola przed zamknięciem przekroju.
+ 4 Żebro belki
+ Spoiny podłużne: VT 100 %, NDT 5 % w EXC3.
+ 5 Blacha podstawy
+ Wymiary, płaskość i otwory przed podlewką. Grubość decyduje o poziomie wiedzy koordynatora.
+ Klasa wykonania
+ Skutki awarii Obciążenia statyczne Zmęczenie lub wyższe wymagania sejsmiczne 
+ Małe, np. budynek rolniczy EXC1 EXC2 
+ Średnie, np. mieszkania i biura EXC2 EXC3 
+ Duże, np. trybuna EXC3 EXC3 
+ EN 1993-1-1, załącznik C. Załączniki krajowe mogą zmieniać tabelę. EXC4 wynika z projektu. Klasę podaje specyfikacja wykonawcza.
+ Zakres uzupełniających NDT (tablica 24)
+ Spoina EXC1 EXC2 EXC3 
+ Czołowe poprzeczne i z niepełnym przetopem, złącza doczołowe 0 %* 10 % 20 % 
+ Jak wyżej, złącza krzyżowe 0 %* 10 % 20 % 
+ Jak wyżej, złącza teowe 0 % 5 % 10 % 
+ Pachwinowe poprzeczne, a > 12 mm lub t > 30 mm 0 % 5 % 10 % 
+ Pachwinowe poprzeczne, a ≤ 12 mm i t ≤ 30 mm 0 % 0 % 5 % 
+ Podłużne z pełnym przetopem środnik–pas górny belki podsuwnicowej 0 % 10 % 20 % 
+ Inne podłużne, do żeber, ściskane 0 % 0 % 5 % 
+ EN 1090-2:2018+A1:2024, tablica 24, oprócz VT 100 % (12.4.2.3). * 10 % dla stali ≥ S420. EXC4: co najmniej jak EXC3. Stale kategorii A2 i B2 (3.16): co najmniej jak EXC3. Procent liczy się w partii kontrolnej, czyli spoinach według tej samej WPS, w ujęciu rocznym kroczącym.
+ Jak liczy się próbę (12.4.2)
+ Pierwsze pięć złączy nowej WPS. Poziom jakości B, co najmniej 900 mm badanej długości (12.4.2.2). 
+ Spoina 900 mm i dłuższa. Badana na co najmniej p % długości, odcinek wybrany losowo. 
+ Partia krótsza niż 900 mm łącznie. Co najmniej jedna spoina na całej długości. 
+ Wynik niezgodny. Dwa dodatkowe odcinki lub próbki tej samej spoiny; przy kolejnej niezgodności następne dwa. Pod uwagę bierze się spawacza i WPS. 
+ Zmniejszenie zakresu. Dopuszczalne przy stale dobrych wynikach, decyzją koordynatora spawania i przy kwartalnym programie badań audytowych. 
+ Czas oczekiwania przed NDT (tablica 23)
+ Wielkość spoiny a lub s Q ≤ 3 kJ/mm Q > 3 kJ/mm 
+ do 6 mm do ostygnięcia do ostygnięcia 
+ ponad 6 do 12 mm 8 h 16 h 
+ ponad 12 mm 16 h 24 h 
+ Stale S275 do S460, podgrzewanie metodą A z EN 1011-2, załącznik C. Metoda B: do 20 mm do ostygnięcia, powyżej 20 mm 24 h. Czas od zakończenia spawania do rozpoczęcia NDT podaje się w raporcie NDT.
+ Poziomy jakości spoin (7.6.1)
+ Klasa wykonania Poziom według EN ISO 5817 
+ EXC1 D 
+ EXC2 C; D dla zakładki (506), zajarzenia łuku (601) i krateru (2025) 
+ EXC3 B 
+ EXC4 co najmniej B, wymagania dla wskazanych spoin w specyfikacji 
+ Dla spoin obciążonych zmęczeniowo specyfikacja może wymagać poziomu B także w EXC2 (7.6.2).
+ Koordynacja spawania i spawacze (7.4)
+ Klasa i stal t ≤ 25 mm 25 < t ≤ 50 mm t > 50 mm 
+ EXC2, S235 do S355 B S C 
+ EXC2, S420 do S700 S C C 
+ EXC3, S235 do S355 S C C 
+ EXC3, S420 do S700 C C C 
+ EXC4, wszystkie C C C 
+ Tablica 14, stale węglowe. B, S, C: poziom wiedzy według EN ISO 14731. EXC1: wystarczający nadzór według EN ISO 3834-4. EXC2 do S275 powyżej 50 mm: wystarcza S; stale N, NL, M, ML w EXC2 od 25 do 50 mm: wystarcza S. Blachy podstaw i czołowe: progi 50 i 75 mm.
+ Spawacze według EN ISO 9606-1, operatorzy według EN ISO 14732 (7.4.2). Koordynator spawania odpowiada za kwalifikowanie spawaczy i może być egzaminatorem. Egzaminatorzy zewnętrzni powinni działać według EN ISO/IEC 17024 lub 17020 (7.4.3).
+ Materiały i identyfikowalność (5.2)
+ Wyrób Dokument według EN 10204 
+ Stal konstrukcyjna do S275 2.2; 3.1 przy udarności poniżej 0 °C 
+ Stal konstrukcyjna powyżej S275 3.1; 2.2 dla stali poniżej S355 z udarnością w 20 °C 
+ Stal nierdzewna, Rp0,2 ≤ 240 MPa 2.2 
+ Stal nierdzewna, Rp0,2 > 240 MPa 3.1 
+ Zestawy śrubowe EN 14399 3.1 
+ EN 1090-2, tablica 1. EXC3 i EXC4: identyfikowalność wyrobów od przyjęcia do przekazania; może być prowadzona według partii.
+ Cięcie termiczne i kształtowanie (6.4, 6.5)
+ Twardość krawędzi swobodnych stali węglowych od S460: najwyżej 450 HV10; zdolność procesu sprawdza się na 4 próbkach po 4 pomiary (6.4.4)
+ Prostowanie płomieniowe stali powyżej S355: udokumentowana procedura z maksymalną temperaturą i sposobem chłodzenia, metodą nagrzewania i pomiaru temperatury oraz listą uprawnionych osób, kwalifikowana próbami rozciągania, udarności i twardości (6.5.3)
+ Stal nierdzewna: prostowanie płomieniowe tylko gdy jest nieuniknione; ferrytyczna i austenityczno-ferrytyczna 500 do 600 °C, pod nadzorem koordynatora (tablica 10)
+ Kształtowanie na gorąco stali do S355: 600 do 650 °C; zakaz kształtowania w zakresie 250 do 380 °C (6.5.2)
+ Wyżarzanie odprężające po kształtowaniu na zimno stali powyżej S355: 530 do 580 °C, 2 min/mm, co najmniej 30 min (6.5.4)
+ EN 1090-1: certyfikat ZKP i nadzór
+ Certyfikat zakładowej kontroli produkcji wydaje jednostka notyfikowana (system 2+). Certyfikat spawalniczy podaje zakres, klasy wykonania, procesy spawania, materiały i odpowiedzialnego koordynatora spawania.
+ Klasa wykonania Odstępy między nadzorami, lata 
+ EXC1 i EXC2 1, 2, 3, 3 
+ EXC3 i EXC4 1, 1, 2, 3, 3 
+ EN 1090-1:2009+A1:2011, tablica B.3. Odstępy wracają do początku po istotnej niezgodności. Nadzór wcześniej przy zmianie odpowiedzialnego koordynatora, nowym procesie, materiale lub WPQR, nowym istotnym sprzęcie. W latach bez nadzoru producent składa coroczne oświadczenie.
+ Co weryfikujemy u wytwórcy
+ Certyfikat EN 1090-1 i certyfikat spawalniczy: klasa wykonania, procesy, grupy materiałów, koordynator
+ Plan spawania i ITP z badaniami typu, rutynowymi i projektowymi (12.4.1)
+ Poziom wiedzy koordynatora względem tablicy 14 lub 15
+ Kwalifikacje spawaczy i WPQR dla procesów i grubości z zamówienia
+ Atesty według tablicy 1 i przenoszenie oznaczeń po cięciu
+ Raporty NDT: partia, procent, czas od spawania, badający z certyfikatem EN ISO 9712
+ Procedurę prostowania płomieniowego dla stali powyżej S355
+ Ustal klasę i zakres NDT 
+ Klasa i NDT dla konstrukcji
+ Wklej to do zamówienia Kopiuj Klasa wykonania: EXC[2/3] według EN 1090-2:2018+A1:2024. Uzupełniające NDT według tablicy 24 obejmuje spoiny tego zamówienia. Raporty NDT podają element, spoinę, czas od zakończenia spawania do badania i badającego. Z potwierdzeniem zamówienia wytwórca przesyła certyfikat EN 1090-1, certyfikat spawalniczy i plan spawania.
+ Kontrola przed malowaniem
+ Po malowaniu niezgodności spoin nie są widoczne. Badania wizualne według EN ISO 5817 i weryfikacja NDT z tablicy 24 EN 1090-2 przed nałożeniem powłok.
+ Wzór do tego etapu: NCR, raport niezgodności 
+ Krótkie odpowiedzi
+ Czy procent z tablicy 24 dotyczy konkretnego zamówienia?
+ Norma odnosi go do partii kontrolnej w ujęciu rocznym kroczącym (12.4.2.3). Jeśli ma obejmować spoiny konkretnego zamówienia, trzeba to zapisać w specyfikacji wykonawczej lub w zamówieniu.
+ Czy EXC2 wymaga koordynatora IWE?
+ Nie zawsze. Dla S235 do S355 do 25 mm wystarcza poziom B, od 25 do 50 mm poziom S, powyżej 50 mm poziom C (tablica 14). IWE odpowiada poziomowi C.
+ Ile czekać z badaniem NDT?
+ Od ostygnięcia do 24 godzin, zależnie od wielkości spoiny, energii liniowej i metody podgrzewania (tablica 23). Czas podaje się w raporcie NDT.
+ Czy EN 1090 wymaga EN ISO 3834?
+ Tak: EXC1 część 4, EXC2 część 3, EXC3 i EXC4 część 2; stale o podwyższonej wytrzymałości zawsze część 2 (7.1). Zob. EN ISO 3834 .
+ Źródła
+ EN 1090-2:2018+A1:2024, Wykonanie konstrukcji stalowych i aluminiowych, część 2
+ EN 1090-1:2009+A1:2011, Ocena zgodności elementów konstrukcyjnych
+ EN 1993-1-1, załącznik C
+ EN ISO 14731, EN ISO 9606-1, EN ISO 5817
+
+## EN ISO 3834: wymagania jakości spawania, części 2–4 | SpecVisit
+URL: https://specvisit.com/pl/en-iso-3834-wymagania-jakosci-spawania/
+
+EN ISO 3834: wymagania jakości dla spawania
+ EN ISO 3834 opisuje, co wytwórca musi mieć, żeby spawanie było pod kontrolą: przegląd wymagań, spawaczy, koordynację, sprzęt, WPS, materiały, kontrolę i zapisy. Część 2 to wymagania pełne, część 3 standardowe, część 4 podstawowe.
+ Zapytaj o wycenę Sprawdź wymagania Która część jest wymagana
+ Norma wyrobu Wymagana część EN ISO 3834 Punkt 
+ EN 13480-4, rurociągi co najmniej 3834-3 5.2.6 
+ EN 13445-4, zbiorniki co najmniej 3834-3 4.1 e) 
+ EN 1090-2, EXC1 3834-4 7.1 
+ EN 1090-2, EXC2 3834-3 7.1 
+ EN 1090-2, EXC3 i EXC4 3834-2 7.1 
+ Wymagania mogą być wyższe w umowie lub specyfikacji klienta. Wtedy obowiązuje umowa.
+ Różnice między częściami 2, 3 i 4
+ Wymaganie EN ISO 3834-2 EN ISO 3834-3 EN ISO 3834-4 
+ Koordynacja spawania wymagana (7.3) wymagana (7.3) nie; wystarczający nadzór (7.1) 
+ Przegląd techniczny tak (5.3) tak (5.3) przegląd wymagań (5) 
+ Utrzymanie sprzętu udokumentowane plany, próby nowego sprzętu (9.4, 9.5) sprzęt utrzymany, zapisy zalecane (9.3) sprzęt sprawny (9) 
+ Wzorcowanie przyrządów wszystkie, w ustalonych odstępach (16) odpowiedzialność wytwórcy (16) – 
+ Kontrola przed, w trakcie i po spawaniu 14.2 do 14.4 14.2 do 14.4 według specyfikacji (12) 
+ Identyfikowalność jeśli wymagana (17) jeśli wymagana (17) – 
+ Zapisy jakości co najmniej 5 lat (18) co najmniej 5 lat (18) co najmniej 5 lat (14) 
+ EN ISO 3834-2, -3 i -4:2021. Wymagania dla spawaczy, personelu NDT, WPS i WPQR wskazuje EN ISO 3834-5.
+ Elementy, które sprawdzamy w audycie
+ Element Co sprawdzamy Dowód 
+ Przegląd wymagań i przegląd techniczny Czy wytwórca zna normę, klasę lub kategorię, zakres NDT, PWHT i próby z zamówienia Lista kontrolna przeglądu, ITP 
+ Spawacze i operatorzy Kwalifikacje według EN ISO 9606-1 i EN ISO 14732: proces, materiał, grubość, średnica, pozycja, ważność Lista spawaczy, certyfikaty 
+ Koordynacja spawania Osoba według EN ISO 14731 z zakresem zadań i zastępstwem Przydział obowiązków 
+ Personel kontroli i NDT Certyfikaty EN ISO 9712, dla PED kat. III i IV zatwierdzenie strony trzeciej Certyfikaty 
+ WPS i WPQR WPS na stanowisku zgodne z kwalifikacją według EN ISO 15614-1 WPS, WPQR 
+ Materiały dodatkowe Przechowywanie, suszenie elektrod zasadowych, oznaczenia partii Zapisy suszarki, atesty 
+ Materiał rodzimy Składowanie, oznaczenie, przenoszenie numerów wytopów Atesty EN 10204, oznaczenia 
+ Sprzęt Spawarki, piece, termometry, mierniki: przeglądy i wzorcowanie Rejestr i świadectwa 
+ PWHT Procedura, termopary, wykres Wykresy z pieca 
+ Kontrola przed, w trakcie i po spawaniu Przygotowanie złącza, podgrzewanie, parametry, VT Protokoły, dziennik spawania 
+ Niezgodności NCR, naprawy według WPS, działania korygujące Rejestr NCR 
+ Identyfikowalność i zapisy Spoina, spawacz, WPS, wytop, raport NDT Teczka wyrobu 
+ Typowe braki
+ Koordynator wpisany w certyfikat, ale nieobecny na zmianie
+ WPS na stanowisku inna niż kwalifikowana, albo brak WPS przy spoinach sczepnych i uchwytach
+ Spawacz poza zakresem kwalifikacji: grubość, pozycja, grupa materiału
+ Elektrody zasadowe bez zapisu suszenia i przechowywania
+ Termometry i mierniki prądu bez wzorcowania
+ Certyfikat EN ISO 3834 nie obejmuje procesu użytego na wyrobie
+ Koordynator spawania według EN ISO 14731 musi mieć wiedzę dopasowaną do wyrobu. W EN 1090-2 poziom wiedzy B, S lub C zależy od klasy wykonania i materiału. Zobacz EN 1090 .
+ Audyt EN ISO 3834 na hali
+ WPS przy stanowisku, zakres kwalifikacji spawaczy, suszenie elektrod, wzorcowanie przyrządów. Weryfikujemy to na miejscu, a nie na podstawie certyfikatu.
+ Wzór do tego etapu: Raport z inspekcji 
+ Krótkie odpowiedzi
+ Czy certyfikat EN ISO 3834 jest obowiązkowy?
+ Sama norma nie jest obowiązkowa. Wymagają jej normy wyrobu: EN 13480-4, EN 13445-4 i EN 1090-2, oraz umowy. Certyfikacja przez stronę trzecią jest dobrowolna, ale kupujący zwykle jej żąda.
+ Czy EN ISO 3834 zastępuje EN 1090-1?
+ Nie. EN 1090-1 to certyfikat zakładowej kontroli produkcji dla znaku CE konstrukcji. EN ISO 3834 dotyczy tylko spawania.
+ Czym różnią się części 2, 3 i 4?
+ Zakresem wymagań, m.in. dla koordynacji spawania, utrzymania i wzorcowania sprzętu oraz zapisów. Część 4 nie wymaga koordynacji spawania.
+ Źródła
+ EN ISO 3834-1 do -6, Wymagania jakości dotyczące spawania materiałów metalowych
+ EN 13480-4:2017, pkt 5.2.6
+ EN 13445-4:2021, pkt 4.1
+ EN ISO 14731, Koordynacja spawania
+
+## Raporty NDT: co musi zawierać raport VT, PT, MT, UT, RT | SpecVisit
+URL: https://specvisit.com/pl/raporty-ndt-weryfikacja/
+
+Raporty NDT: co powinien zawierać raport i jak go weryfikujemy
+ Weryfikujemy raporty VT, PT, MT, UT i RT na miejscu u wytwórcy, przed odbiorem. Braki wychwycone w zakładzie rozwiązujemy od razu, zamiast przesyłać dokumentację w obie strony. Według naszego doświadczenia tak najszybciej zamyka się zlecenie.
+ Zapytaj o wycenę Sprawdź wymagania Co powinien zawierać raport
+ 1 Norma badania i technika
+ Norma metody: EN ISO 17637 (VT), EN ISO 3452-1 (PT), EN ISO 17638 (MT), EN ISO 17640 (UT), EN ISO 17636 (RT), oraz procedura z rewizją.
+ 2 Identyfikacja obiektu
+ Rysunek, element, numer spoiny, materiał, grubość i stan powierzchni.
+ 3 Sprzęt i parametry
+ Aparat i głowice z wzorcowaniem, penetranty lub proszki z numerem partii, oświetlenie, ustawienia.
+ 4 Kryterium akceptacji
+ Poziom akceptacji, np. EN ISO 5817, EN ISO 23277, EN ISO 23278, EN ISO 11666, EN ISO 10675.
+ 5 Wynik i zakres
+ Wskazania z położeniem i oceną, badane spoiny lub odcinki, 100 % albo próba.
+ 6 Personel i czas
+ Badający z certyfikatem EN ISO 9712 dla metody i sektora, data, czas od zakończenia spawania, podpis.
+ Co sprawdzamy w raportach
+ Zakres badań zgodny z normą wyrobu, ITP i zamówieniem
+ Raport dla każdej spoiny z mapy spoin, zgodne numery w dzienniku spawania
+ Każdy spawacz objęty próbą
+ Kryterium akceptacji właściwe dla klasy wykonania lub normy
+ Certyfikat badającego obejmuje metodę, stopień i sektor
+ Zachowany czas oczekiwania po spawaniu
+ Aktualne rewizje procedur i raportów
+ Dlaczego na miejscu
+ Według naszego doświadczenia opóźnienia w odbiorze częściej wynikają z niekompletnych lub niespójnych raportów niż z wad spoin. Gdy brak wychwycimy w zakładzie, wytwórca uzupełnia go od razu, a my potwierdzamy poprawkę przed wyjazdem. Bez wymiany e-maili po wysyłce.
+ Ocena badań UT i innych metod
+ Mamy doświadczenie w ogólnej ocenie raportów NDT i w ocenie, czy badania ultradźwiękowe są wykonywane zgodnie z obowiązującymi normami: technika, wzorcowanie, czułość, zakres skanowania i zapis wskazań.
+ Świadek badań w laboratorium
+ Klienci prosili nas o punkt świadka przy badaniach NDT w laboratorium. Organizowaliśmy wtedy wizytę inspektora z 3. stopniem certyfikacji według EN ISO 9712, który weryfikował, czy badania UT, PT i MT są wykonywane zgodnie z obowiązującymi normami. My realizowaliśmy punkt świadka i potwierdzaliśmy wynik klientowi.
+ Nasze kwalifikacje
+ Badania wizualne VT 2 według EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED. Badania RT, UT, MT i PT wykonuje laboratorium; oceniamy ich zakres, wykonanie i raporty.
+ Świadek badań NDT
+ Na życzenie klienta realizujemy punkt świadka przy badaniach w laboratorium lub u wytwórcy i potwierdzamy wynik w raporcie.
+ Wzór do tego etapu: ITP, plan kontroli i badań 
+ Krótkie odpowiedzi
+ Czy wykonujecie badania UT, MT, PT i RT?
+ Nie. Wykonuje je laboratorium. Oceniamy zakres, wykonanie i raporty, a na życzenie jesteśmy świadkiem, także z udziałem inspektora 3. stopnia.
+ Kiedy najlepiej sprawdzić raporty?
+ Przed odbiorem końcowym, na miejscu u wytwórcy. Wtedy braki da się uzupełnić przed wysyłką.
+ Źródła
+ EN ISO 17637, EN ISO 3452-1, EN ISO 17638, EN ISO 17640, EN ISO 17636
+ EN ISO 9712, EN ISO 5817, EN ISO 23277, EN ISO 23278, EN ISO 11666, EN ISO 10675
+
+## Inspekcja spawania offshore według DNV-OS-C401 | SpecVisit
+URL: https://specvisit.com/pl/inspekcja-spawania-offshore/
+
+Inspekcja spawania offshore według przepisów DNV
+ DNV-OS-C401 uzależnia NDT od znaczenia spoiny. Spoiny kategorii I bada się w 100 %. Końcowe badania mogą się zacząć najwcześniej 48 godzin po spawaniu, chyba że uzgodniono krótszy czas.
+ Zapytaj o wycenę Sprawdź wymagania Punkty kontroli
+ 1 Spoina zastrzału, strona górna
+ Kształt lica i przejście do materiału rodzimego, kategoria inspekcji z rysunku.
+ 2 Spoina zastrzału, ostry kąt
+ Najtrudniejszy dostęp: ryzyko przyklejeń i braku przetopu, UT według kategorii.
+ 3 Siodło węzła
+ Odstęp i ukosowanie zmienne na obwodzie, weryfikacja przed warstwą graniową.
+ 4 Spoina czołowa nogi
+ Pełny przetop, UT lub RT, przesunięcie krawędzi w tolerancji rysunku.
+ Ile badań NDT?
+ Kategoria inspekcji Spoina czołowa Złącze T, pełny przetop Pachwinowa i niepełny przetop 
+ I: specjalna, istotna 100 % MT, 100 % RT 100 % MT, 100 % UT 100 % MT 
+ II: główna 20 % MT, 10 % RT 20 % MT, 20 % UT 20 % MT 
+ III: drugorzędna Według planu NDT Według planu NDT Według planu NDT 
+ Minimalny zakres w DNVGL-OS-C401, wydanie 2017. Badania wizualne to zawsze 100 %. DNV aktualizuje normę, więc stosuj wydanie wpisane w umowie.
+ Dlaczego 48 godzin ma znaczenie
+ Pęknięcia wodorowe powstają z opóźnieniem. Spoina zbadana 30 minut po spawaniu może nie wykazywać wskazań, które pojawią się po kilku godzinach. Przerwa obowiązuje też po naprawie, bo naprawa to nowa spoina. DNV dopuszcza krótszy czas po uzgodnieniu, dla stali o niższej wytrzymałości i blach poniżej 40 mm, jeśli wykonawca wykaże niski odsetek wad.
+ Każdy raport NDT powinien podawać godzinę zakończenia spawania i godzinę badania. Pozwala to sprawdzić, czy zachowano czas oczekiwania.
+ Co sprawdzamy co tydzień
+ Nowych spawaczy i nowe stanowiska, zanim zaczną pracę
+ Drut: właściwy gatunek, suche przechowywanie, zatwierdzenie do projektu
+ Podgrzewanie: temperatura zmierzona na każdym elemencie, nie na jednym
+ Parametry spawania porównane z WPS
+ Wymiary po sczepieniu, przed spoiną ostateczną
+ Numery wytopów przeniesione na każdą część po cięciu
+ Plan NDT porównany z mapą spoin, żeby żadnej nie pominąć ani nie badać dwa razy
+ Nadzór i czas oczekiwania
+ Wklej to do zamówienia Kopiuj Wykonawca powiadamia kupującego, zanim nowy spawacz lub nowe stanowisko rozpocznie pracę przy tym zamówieniu. Badania NDT zaczynają się najwcześniej 48 godzin po zakończeniu spawania, także po naprawie, chyba że krótszy czas zatwierdzono na piśmie. Raporty NDT podają koniec spawania i początek badania. Naprawy rozpoczynają się dopiero po zwolnieniu przez kontrolera jakości wykonawcy, z WPS na stanowisku.
+ Badania UT konstrukcji offshore
+ Weryfikujemy kategorię inspekcji spoiny, zakres NDT według DNV-OS-C401, czas od spawania do badania i raporty laboratorium.
+ Wzór do tego etapu: ITP, plan kontroli i badań 
+ Krótkie odpowiedzi
+ Czy laboratorium musi mieć zatwierdzenie DNV?
+ Sprawdź specyfikację. Część umów wymaga dostawcy NDT zatwierdzonego przez DNV, inne akceptują EN ISO/IEC 17025. Ustal to przed pierwszym badaniem, bo odrzucony raport oznacza badanie od nowa.
+ Czy ten sam inspektor może sprawdzać konstrukcje lądowe?
+ Tak. Spawanie kontroluje się tak samo. Różnią się dokumenty, zakres NDT i poziomy akceptacji.
+ Jak często powinien przyjeżdżać inspektor?
+ Przy ważnych elementach dobrze działają wizyty co tydzień. Przy dłuższych przerwach ten sam błąd zdąży się powtórzyć na kolejnych częściach.
+ Źródła
+ DNV-OS-C401, Fabrication and testing of offshore structures
+ TWI: które normy wymagają przerwy przed badaniem spoin
+
+## Kontrola przed wysyłką: lista odbioru | SpecVisit
+URL: https://specvisit.com/pl/kontrola-przed-wysylka/
+
+Kontrola przed wysyłką u dostawcy
+ Przed załadunkiem weryfikujemy cztery warunki: zamknięte niezgodności, kompletność według listy pakowej, oznaczenie każdego elementu i zabezpieczenie dobrane do transportu. Zwolnienie do wysyłki wystawiamy dopiero po ich spełnieniu.
+ Zapytaj o wycenę Punkty kontroli
+ 1 Końce rur
+ Zaślepione i suche. Kontrola wyrywkowa wnętrza po zdjęciu zaślepki.
+ 2 Oznaczenie
+ Numer i masa na elemencie, czytelne po transporcie.
+ 3 Etykieta i lista pakowa
+ Zgodny numer, masa i rewizja.
+ 4 Wnętrze
+ Bez ścierniwa i wody. Ochrona antykorozyjna według specyfikacji, z zapisem.
+ 5 Rama i punkty podnoszenia
+ Przekładki, mocowanie do ramy, oznaczone punkty podnoszenia.
+ Lista na ostatni dzień
+ Co sprawdzić Jakiego dowodu żądać 
+ Otwarte uwagi Lista z zamkniętymi punktami, podpisem i datą 
+ Ilość Lista pakowa z numerem rewizji, odhaczona przy częściach 
+ Tożsamość Numer wytopu lub części na wybranych elementach 
+ Powłoka Pomiary grubości i utwardzenie, z numerem miernika 
+ Wnętrze rur i zbiorników Zdjęcie, zapis o inhibitorze, zaślepki na otworach 
+ Dokumenty Komplet wysłany przed załadunkiem, nie po nim 
+ Załadunek Zdjęcie każdego opakowania na pojeździe i numer rejestracyjny 
+ Dzień przed odbiorem warto potwierdzić u dostawcy, że wyrób jest pomalowany, suchy i oznaczony. To ogranicza ryzyko wizyty bez odbioru.
+ Zwolnienie przed załadunkiem
+ Wklej to do zamówienia Kopiuj Załadunek rozpoczyna się dopiero po pisemnym zwolnieniu przez kupującego lub jego inspektora. Co najmniej 2 dni robocze wcześniej dostawca przesyła listę pakową z numerem i datą rewizji, raport z powłok i dokumenty końcowe. W zgłoszonym dniu wyrób musi być gotowy, suchy, oznaczony i dostępny do kontroli. W przeciwnym razie dostawca pokrywa koszt ponownej wizyty.
+ Odbiór przed wysyłką
+ Zamknięte NCR, kompletność według listy pakowej, oznaczenia, zabezpieczenie końców i wnętrza. Zwolnienie do wysyłki po sprawdzeniu dokumentacji końcowej.
+ Wzór do tego etapu: Świadectwo zwolnienia 
+ Krótkie odpowiedzi
+ Ile trwa odbiór?
+ Zwykle jeden dzień na jedną ciężarówkę, jeśli wyrób jest gotowy, a dokumenty przesłano wcześniej.
+ Czy możecie być przy załadunku?
+ Tak. Każde opakowanie porównujemy z listą pakową i fotografujemy na pojeździe, jeśli zakład zezwala na zdjęcia.
+ Co, jeśli coś nie jest gotowe?
+ Niegotowych pozycji nie zwalniamy. Kupujący otrzymuje listę braków i decyduje, czy pozostała część ma wyjechać.
+
+## Wzory: raport z inspekcji, NCR, ITP, zwolnienie | SpecVisit
+URL: https://specvisit.com/pl/wzory-dokumentow/
+
+Wzory dokumentów do kontroli spawania
+ Pobierz, dopisz logo i używaj. Każdy plik Word ma dwie części: pusty formularz i wypełniony przykład.
+ Bez rejestracji i bez podawania e-maila.
+ Raport z inspekcji Raport z inspekcji 
+ Co sprawdzono, co jest nie tak i czy wyrób może iść dalej.
+ Pobierz wzór (Word) Raport niezgodności (NCR) NCR, raport niezgodności 
+ Wada, decyzja, naprawa i dowód zamknięcia na jednej karcie.
+ Pobierz wzór (Word) Plan kontroli i badań (ITP) ITP, plan kontroli i badań 
+ Kto, co i kiedy sprawdza. Punkty zatrzymania w jednej tabeli.
+ Pobierz wzór (Word) Świadectwo zwolnienia do wysyłki Świadectwo zwolnienia 
+ Co dokładnie wolno załadować i co zostaje otwarte.
+ Pobierz wzór (Word) Lista kontrolna: odbiór rurociągu na hali Lista kontrolna rurociągu 
+ Dwadzieścia punktów od izometryku po zaślepki. Do druku i na halę.
+ Pobierz wzór (Word) Protokół próby ciśnieniowej Protokół próby ciśnieniowej 
+ Ciśnienie wymagane i zmierzone, manometry, przebieg i podpisy świadków.
+ Pobierz wzór (Word) Dziennik spawania Dziennik spawania 
+ Spoina, spawacz, WPS i NDT. Liczy procent badań i czas oczekiwania.
+ Pobierz wzór (Excel) Kiedy którego użyć
+ Etap Dokument Kto wypełnia 
+ Przed produkcją ITP Dostawca proponuje, kupujący zatwierdza 
+ W trakcie spawania Dziennik spawania Dostawca, codziennie 
+ Wizyta inspektora Raport z inspekcji Inspektor 
+ Odbiór rurociągu na hali Lista kontrolna Inspektor albo kontrola jakości 
+ Próba ciśnieniowa Protokół próby Dostawca, podpisują świadkowie 
+ Wada lub odstępstwo NCR Ten, kto wykrył 
+ Przed załadunkiem Świadectwo zwolnienia Inspektor lub kupujący 
+ Krótkie odpowiedzi
+ Czy możemy używać tych wzorów w firmie?
+ Tak, bezpłatnie. Możesz zmienić logo, pola i język. Proszę tylko, żeby nie sprzedawać ich dalej.
+ Czy wzór zastępuje wymagania normy?
+ Nie. Norma i umowa decydują, co musi być w dokumentach. Wzór pomaga niczego nie pominąć.
+ Czy możesz dopasować wzory do naszego zamówienia?
+ Tak. ITP i listę dokumentów przygotowujemy jako część przeglądu dokumentów .
+
+## Wzór raportu z inspekcji spawalniczej (Word) | SpecVisit
+URL: https://specvisit.com/pl/wzor-raportu-z-inspekcji/
+
+Wzór raportu z inspekcji
+ Dobry raport odpowiada na jedno pytanie: czy wyrób może iść dalej? Reszta to dowody.
+ Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
+ Przykład z wymyślonymi danymi. Zdjęcie jest prawdziwe.
+ WZÓR Raport z inspekcji
+ Nr raportu, rewizja
+ R-014, 0
+ Data wizyty
+ 12.03.2027
+ Zamówienie
+ PO-1001
+ Kupujący
+ Firma A
+ Dostawca i miejsce
+ Zakład, miejscowość
+ Wyrób
+ Konstrukcja stalowa, 12 elementów
+ Rysunki, rewizja
+ 201–212, rew. 2
+ Wymagania
+ EN 1090-2, EXC3; EN ISO 5817, B
+ Etap
+ Przed malowaniem
+ Obecni
+ Inspektor, kontrola jakości dostawcy
+ 1. Wynik
+ Zwolnione
+ Zwolnione warunkowo: 10 z 12 elementów
+ Niezwolnione
+ W trzech zdaniach
+ Dziesięć elementów może iść do malowania. B4 wymaga naprawy jednej spoiny, a B7 przeniesienia numeru wytopu. Termin wysyłki nie jest zagrożony, jeśli naprawa skończy się do 16.03.
+ 2. Postęp
+ Grupa Spoiny razem Pospawane Po NDT Odebrane Odebrane, % 
+ Ramy 24 24 20 18 75 % 
+ Wsporniki 36 30 18 12 33 % 
+ Barierki 18 6 0 0 0 % 
+ 3. Co sprawdzono
+ Nr Obszar Jak Zakres Wynik 
+ 1 Materiał i numery wytopów Atesty 3.1 a oznaczenia na wyrobie 12 z 12 NOK 
+ 2 Spoiny, kontrola wizualna Szablon spoinowy, światło z boku 48 z 60 NOK 
+ 3 Wymiary Taśma, kątownik, rysunek 12 z 12 OK 
+ 4 Protokoły NDT Lista spoin a protokoły 38 z 38 OK 
+ 5 Spawacze i WPS Zakres i ważność 4 z 4 OK 
+ 6 Przechowywanie materiału Obchód hali i magazynu Całość OK 
+ 7 Przyrządy Daty wzorcowania 3 z 3 OK 
+ 4. Uwagi i działania
+ Nr Miejsce i uwaga Wymaganie Działanie Kto, do kiedy Status 
+ 1 B4, spoina 14: pory na odcinku ok. 20 cm EN ISO 5817, B Naprawa według WPS, ponowne VT i MT Dostawca, 16.03. Otwarte 
+ 2 B7: brak numeru wytopu po cięciu EN 1090-2, EXC3 Przenieść numer z dziennika cięcia Dostawca, 13.03. Otwarte 
+ 3 Z wizyty R-013: drut bez opakowania WPS, producent Drut w szafie grzewczej Sprawdzono 12.03. Zamknięte 
+ 5. Zdjęcia
+ Zdjęcie 1, uwaga 1. Pory i miarka.
+ Zdjęcie 2. Pomiar spoiny pachwinowej.
+ Zdjęcie 3. Spoina w świetle z boku.
+ Zdjęcie 4. Element po spawaniu.
+ 6. Czego nie sprawdzono
+ Spoin wewnątrz zamkniętych profili i powłoki, której jeszcze nie było.
+ 7. Następna wizyta
+ Po naprawie B4. Dostawca zgłosi gotowość pięć dni roboczych wcześniej.
+ Inspektor: nazwisko, podpis, data Dostawca: nazwisko, podpis, data Jak to dobrze wypełnić
+ 1 Wynik na początku
+ Kupujący ma wiedzieć po pierwszej minucie, czy ładować, czekać, czy odrzucić.
+ 2 Cztery części każdej uwagi
+ Miejsce, co jest nie tak, jakie jest wymaganie i co dalej. Bez wymagania uwaga jest tylko opinią.
+ 3 Zdjęcie z miarką i numerem
+ Jedno ujęcie z daleka pokazuje, gdzie to jest. Drugie z bliska pokazuje wadę i jej długość.
+ 4 Napisz, czego nie sprawdziłeś
+ Zamknięty profil, brak dostępu, brak dokumentu. To chroni obie strony.
+ Krótkie odpowiedzi
+ Kto podpisuje raport?
+ Inspektor, który był na miejscu. Protokół badań NDT, także wizualnych, to osobny dokument i podpisuje go osoba z uprawnieniami EN ISO 9712.
+ Czy raport zwalnia wyrób do wysyłki?
+ Nie sam z siebie. Zwolnienie to osobna decyzja, najlepiej na świadectwie zwolnienia .
+ Ile zdjęć powinno być w raporcie?
+ Tyle, żeby każdą uwagę dało się znaleźć bez Ciebie. Zwykle dwa na uwagę i kilka ogólnych.
+
+## NCR: wzór raportu niezgodności spawania (Word) | SpecVisit
+URL: https://specvisit.com/pl/ncr-raport-niezgodnosci-wzor/
+
+NCR: wzór raportu niezgodności
+ NCR zapisuje, że wyrób nie spełnia wymagania, i pilnuje, żeby ktoś o tym zdecydował. Bez niego naprawa odbywa się po cichu.
+ Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
+ Przykład z wymyślonymi danymi. Zdjęcie jest prawdziwe.
+ WZÓR Raport niezgodności (NCR)
+ Nr NCR
+ NCR-003
+ Data
+ 12.03.2027
+ Zamówienie
+ PO-1001
+ Rysunek, rewizja
+ 204, rew. 2
+ Element, spoina
+ B4, 14
+ Powiązany raport
+ R-014
+ Wykrył
+ Inspektor kupującego
+ Etap
+ Przed malowaniem
+ 1. Niezgodność
+ Cecha Wymagane Stwierdzone Źródło wymagania 
+ Powierzchnia spoiny Bez porów powierzchniowych Pory na odcinku ok. 20 cm EN 1090-2, EXC3; EN ISO 5817, B 
+ Zdjęcie
+ Odcinek do naprawy, z miarką.
+ 2. Co zrobiono od razu
+ Element oznaczono i odstawiono. Spawanie na tym stanowisku wstrzymano.
+ 3. Propozycja dostawcy
+ Użyć bez zmian, z uzasadnieniem
+ Naprawić według WPS
+ Wymienić lub odrzucić
+ 4. Decyzja kupującego
+ Zgoda
+ Zgoda z warunkiem
+ Odmowa
+ 5. Naprawa i ponowna kontrola
+ Krok Wymaganie Zapis Wynik 
+ Usunięcie wady Szlifowanie do czystego metalu Zdjęcie 2 OK 
+ Sprawdzenie rowka VT i MT przed spawaniem MT-021 OK 
+ Spawanie WPS-07, spawacz z uprawnieniem Dziennik, S2 OK 
+ Czas oczekiwania Według planu NDT 16 h OK 
+ Badanie końcowe VT i MT, ta sama metoda co wcześniej VT-044, MT-022 OK 
+ 6. Przyczyna i zapobieganie
+ Przyczyna Co się zmienia Kto, do kiedy Czy zadziałało 
+ Za mały przepływ gazu, zagięty wąż Pomiar przepływu na początku zmiany Mistrz zmiany, 13.03. Tak, 10 zmian bez porów 
+ 7. Zamknięcie
+ Zamknięty, dowody w załączniku
+ Otwarty
+ Dostawca: nazwisko, podpis, data Kupujący: nazwisko, podpis, data Inspektor: nazwisko, podpis, data Droga NCR w sześciu krokach
+ Zatrzymaj i oznacz. Część z wadą nie może wrócić do produkcji przez pomyłkę. 
+ Opisz fakty. Miejsce, wymiar, zdjęcie i wymaganie. Bez szukania winnych. 
+ Dostawca proponuje. Użyć bez zmian, naprawić albo wymienić. Do naprawy dołącza WPS. 
+ Kupujący decyduje. Na piśmie, zanim naprawa się zacznie. 
+ Naprawa i ponowne badanie. Tą samą metodą co wcześniej i po pełnym czasie oczekiwania. 
+ Zamknięcie z dowodem. Raport, zdjęcie i działanie, które usuwa przyczynę. 
+ Uwaga w raporcie czy NCR?
+ Sytuacja Wystarczy uwaga Potrzebny NCR 
+ Odpryski, ostra krawędź, brak opisu Tak Nie 
+ Spoina poza poziomem jakości, zgłoszona jako gotowa Nie Tak 
+ Naprawa bez zgody lub bez WPS Nie Tak 
+ Wymiar poza tolerancją, którego nie da się poprawić Nie Tak 
+ Zły materiał albo brak identyfikacji Nie Tak 
+ To praktyczny podział. Jeśli umowa lub system jakości dostawcy mówi inaczej, obowiązuje umowa.
+ Jak to dobrze wypełnić
+ 1 Jedna wada, jeden NCR
+ Jeśli połączysz kilka spraw, żadnej nie da się zamknąć.
+ 2 Najpierw wymaganie, potem rozwiązanie
+ Podaj normę, poziom albo numer rysunku. Dopiero potem rozmawiajcie o naprawie.
+ 3 Przyczyna to nie „błąd spawacza”
+ Zapytaj, dlaczego nikt tego nie zauważył. Zwykle brakuje kontroli na początku zmiany.
+ 4 Termin i nazwisko przy każdym kroku
+ NCR bez terminu zostaje otwarty do dnia wysyłki.
+ Krótkie odpowiedzi
+ Kto wystawia NCR?
+ Ten, kto wykrył problem: kontrola jakości dostawcy albo inspektor kupującego. W umowie zapisz, kto zatwierdza propozycję.
+ Czy „użyć bez zmian” jest dopuszczalne?
+ Tak, jeśli kupujący i projektant zgodzą się na piśmie. Przy urządzeniach ciśnieniowych zapytaj też jednostkę notyfikowaną, jeśli bierze udział w ocenie.
+ Czym różni się naprawa od działania korygującego?
+ Naprawa usuwa wadę z tej jednej części. Działanie korygujące usuwa przyczynę, żeby nie pojawiła się w następnej.
+ Czy dużo NCR oznacza złego dostawcę?
+ Niekoniecznie. Dostawca, który sam je wystawia, przynajmniej widzi swoje problemy. Martwi dopiero ten sam problem po raz trzeci.
+
+## ITP: wzór planu kontroli i badań spawania (Word) | SpecVisit
+URL: https://specvisit.com/pl/itp-plan-kontroli-i-badan-wzor/
+
+ITP: wzór planu kontroli i badań
+ ITP mówi, co się sprawdza, kiedy i kto musi przy tym być. Najważniejsze są punkty zatrzymania: bez zwolnienia praca nie idzie dalej.
+ Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
+ Przykład z wymyślonymi danymi.
+ WZÓR Plan kontroli i badań (ITP)
+ Nr ITP, rewizja
+ ITP-01, 1
+ Zamówienie
+ PO-1001
+ Wyrób
+ Rurociąg ze stali węglowej, 24 odcinki
+ Normy
+ EN 13480, PED 2014/68/UE
+ Przygotował
+ Dostawca
+ Zatwierdził
+ Kupujący
+ Powiadomienie o H i W
+ 5 dni roboczych
+ Trzecia strona
+ Jednostka notyfikowana
+ H: praca czeka na zwolnienie. W: zapraszamy, po umówionym terminie praca idzie dalej. R: przegląd dokumentu. S: nadzór wyrywkowy.
+ Plan
+ Nr Co się sprawdza Kryterium Zapis Dost. Kup. Trzecia str. Data, podpis 
+ A · Przed produkcją 
+ 1 Rysunki, kategoria, zakres NDT Umowa, EN 13480-5 Protokół przeglądu H R R 
+ 2 Technologie spawania EN ISO 15614-1 WPQR, WPS H R R 
+ 3 Uprawnienia spawaczy EN ISO 9606-1 Lista spawaczy H R R 
+ 4 Personel NDT EN ISO 9712 Certyfikaty H R – 
+ B · Materiał 
+ 5 Atesty i oznaczenia EN 10204, 3.1 Lista materiałów H R R 
+ C · Spawanie 
+ 6 Ukosowanie i składanie Rysunek, WPS Dziennik spawania H W – 
+ 7 Pierwsze spoiny: parametry, podgrzewanie WPS Karta parametrów H H – 
+ 8 Spawanie bieżące WPS Dziennik spawania S S – 
+ D · Badania i próby 
+ 9 VT, wszystkie spoiny EN ISO 17637, EN ISO 5817 Protokół VT H W – 
+ 10 RT lub UT, MT lub PT Plan NDT Protokoły NDT H R R 
+ 11 Wymiary końcowe Rysunek Karta pomiarów H W – 
+ 12 Próba ciśnieniowa Procedura próby Protokół próby H H H 
+ E · Zakończenie 
+ 13 Czystość, powłoka, oznaczenia Specyfikacja Protokół powłoki H W – 
+ 14 Dokumentacja końcowa Lista dokumentów Teczka końcowa H R R 
+ 15 Zwolnienie do wysyłki NCR zamknięte Świadectwo H H – 
+ Dostawca: nazwisko, podpis, data Kupujący: nazwisko, podpis, data Jak to dobrze wypełnić
+ 1 Mało punktów zatrzymania
+ Trzy lub cztery wystarczą. Przy dziesięciu dostawca zacznie je omijać.
+ 2 Termin powiadomienia w dniach roboczych
+ Bez niego dowiesz się o pierwszej spoinie w dniu spawania.
+ 3 Zapisz, co się dzieje, gdy nikt nie przyjedzie
+ Przy H praca czeka. Przy W idzie dalej, a dostawca robi zdjęcia.
+ 4 Kryterium zamiast „zgodnie z normą”
+ Podaj poziom, tablicę albo tolerancję. Inaczej każdy sprawdzi co innego.
+ Krótkie odpowiedzi
+ Czym różni się H od W?
+ H zatrzymuje pracę do czasu zwolnienia. W daje kupującemu szansę być przy kontroli, ale praca idzie dalej, jeśli się nie pojawi.
+ Kto przygotowuje ITP?
+ Zwykle dostawca, bo zna swój proces. Kupujący dopisuje swoje punkty i zatwierdza plan przed startem produkcji.
+ Czy mały projekt potrzebuje ITP?
+ Wystarczy jedna strona z czterema etapami: dokumenty, pierwsze spoiny, przed malowaniem, przed załadunkiem.
+
+## Świadectwo zwolnienia do wysyłki: wzór (Word) | SpecVisit
+URL: https://specvisit.com/pl/swiadectwo-zwolnienia-wzor/
+
+Świadectwo zwolnienia do wysyłki
+ Ten dokument mówi dokładnie, co wolno załadować i co zostaje otwarte. Po angielsku nazywa się inspection release note, w skrócie IRN.
+ Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
+ Przykład z wymyślonymi danymi.
+ WZÓR Świadectwo zwolnienia do wysyłki
+ Nr świadectwa
+ RN-006
+ Data
+ 18.03.2027
+ Zamówienie
+ PO-1001
+ Dostawca
+ Zakład, miejscowość
+ Odbiorca, miejsce dostawy
+ Firma A, plac budowy
+ Raporty z inspekcji
+ R-013, R-014, R-015
+ 1. Co wolno załadować
+ Poz. Oznaczenie Opis Sztuk Rysunek, rew. Zwolnione 
+ 1 B1–B3 Rama 3 201–203, 2 OK 
+ 2 B4 Rama po naprawie 1 204, 2 OK 
+ 3 B5–B12 Wsporniki 8 205–212, 2 OK 
+ 2. Sprawdzone przed załadunkiem
+ Nr Punkt Wynik 
+ 1 Wszystkie NCR zamknięte albo opisane w punkcie 3 OK 
+ 2 Numery na wyrobie zgodne z listą pakową OK 
+ 3 Powierzchnie i powłoka bez uszkodzeń OK 
+ 4 Otwory i końce rur zamknięte N/D 
+ 5 Podparcie, mocowanie i punkty podnoszenia OK 
+ 6 Dokumentacja końcowa kompletna OK 
+ 3. Co zostaje otwarte
+ Nr Opis Kto, do kiedy 
+ 1 Poprawki powłoki po transporcie Montaż, 02.04. 
+ 4. Decyzja
+ Zwolnione bez warunków
+ Zwolnione, punkt 3 do zamknięcia na budowie
+ Niezwolnione
+ Zwolnienie nie zdejmuje z dostawcy odpowiedzialności za wyrób i nie zastępuje deklaracji, których wymagają przepisy.
+ Inspektor: nazwisko, podpis, data Dostawca: nazwisko, podpis, data Jak to dobrze wypełnić
+ 1 Pozycje, nie „całość”
+ Wypisz numery. „Całość” na ciężarówce potrafi znaczyć dziesięć z dwunastu.
+ 2 Numer rewizji listy pakowej
+ Zwolnienie dotyczy jednej wersji. Nowa wersja to nowe zwolnienie.
+ 3 Warunek ma właściciela i termin
+ Bez tego warunek znika w dniu dostawy.
+ 4 Dokumenty przed załadunkiem
+ Po wyjeździe ciężarówki trudno je odzyskać.
+ Krótkie odpowiedzi
+ Czy zwolnienie oznacza odbiór końcowy?
+ Nie. Zwalnia tylko wysyłkę. Odbiór końcowy i gwarancję opisuje umowa.
+ Kto może podpisać zwolnienie?
+ Osoba wskazana w umowie. Jeśli ma to być inspektor, upoważnij go na piśmie.
+ Czy można zwolnić część dostawy?
+ Tak. Wypisz zwolnione pozycje i te, które zostają.
+
+## Lista kontrolna odbioru rurociągu (Word) | SpecVisit
+URL: https://specvisit.com/pl/lista-kontrolna-odbioru-rurociagu/
+
+Lista kontrolna odbioru rurociągu
+ Wydrukuj i weź na halę. Lista prowadzi od dokumentów, przez spoiny, po zaślepki na końcach rur.
+ Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
+ Przykład z wymyślonymi danymi.
+ WZÓR Lista kontrolna: odbiór rurociągu na hali
+ Zamówienie
+ PO-1001
+ Data, hala
+ 12.03.2027
+ Izometryk, rewizja
+ ISO-07, 1
+ Odcinek
+ SP-03
+ Materiał
+ P235GH
+ Norma, kategoria
+ EN 13480, I
+ Co zabrać
+ Latarka
+ Szablon spoinowy
+ Suwmiarka i taśma
+ Szablon do przesunięcia krawędzi
+ Lusterko lub endoskop
+ Marker i aparat
+ Punkty kontroli
+ Nr Co sprawdzić Z czym porównać Wynik Uwagi 
+ A · Dokumenty 
+ 1 Izometryk w aktualnej rewizji Lista rysunków OK 
+ 2 WPS obejmuje materiał, średnicę i grubość WPQR OK 
+ 3 Uprawnienia spawaczy ważne Certyfikaty OK 
+ B · Materiał 
+ 4 Numery wytopów na rurach i kształtkach Atesty 3.1 OK 
+ 5 Średnica i grubość ścianki Izometryk OK 
+ C · Spoiny 
+ 6 Numer spoiny i znak spawacza Dziennik spawania OK 
+ 7 Lico: nadlew, podtopienia, pory, rysy Poziom jakości z umowy NOK Spoina 5 
+ 8 Grań, jeśli jest dostęp Poziom jakości z umowy OK 
+ 9 Przesunięcie krawędzi WPS, norma OK 
+ 10 Ślady zajarzenia łuku i odpryski usunięte Specyfikacja OK 
+ 11 Podkładki i uchwyty montażowe usunięte, miejsca zbadane Plan NDT N/D 
+ D · Badania 
+ 12 Protokół dla każdej wymaganej spoiny Plan NDT, dziennik OK 
+ 13 Czas między spawaniem a badaniem Plan NDT OK 
+ E · Wymiary i kołnierze 
+ 14 Długości, kąty, położenie odgałęzień Izometryk OK 
+ 15 Obrót otworów i równoległość kołnierzy Izometryk OK 
+ 16 Powierzchnie uszczelniające bez rys Oględziny OK 
+ F · Próba, czystość, wysyłka 
+ 17 Próba ciśnieniowa z protokołem Procedura próby OK 
+ 18 Wnętrze czyste i suche Latarka, endoskop OK 
+ 19 Zaślepki na wszystkich końcach Oględziny NOK Brak 2 sztuk 
+ 20 Numer odcinka czytelny po malowaniu Lista pakowa OK 
+ Spoina po spoinie
+ Spoina DN × ścianka WPS Spawacz Lico Grań Nadlew, mm Wynik 
+ 4 100 × 3,6 WPS-03 S2 OK OK 1,0 OK 
+ 5 100 × 3,6 WPS-03 S2 Podtopienie OK 1,2 NOK 
+ Inspektor: nazwisko, podpis, data Dostawca: nazwisko, podpis, data Jak to dobrze wypełnić
+ 1 Zacznij od izometryku
+ Jeśli rewizja na hali jest stara, reszta kontroli nie ma sensu.
+ 2 Świeć z boku
+ Podtopienia i zaniżenia widać dopiero w cieniu.
+ 3 Zapisuj numer spoiny przy każdej uwadze
+ Uwaga bez numeru wraca na budowę jako spór.
+ 4 Zajrzyj do środka
+ Opiłki i topnik zostają w rurze i trafiają potem do zaworów.
+ Krótkie odpowiedzi
+ Czy ta lista wystarczy do odbioru według PED?
+ Nie. Zgodność z PED ocenia producent, a od kategorii II także jednostka notyfikowana. Lista pomaga kupującemu sprawdzić wyrób przed wysyłką.
+ Kto może wypełnić listę?
+ Każdy, kto zna rysunek i spawanie. Protokół badania wizualnego według EN ISO 17637 to osobny dokument i wystawia go osoba z uprawnieniem VT.
+ Ile spoin sprawdzić?
+ Wizualnie najlepiej wszystkie dostępne. Zakres pozostałych badań podaje norma i umowa. Pomoże sprawdzarka wymagań .
+
+## Protokół próby ciśnieniowej: wzór (Word) | SpecVisit
+URL: https://specvisit.com/pl/protokol-proby-cisnieniowej-wzor/
+
+Protokół próby ciśnieniowej: wzór
+ Protokół ma pokazać trzy rzeczy: jakie ciśnienie było wymagane, jakie było naprawdę i kto to widział.
+ Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
+ Przykład z wymyślonymi danymi.
+ WZÓR Protokół próby ciśnieniowej
+ Nr protokołu
+ PT-009
+ Data
+ 15.03.2027
+ Zamówienie
+ PO-1001
+ Rurociąg lub zbiornik
+ Linia 12, SP-01 do SP-08
+ Rysunek, rewizja
+ ISO-12, 1
+ Procedura próby
+ PTP-02, 0
+ Norma, kategoria PED
+ EN 13480-5, II
+ Obecni
+ Dostawca, kupujący, trzecia strona
+ 1. Przed napełnieniem
+ Nr Punkt Wynik 
+ 1 Badania NDT zakończone i zgodne OK 
+ 2 Spoiny odkryte i dostępne OK 
+ 3 Podpory przeniosą ciężar wody OK 
+ 4 Elementy, których nie wolno obciążyć, odcięte OK 
+ 5 Odpowietrzenie w najwyższych punktach OK 
+ 6 Strefa zamknięta, ludzie powiadomieni OK 
+ 2. Parametry
+ Parametr Wymagane Zmierzone 
+ Najwyższe dopuszczalne ciśnienie PS, bar 10,0 – 
+ Ciśnienie próby, bar min. 14,3 14,5 
+ Medium Woda Woda 
+ Temperatura wody, °C Według procedury 12 
+ Czas pod ciśnieniem, min 30 35 
+ 3. Przyrządy
+ Przyrząd Numer Zakres Wzorcowanie ważne do 
+ Manometr główny M-21 0–25 bar 30.09.2027 
+ Manometr kontrolny M-34 0–25 bar 30.09.2027 
+ 4. Przebieg
+ Godzina Ciśnienie, bar Uwagi 
+ 10:05 0 Układ pełny, odpowietrzony 
+ 10:20 7,0 Postój, oględziny 
+ 10:40 14,5 Początek czasu pod ciśnieniem 
+ 11:15 14,5 Koniec, bez spadku 
+ 11:25 10,0 Oględziny wszystkich spoin 
+ 5. Wynik
+ Pozytywny: bez przecieków i trwałych odkształceń
+ Negatywny, opis w NCR
+ 6. Po próbie
+ Opróżnione
+ Osuszone
+ Zaślepione
+ Zaślepki próbne usunięte
+ Dostawca: nazwisko, podpis, data Kupujący: nazwisko, podpis, data Trzecia strona: nazwisko, podpis, data Jak to dobrze wypełnić
+ 1 Najpierw zakres, potem ciśnienie
+ Zaznacz na izometryku, co jest objęte próbą. Bez tego nikt po roku nie wie, co sprawdzono.
+ 2 Dwa manometry
+ Jeden przy pompie, drugi po drugiej stronie układu. Oba z ważnym wzorcowaniem.
+ 3 Manometr z dobrym zakresem
+ Na manometrze 0–100 bar nie zobaczysz spadku o pół bara.
+ 4 Próba powietrzem to inna historia
+ Sprężony gaz magazynuje dużo więcej energii niż woda. Wymaga osobnej procedury i oceny ryzyka.
+ Krótkie odpowiedzi
+ Jakie ma być ciśnienie próby wodnej?
+ PED, załącznik I, punkt 7.4, podaje większą z dwóch wartości: 1,43 × PS albo 1,25 × najwyższe obciążenie w pracy z uwzględnieniem ciśnienia i temperatury. Norma wyrobu pokazuje, jak to policzyć.
+ Kto musi być przy próbie?
+ Zapisz to w ITP . Kupujący zwykle ma tu punkt H. Jednostka notyfikowana uczestniczy, jeśli wymaga tego moduł oceny zgodności.
+ Czy próba zastępuje badania NDT?
+ Nie. Próba pokazuje szczelność i wytrzymałość w danej chwili. Nie pokaże braku przetopu, który pęknie po latach.
+
+## Dziennik spawania i lista spoin: wzór Excel | SpecVisit
+URL: https://specvisit.com/pl/dziennik-spawania-wzor/
+
+Dziennik spawania w Excelu
+ Jedna linijka na spoinę: kto, czym, kiedy i z jakim wynikiem. Arkusz sam liczy procent badań i czas między spawaniem a NDT.
+ Pobierz wzór (Excel) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
+ Przykład z wymyślonymi danymi.
+ WZÓR Dziennik spawania
+ Zamówienie
+ PO-1001
+ Wymagany czas oczekiwania
+ 16 h
+ Wymagany zakres NDT
+ 20 %
+ Przykład
+ Spoina Wytopy WPS Spawacz Koniec spawania Początek NDT Wynik Czas 
+ 14 H1021 / H1044 WPS-07 S2 10.03, 14:20 11.03, 08:30 OK 18,2 h 
+ 15 H1021 / H1044 WPS-07 S2 10.03, 15:40 10.03, 18:00 OK 2,3 h, za wcześnie 
+ 16 H1030 / H1044 WPS-07 S5 10.03, 16:10 
+ 17 H1030 / H1051 WPS-09 S5 11.03, 09:05 12.03, 09:00 Naprawa 23,9 h 
+ W tym przykładzie zbadano 3 z 4 spoin. Spoina 15 wymaga powtórzenia badania, bo laboratorium przyszło za wcześnie.
+ Jak to dobrze wypełnić
+ 1 Godzina, nie tylko data
+ Bez godziny nie sprawdzisz czasu oczekiwania przed badaniem.
+ 2 Dwa numery wytopu na spoinę
+ Po jednym z każdej strony. Tak powstaje identyfikowalność.
+ 3 Wpis tego samego dnia
+ Dziennik uzupełniany na koniec zlecenia to tylko ładna tabela.
+ 4 Naprawa to nowy wpis
+ Dopisz R1 do numeru spoiny i zacznij liczyć czas od nowa.
+ Krótkie odpowiedzi
+ Jak arkusz liczy procent NDT?
+ Dzieli liczbę spoin z wpisanym początkiem NDT przez liczbę wszystkich spoin. To samo robi osobno dla każdego spawacza.
+ Jaki czas oczekiwania wpisać?
+ Taki, jaki podaje norma lub umowa. Dla konstrukcji według EN 1090 zobacz tabelę czasów , a dla offshore zasadę 48 godzin .
+ Czy dziennik spawania jest obowiązkowy?
+ Wymaga go wiele umów i systemów jakości. Nawet gdy nie jest obowiązkowy, bez niego trudno udowodnić zakres badań i identyfikowalność.
+
+## Przykładowe raporty z inspekcji: odbiór przed wysyłką i FAT | SpecVisit
+URL: https://specvisit.com/pl/przykladowe-raporty-z-inspekcji/
+
+Przykładowe raporty z inspekcji
+ Tak wygląda raport, który dostajesz po wizycie: wynik na początku, potem ustalenia z wymaganiem, działaniem i statusem. Oba przykłady pochodzą z naszych rzeczywistych raportów.
+ Pobierz oba raporty (PDF, EN) Sprawdź dostępność i koszt wizyty Usunęliśmy dane klienta, projektu, wytwórcy, numery rysunków i zamówień. Treść ustaleń jest z oryginalnych raportów.
+ Raport 1. Odbiór przed wysyłką: moduły ścian membranowych kotła
+ Rodzaj
+ Inspekcja w toku produkcji i przed wysyłką
+ Wyrób
+ Moduły ścian membranowych kotła, dostawa częściowa
+ Wymagania
+ ASME Sec. I, specyfikacja techniczna zamawiającego, ITP
+ Zakres
+ Malowanie, ochrona wewnętrzna rur inhibitorem VpCI, oznakowanie, packing listy, załadunek
+ Wynik ogólny
+ Spełnione częściowo
+ Wynik w skrócie
+ Trzy kolli przyjęte i zwolnione do wysyłki. Jeden moduł odrzucony i niezwolniony. Dwa moduły niegotowe do inspekcji, przełożone na następny dzień.
+ Nr Ustalenie Wymaganie Działanie Status 
+ 1 Moduł A: zanieczyszczenie wewnątrz rur, najpewniej pozostałości ścierniwa. Lokalne wady powłoki: zmarszczenia i zacieki. Specyfikacja zamawiającego, czyszczenie rur Oczyścić, naprawić powłokę, ponowna inspekcja Odrzucony 
+ 2 Moduł A: lokalnie grubość powłoki 70 i 72 µm przy systemie wytwórcy 100 µm. Minimum umowne 50 µm spełnione. System powłokowy wytwórcy Poprawka malowania Otwarte 
+ 3 Moduły B i C: brak malowanych oznaczeń, powłoka mokra mimo oczekiwania na wyschnięcie. ITP, oznakowanie Inspekcja następnego dnia Niegotowe 
+ 4 Skrzynia: 3 z 6 sztuk bez nabitego numeru wytopu. Identyfikowalność materiału Numery nabite na miejscu przed załadunkiem, bez NCR Zamknięte 
+ 5 Packing list: dwie niekontrolowane wersje, różne masy netto i brutto. Etykieta na ramie z dawną masą. Lista pakunkowa, nadzór nad dokumentami Wyjaśnić rewizję, poprawić etykietę Otwarte 
+ 6 Końce rur: zakładanie zaślepek w toku, część otworów jeszcze otwarta. Specyfikacja, zabezpieczenie otworów Sprawdzić przed wysyłką kolejnego kolli Otwarte 
+ 7 Gotowość: inspektor na miejscu od 07:30, wyroby przedstawione o 13:30. Zgłoszenie gotowości Potwierdzać gotowość dzień wcześniej Uwaga 
+ Zalecenia
+ Potwierdzać gotowość wyrobów do inspekcji dzień wcześniej
+ Nadzorować wersje packing list i etykiet
+ Sprawdzać czystość wnętrza rur przed malowaniem i nałożeniem inhibitora
+ Przyrządy
+ Miernik grubości powłok DeFelsko PosiTector 6000 ze świadectwem wzorcowania
+ Zdjęcia
+ Oględziny wnętrza króćca przed wysyłką.
+ Pomiar grubości powłoki na panelu rurowym.
+ Panele rurowe przed zabezpieczeniem i pakowaniem.
+ Raport 2. Odbiór FAT: skid azotowy ze stali nierdzewnej
+ Rodzaj
+ Inspekcja montażu i odbiór FAT, wizyta kolejna
+ Wyrób
+ Skid z rurociągami ze stali nierdzewnej, instalacja azotu
+ Wymagania
+ Dokumentacja zamawiającego, ITP, zalecenia z poprzedniej wizyty
+ Zakres
+ Montaż rurociągów, spawanie, NDT, próba ciśnieniowa
+ Wynik ogólny
+ Zadowalający, pod warunkiem wykonania działań korygujących
+ Wynik w skrócie
+ Wykonanie i montaż zadowalające. Próba ciśnieniowa przerwana z powodu niestabilnego ciśnienia, po poprawkach powtórzona bez spadku ciśnienia. Do zamknięcia: utlenienie grani, kwalifikacje NDT i protokół próby.
+ Nr Ustalenie Wymaganie Działanie Status 
+ 1 Kilka spoin z przebarwieniem i utlenieniem grani, osłona gazowa grani niewystarczająca. WPS, wymagania dla stali nierdzewnej Poprawić formowanie grani, oczyścić, trawić i pasywować Otwarte 
+ 2 Niekontrolowane zajarzenia łuku na wewnętrznej powierzchni elementu. Dobra praktyka spawalnicza Naprawa na miejscu Zamknięte 
+ 3 Lokalna korozja po trawieniu, najpewniej niedostateczne płukanie. Obróbka powierzchni stali nierdzewnej Oczyścić i ponownie sprawdzić przed wysyłką Otwarte 
+ 4 Brak własnego personelu NDT z kwalifikacjami, certyfikacja w toku. EN ISO 9712 Przedstawić kwalifikacje badających Otwarte 
+ 5 Próba ciśnieniowa: 3 połączenia kołnierzowe z niedokręconymi śrubami, niepełne odpowietrzenie, zanieczyszczenia wewnątrz rur. Przygotowanie do próby Próba przerwana, poprawki, próba powtórzona bez spadku ciśnienia Zamknięte 
+ 6 Protokół z próby ciśnieniowej nie przedstawiony. ITP Przekazać protokół Otwarte 
+ 7 Elementy o nieznanym statusie składowane na zewnątrz, z korozją powierzchniową. Przechowywanie materiału Wyjaśnić przydział, oddzielić od materiału projektu Otwarte 
+ Zalecenia
+ Lista kontrolna przed próbą: czystość wnętrza, dokręcenie połączeń, odpowietrzenie
+ Przy spadku ciśnienia przerwać próbę, usunąć przyczynę, powtórzyć
+ Lepsza kontrola gazu formującego i ciepła przy spawaniu tulei gwintowanych
+ Przyrządy
+ Endoskop do oględzin spoin bez demontażu
+ Zdjęcia
+ Skid z rurociągami i aparaturą w czasie odbioru FAT.
+
+## Mapa: dokąd jeździmy i gdzie już pracowaliśmy | SpecVisit
+URL: https://specvisit.com/pl/zasieg/
+
+Zasięg i miejsca realizacji
+ Baza to Kraków. Dojeżdżamy tam, dokąd łatwo dojechać samochodem albo dolecieć bez przesiadki. Nie musimy mieć wcześniejszego zlecenia w danym kraju. Dotknij kraju albo punktu na mapie.
+ Zasięg Miejsca realizacji Baza
+ Samochodem
+ Lot bez przesiadki
+ Na zapytanie
+ Lotnisko z lotem z Krakowa
+ Miejsca realizacji
+ Miejsce pracy
+ Polska
+ Baza. Obsługujemy całą Polskę. Do 150 km od Krakowa dojazd jest w cenie dnia.
+ Doświadczenie: konstrukcje stalowe, rurociągi elektrociepłowni według PED, kanały stalowe, kolektory rurowe i energetyka.
+ Dojazd
+ Kraj Dojazd Lotniska z lotem z Krakowa Doświadczenie 
+ Polska Samochód, pociąg Gdańsk, Szczecin Bydgoszcz, Poznań, Zielona Góra, Gdańsk, Szczecin 
+ Niemcy Samochód albo samolot Frankfurt, Monachium, Memmingen, Düsseldorf, Stuttgart (sezonowo) Okolice Halle i Lipska 
+ Czechy, Słowacja, Austria, Węgry Samochód Praga, Wiedeń, Budapeszt Poprad 
+ Włochy Samolot Bergamo, Mediolan, Wenecja, Werona, Triest, Bolonia, Piza, Rzym i inne Okolice Bergamo, Triest 
+ Holandia, Belgia, Luksemburg Samolot Eindhoven, Amsterdam, Bruksela, Charleroi, Luksemburg Maasvlakte 
+ Dania Samolot Kopenhaga Esbjerg, Kopenhaga 
+ Norwegia Samolot Sandefjord-Torp, Oslo, Bergen, Stavanger, Trondheim Porsgrunn, Bergen 
+ Szwecja, Finlandia, Litwa, Łotwa, Estonia Samolot Sztokholm, Göteborg, Helsinki, Wilno, Ryga, Tallin – 
+ Rumunia, Bułgaria Samolot Bukareszt-Băneasa, Sofia, Warna i Burgas (sezonowo) Bistrița, Ploiești, Stara Zagora, Warna 
+ Francja, Hiszpania, Portugalia, Irlandia, Grecja, Chorwacja Samolot Paryż, Lyon, Marsylia, Tuluza, Barcelona, Lizbona, Dublin, Ateny, Saloniki; Chorwacja sezonowo – 
+ Szwajcaria, Wielka Brytania Na zapytanie Zurych, Bazylea, Londyn i inne – 
+ Połączenia według rozkładów z grudnia 2026. Rozkłady się zmieniają, więc przed zleceniem sprawdzamy aktualny lot.
+ Miejsca na mapie
+ Bergen Norwegia stalowy most 
+ Porsgrunn Norwegia stalowy most 
+ Esbjerg Dania inspekcja 
+ Kopenhaga Dania inspekcja 
+ Gdańsk Polska kolektory rurowe 
+ Szczecin Polska inspekcja 
+ Bydgoszcz Polska rurociągi elektrociepłowni, PED 
+ Poznań Polska energetyka 
+ Zielona Góra Polska kanały stalowe 
+ Okolice Lipska Niemcy kotły i rurociągi 
+ Maasvlakte, Rotterdam Holandia monopale offshore 
+ Poprad Słowacja reklamacja drutu spawalniczego w beczkach 
+ Bistrița Rumunia próby nowego drutu spawalniczego 
+ Ploiești Rumunia inspekcje spawania rurociągów na budowie 
+ Warna Bułgaria inspekcja wykonania skidów 
+ Stara Zagora Bułgaria moduł procesowy 
+ Okolice Bergamo Włochy konstrukcje offshore, DNV 
+ Triest Włochy stocznia: konstrukcje dźwigów offshore 
+ Zabrze Polska wdrożenia i audyty EN 1090 
+ Panowice Polska wdrożenia i audyty EN 1090 
+ Przemków Polska próby technologiczne spawania 
+ Tapolca Węgry inspekcja konstrukcji po dostawie z Chin 
+ Ile to od Krakowa
+ W linii prostej. Drogą jest dalej, zwykle o 15–30 %.
+ Katowice 70 km 
+ Ostrawa 120 km 
+ Koszyce 175 km 
+ Wrocław 235 km 
+ Warszawa 250 km 
+ Bratysława 295 km 
+ Budapeszt 295 km 
+ Wiedeń 330 km 
+ Poznań 335 km 
+ Praga 395 km 
+ Drezno 450 km 
+ Kluż-Napoka 455 km 
+ Gdańsk 485 km 
+ Berlin 530 km 
+ Monachium 645 km 
+ Hamburg 785 km 
+ Zagłębie Ruhry (Essen) 920 km 
+ Mediolan 950 km 
+ Rotterdam 1 100 km 
+ Krótkie odpowiedzi
+ Czy jeździsz tam, gdzie jeszcze nie pracowałeś?
+ Tak. Liczy się dojazd, nie historia zleceń. Jeśli z Krakowa jest lot bez przesiadki albo dojazd samochodem, koszt podróży jest przewidywalny.
+ Czy kraj, w którym powstaje wyrób, zmienia zakres kontroli?
+ Zwykle nie. Decydują norma, rysunek i umowa. Zmienia się język rozmów na hali, dojazd i czasem wymagane szkolenie BHP.
+ W jakim języku rozmawiasz na miejscu?
+ Po polsku i angielsku. Jeśli hala mówi tylko w swoim języku, dostawca zapewnia osobę, która zna angielski.
+ Ile wcześniej trzeba zarezerwować termin?
+ Im wcześniej, tym lepiej. Przy locie tydzień wystarcza zwykle na rozsądną cenę biletu.
+
+## Doświadczenie i zdjęcia z inspekcji | SpecVisit
+URL: https://specvisit.com/pl/doswiadczenie/
+
+Doświadczenie: po stronie wykonawcy i klienta
+ Jan Tabaczyński pracuje przy spawaniu od 2017 roku, w dziesięciu krajach. W Niemczech, Norwegii i w Bydgoszczy po stronie wykonawcy, u podwykonawców generalnych wykonawców. We Włoszech i w Holandii po stronie klienta, jako przedstawiciel klienta u wytwórcy. Nazwy klientów pozostają poufne.
+ Zapytaj o wycenę Etapy
+ 2017–2023 Polska
+ Produkcja konstrukcji stalowych: technologie spawania, organizacja produkcji, zrobotyzowane stanowiska spawalnicze; doradztwo spawalnicze w branży gazów technicznych.
+ 2023 Niemcy, okolice Halle i Lipska
+ Inżynier jakości spawania przy montażu kotła i rurociągów, po stronie podwykonawcy generalnego wykonawcy: próby ciśnieniowe, dokumentacja końcowa.
+ 2023–2024 Norwegia, Porsgrunn i Bergen
+ Inżynier spawalnik na budowie stalowych mostów, po stronie podwykonawcy generalnego wykonawcy: plany kontroli, dokumentacja, egzaminy spawaczy.
+ 2024–2025 Polska, Bydgoszcz
+ Koordynator spawania rurociągów elektrowni według PED, po stronie podwykonawcy generalnego wykonawcy: podwykonawcy, NCR, badania i próby ciśnieniowe.
+ 2025–2026 Włochy, okolice Bergamo; Holandia, Maasvlakte
+ Przedstawiciel klienta u wytwórców konstrukcji dla morskiej energetyki wiatrowej, według przepisów DNV: monopale i elementy konstrukcji wsporczych.
+ 2026 TÜV Rheinland Polska
+ Ekspert techniczny w dziedzinie spawalnictwa.
+ + Inne miejsca
+ Gdańsk, Szczecin, Poznań, Zielona Góra, Przemków, Panowice, Zabrze, Poprad, Tapolca, Triest, Bistrița, Ploiești, Warna, Stara Zagora, Esbjerg i Kopenhaga.
+ Po stronie wykonawcy: koordynacja spawania i jakość u podwykonawców generalnych wykonawców. Po stronie klienta: nadzór nad wytwórcą w imieniu zamawiającego.
+ Mapa realizacji
+ Zasięg Miejsca realizacji Baza
+ Samochodem
+ Lot bez przesiadki
+ Na zapytanie
+ Lotnisko z lotem z Krakowa
+ Miejsca realizacji
+ Miejsce pracy
+ Polska
+ Baza. Obsługujemy całą Polskę. Do 150 km od Krakowa dojazd jest w cenie dnia.
+ Doświadczenie: konstrukcje stalowe, rurociągi elektrociepłowni według PED, kanały stalowe, kolektory rurowe i energetyka.
+ Zobacz mapę i odległości 
+ Rurociągi i energetyka
+ Rurociągi elektrowni według PED w Polsce, kotły i rurociągi w Niemczech: koordynacja spawania, NCR, próby ciśnieniowe, dokumentacja końcowa.
+ Rurociągi przemysłowe według EN 13480: NDT, próba, dokumenty 
+ Offshore
+ Nadzór po stronie klienta u wytwórców monopali i konstrukcji dla morskiej energetyki wiatrowej, według DNV: materiały, podgrzewanie, parametry, wymiary, zakres NDT.
+ Inspekcja spawania offshore według przepisów DNV 
+ Konstrukcje stalowe i mosty
+ Stalowe mosty w Norwegii: plany kontroli, teczki dokumentacji, egzaminy spawaczy. Wcześniej kierowanie produkcją konstrukcji.
+ Konstrukcje stalowe według EN 1090-2: EXC, NDT, koordynacja 
+ Kontrola modułów kotłowych
+ Przed wysyłką modułów kotłowych sprawdzamy stan powłoki, oznakowanie elementów i zabezpieczenie króćców.
+ Kotły wodnorurowe według EN 12952: NDT i próba 
+ Technologia i spawacze
+ Sprawdzamy, czy kwalifikacje spawaczy obejmują złącza przewidziane w projekcie. Wskazujemy braki oraz zakres potrzebnych prób.
+ EN ISO 3834: wymagania jakości dla spawania 
+ Współpraca z TÜV Rheinland
+ Od listopada 2026 roku Jan Tabaczyński współpracuje z TÜV Rheinland Polska jako ekspert techniczny w dziedzinie spawalnictwa. SpecVisit pozostaje niezależną firmą. Zlecenia dla TÜV są poufne i nie są tu opisywane.
+ Zdjęcia z inspekcji
+ Zdjęcia z realizacji, bez nazw firm i numerów projektów. Kliknięcie powiększa zdjęcie.
+ Pomiar spoiny pachwinowej szablonem.
+ Oględziny wnętrza króćca z latarką przed wysyłką.
+ Panele rurowe przed zabezpieczeniem i pakowaniem.
+ Skid z rurociągami i aparaturą w czasie odbioru FAT.
+ Spoina czołowa środnika dźwigara mostowego, Norwegia.
+ Badanie UT spoiny obwodowej monopala.
+ Badanie ultradźwiękowe (UT) spoiny wzdłużnej.
+ Hala wytwórni monopali.
+ Spoina wzdłużna płaszcza po szlifowaniu.
+ Manometr w czasie próby ciśnieniowej rurociągu, Niemcy.
+ Błony RT z opisem spoin.
+ Wnętrze kotła przy montażu rurociągów.
+ Plac wytwórni konstrukcji offshore we Włoszech.
+ Element konstrukcji offshore na hali, przed spawaniem.
+ Estakada rurowa elektrociepłowni zimą.
+ Spoina doczołowa rury w świetle latarki.
+ Kolana dużej średnicy przed spawaniem montażowym.
+ Przygotowanie krawędzi na grubościennej rurze.
+ Rurociąg z zaworem na estakadzie, po malowaniu.
+ Spoina pachwinowa belki. Światło z boku pokazuje kształt lica.
+ Komin i schody po montażu.
+ Instalacja w hali, między rusztowaniami.
+ Pomiar suwmiarką przed spawaniem.
+ Światło z boku pokazuje na spoinie to, czego nie widać z góry.
+ Grań od środka rury.
+ Pory na powierzchni spoiny. Miarka pokazuje, który odcinek naprawić.
+ Spoina z numerem. Od niego zaczyna się dokumentacja.
+ Rdza i odpryski. Przed malowaniem muszą zniknąć.
+ Rurociąg po montażu, widok z pomostu.
+ Ukosowanie przed spawaniem.
+ Otwarte końce rur na placu zbierają piasek.
+ Spoina w miejscu, do którego trudno zajrzeć.
+ Typowe przyczyny wstrzymania dostawy
+ Sytuacje z inspekcji u wytwórców.
+ Nowe stanowisko rusza, zanim ktoś sprawdzi parametry.
+ Naprawa zaczyna się bez instrukcji i bez zgody.
+ Badania NDT robi się zbyt wcześnie po spawaniu.
+ Numer wytopu znika po cięciu blachy.
+ Ochrona antykorozyjna jest w dokumentach, a na wyrobie jej nie ma.
+ Lista pakowa krąży w dwóch wersjach.
+ Uprawnienia
+ Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036
+
+## Kontakt i wycena | SpecVisit
+URL: https://specvisit.com/pl/kontakt/
+
+Zapytanie o inspekcję
+ Wystarczy kilka zdań: wyrób, norma, miejsce i termin. Bez danych poufnych. Odpowiadamy e-mailem z zakresem, ceną i terminem.
+ E-mail Firma (opcjonalnie) Czego potrzebujesz? Punkty W i H z ITP u wytwórcy Świadek próby ciśnieniowej Przegląd dokumentacji Audyt dostawcy lub weryfikacja oferenta Expediting Testy lub egzaminy spawaczy Odbiór przed wysyłką Nadzór nad całym zamówieniem Odbiór fabryczny (FAT) Ocena raportów NDT Jeszcze nie wiem Miejscowość dostawcy (opcjonalnie) Preferowany termin (opcjonalnie) Zakres inspekcji Website Wyślij zapytanie 
+ Jan Tabaczyński
+ Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036 Dane firmy
+ Firma Jan Tabaczyński, SpecVisit Adres ul. Piaskowa 12, 64-300 Nowy Tomyśl, Polska NIP 7882029900 Wyjazdy na inspekcje z Krakowa E-mail contact@specvisit.com Prywatność
+ Zbieramy tylko to, co wpiszesz w formularzu, i używamy tego wyłącznie do odpowiedzi. Polityka prywatności
