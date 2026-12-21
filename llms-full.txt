@@ -661,6 +661,14 @@ NDT reports: what a report should contain and how we review it
  Operator certificate covers method, level and sector
  Hold time after welding kept
  Current revisions of procedures and reports
+ Example: the MT report that stopped a shipment
+ Magnetic particle testing of welds on an offshore tool before shipment, 100 % of weld length, as-welded condition. Result: cracks from 1.7 to 6.0 mm in eight welds, all rejected to EN ISO 23278 level 2X. In a report like this we check:
+ Method and criterion: EN ISO 17638, acceptance level 2X of EN ISO 23278, the fabricator procedure with number and revision.
+ Test conditions: AC yoke, pole spacing 100–200 mm, field indicator, surface temperature (here 17 °C), lighting measured with a lux meter (here 1078 lx, at least 500 lx required).
+ Consumables: cleaner, contrast paint and particle suspension with batch numbers.
+ Operators: level 2 certificate to EN ISO 9712 for MT.
+ Revision: a new report must state which report it replaces and mark the changes.
+ Next steps: repair instruction, re-test of the same welds, waiting time after repair before testing.
  Why on site
  In our experience, delays at acceptance are caused more often by incomplete or inconsistent reports than by weld defects. When we find a gap in the factory, the manufacturer fixes it at once and we confirm the correction before leaving. No e-mail exchange after shipment.
  Assessing UT and other methods
@@ -714,6 +722,13 @@ Offshore welding inspection to DNV rules
  NDT plan compared with the weld map, so that no weld is tested twice or missed
  Supervision and waiting time
  Paste this into your order Copy The fabricator informs the buyer before any new welder or welding station starts work on this order. NDT starts no earlier than 48 hours after the end of welding, including repair welding, unless a shorter time is approved in writing. NDT reports state the end of welding and the start of testing. Repairs start only after release by the fabricator’s quality inspector, with a WPS at the workplace.
+ Examples from inspections in 2025
+ Data from client-side supervision at fabricators of offshore structures in Italy. No company names or project numbers.
+ DNV certificate for the wire and gas: the approval covers the wire with a given gas (e.g. M21), the grade (e.g. IV Y42S), the diameter range, the permitted positions (here all except vertical down), a restriction to lot numbers starting with E1, and the expiry date.
+ Wire batch test, all-weld metal to EN ISO 14341: Rp0.2 453 MPa against min. 420 MPa, Rm 563 MPa within 500–640 MPa, elongation 29.5 % against min. 20 %, Charpy KV at −40 °C: 120, 85 and 48 J, mean 84 J against 47 J. We check single values and scatter, not only the mean.
+ NDT at the laboratory with a client-side witness: VT to EN ISO 17637 with EN ISO 5817 criteria, MT to EN ISO 17638 with acceptance level 2X of EN ISO 23278, UT to EN ISO 17640 with acceptance level 2 of EN ISO 11666, weld and HAZ 100 %, EH36 steel, welding processes 136 and 138.
+ MT before shipment of an installation tool: cracks from 1.7 to 6.0 mm in eight welds, all rejected. Next steps: repair to an instruction, re-test and a new report revision that replaces the previous one.
+ Hardness after heat treatment: portable Brinell measurement, 151–158 HB. We check whether the specification allows portable testing and what limit it sets.
  UT on offshore structures
  We check the inspection category of each weld, the NDT extent to DNV-OS-C401, the time between welding and testing, and the laboratory reports.
  Template for this stage: ITP, inspection and test plan 
@@ -1483,15 +1498,21 @@ Experience: on the contractor and the client side
  Inspection photos
  Photos from our jobs, with no company names or project numbers. Click to enlarge.
  Curved steel frame moved by the overhead crane in the fabrication shop, Italy.
+ Welding tent over a girder splice during bridge erection, Norway.
  Plate rolling for monopile cans, the Netherlands.
+ Welding a girder splice inside the tent on the night shift, Norway.
  Grinding welds on a large welded structure before NDT.
+ Piers and steel girder of the bridge above the valley, Norway.
  Monopile cans in the shop, view along the axis.
+ Bracing between the bridge girders, seen from below.
  Parameter log from the power source: current, voltage and energy, compared with the WPS.
+ Panel tube ends sealed with caps before shipment.
  60° groove angle checked with a gauge before welding.
  Preheat temperature measured next to the weld with an IR thermometer.
  Heat number on the plate compared with the 3.1 certificate.
  Fillet weld measured with a gauge.
  Inside of a nozzle checked with a torch before shipment.
+ Tube panels before protection and packing.
  Skid with piping and instruments during the FAT.
  Web butt weld of a bridge girder, Norway.
  UT of a monopile circumferential weld.
@@ -2192,6 +2213,14 @@ Raporty NDT: co powinien zawierać raport i jak go weryfikujemy
  Certyfikat badającego obejmuje metodę, stopień i sektor
  Zachowany czas oczekiwania po spawaniu
  Aktualne rewizje procedur i raportów
+ Przykład: raport MT, który zatrzymał wysyłkę
+ Badanie magnetyczno-proszkowe spoin narzędzia offshore przed wysyłką, 100 % długości spoin, stan po spawaniu. Wynik: pęknięcia od 1,7 do 6,0 mm w ośmiu spoinach, wszystkie niedopuszczalne według EN ISO 23278, poziom 2X. W takim raporcie sprawdzamy:
+ Metodę i kryterium: EN ISO 17638, poziom akceptacji 2X według EN ISO 23278, procedurę wytwórcy z numerem i rewizją.
+ Warunki badania: jarzmo AC, rozstaw biegunów 100–200 mm, wskaźnik pola, temperatura powierzchni (tu 17 °C), oświetlenie zmierzone luksomierzem (tu 1078 lx, wymagane co najmniej 500 lx).
+ Środki do badania: zmywacz, podkład kontrastowy i zawiesina z numerami partii.
+ Badających: certyfikat poziomu 2 według EN ISO 9712 dla metody MT.
+ Rewizję: nowy raport musi wskazywać, który raport zastępuje, i zaznaczać zmiany.
+ Dalszy tok: instrukcja naprawy, ponowne badanie tych samych spoin, odstęp czasu po naprawie przed badaniem.
  Dlaczego na miejscu
  Według naszego doświadczenia opóźnienia w odbiorze częściej wynikają z niekompletnych lub niespójnych raportów niż z wad spoin. Gdy brak wychwycimy w zakładzie, wytwórca uzupełnia go od razu, a my potwierdzamy poprawkę przed wyjazdem. Bez wymiany e-maili po wysyłce.
  Ocena badań UT i innych metod
@@ -2245,6 +2274,13 @@ Inspekcja spawania offshore według przepisów DNV
  Plan NDT porównany z mapą spoin, żeby żadnej nie pominąć ani nie badać dwa razy
  Nadzór i czas oczekiwania
  Wklej to do zamówienia Kopiuj Wykonawca powiadamia kupującego, zanim nowy spawacz lub nowe stanowisko rozpocznie pracę przy tym zamówieniu. Badania NDT zaczynają się najwcześniej 48 godzin po zakończeniu spawania, także po naprawie, chyba że krótszy czas zatwierdzono na piśmie. Raporty NDT podają koniec spawania i początek badania. Naprawy rozpoczynają się dopiero po zwolnieniu przez kontrolera jakości wykonawcy, z WPS na stanowisku.
+ Przykłady z odbiorów 2025
+ Dane z nadzoru po stronie klienta u wytwórców konstrukcji offshore we Włoszech. Bez nazw firm i numerów projektów.
+ Certyfikat DNV dla drutu z gazem: obowiązuje para drut i gaz (np. M21), stopień (np. IV Y42S), zakres średnic, dozwolone pozycje (tu bez pionowej z góry na dół), ograniczenie do partii o numerach zaczynających się od E1 i data ważności.
+ Badanie partii drutu, stopiwo według EN ISO 14341: Rp0,2 453 MPa przy wymaganiu min. 420 MPa, Rm 563 MPa w zakresie 500–640 MPa, wydłużenie 29,5 % przy min. 20 %, udarność KV w −40 °C: 120, 85 i 48 J, średnia 84 J przy wymaganiu 47 J. Oprócz średniej sprawdzamy pojedyncze wyniki i rozrzut.
+ Badania NDT w laboratorium ze świadkiem po stronie klienta: VT według EN ISO 17637 z kryteriami EN ISO 5817, MT według EN ISO 17638 z poziomem akceptacji 2X według EN ISO 23278, UT według EN ISO 17640 z poziomem akceptacji 2 według EN ISO 11666, zakres spoina i SWC 100 %, stal EH36, metody spawania 136 i 138.
+ MT przed wysyłką narzędzia instalacyjnego: pęknięcia od 1,7 do 6,0 mm w ośmiu spoinach, wszystkie niedopuszczalne. Dalej naprawa według instrukcji, ponowne badanie i nowa rewizja raportu, która zastępuje poprzednią.
+ Twardość po obróbce cieplnej: pomiar przenośny metodą Brinella, 151–158 HB. Sprawdzamy, czy specyfikacja dopuszcza pomiar przenośny i jaki podaje limit.
  Badania UT konstrukcji offshore
  Weryfikujemy kategorię inspekcji spoiny, zakres NDT według DNV-OS-C401, czas od spawania do badania i raporty laboratorium.
  Wzór do tego etapu: ITP, plan kontroli i badań 
@@ -3014,15 +3050,21 @@ Doświadczenie: po stronie wykonawcy i klienta
  Zdjęcia z inspekcji
  Zdjęcia z realizacji, bez nazw firm i numerów projektów. Kliknięcie powiększa zdjęcie.
  Łukowa rama stalowa przenoszona suwnicą w hali wytwórni, Włochy.
+ Namiot spawalniczy na styku dźwigarów przy montażu mostu, Norwegia.
  Walcowanie blach na segmenty monopali, Holandia.
+ Spawanie styku dźwigara w namiocie na nocnej zmianie, Norwegia.
  Szlifowanie spoin dużej konstrukcji spawanej przed badaniami NDT.
+ Filary i stalowy dźwigar mostu nad doliną, Norwegia.
  Segmenty monopali w hali, widok wzdłuż osi.
+ Stężenia między dźwigarami mostu, widok od spodu.
  Zapis parametrów z pamięci spawarki: prąd, napięcie i energia, porównane z WPS.
+ Końce rur panelu zabezpieczone zaślepkami przed wysyłką.
  Kąt rowka 60° sprawdzany szablonem przed spawaniem.
  Pomiar temperatury podgrzewania wstępnego pirometrem przy spoinie.
  Numer wytopu na blasze porównany z atestem 3.1.
  Pomiar spoiny pachwinowej szablonem.
  Oględziny wnętrza króćca z latarką przed wysyłką.
+ Panele rurowe przed zabezpieczeniem i pakowaniem.
  Skid z rurociągami i aparaturą w czasie odbioru FAT.
  Spoina czołowa środnika dźwigara mostowego, Norwegia.
  Badanie UT spoiny obwodowej monopala.
