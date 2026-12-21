@@ -1482,7 +1482,6 @@ Experience: on the contractor and the client side
  Since November 2026 Jan Tabaczyński has worked with TÜV Rheinland Polska as a technical expert in welding. SpecVisit remains an independent company. Jobs for TÜV are confidential and are not described here.
  Inspection photos
  Photos from our jobs, with no company names or project numbers. Click to enlarge.
- Fillet weld measured with a gauge.
  Inside of a nozzle checked with a torch before shipment.
  Tube panels before protection and packing.
  Skid with piping and instruments during the FAT.
@@ -1510,7 +1509,6 @@ Experience: on the contractor and the client side
  Pores on the weld surface. The tape shows which length to repair.
  A numbered weld. The documents start from this number.
  Rust and spatter. Both must go before painting.
- A pipeline after installation, seen from the walkway.
  The bevel before welding.
  Open pipe ends in the yard collect sand.
  A weld in a place that is hard to see.
@@ -3016,7 +3014,6 @@ Doświadczenie: po stronie wykonawcy i klienta
  Od listopada 2026 roku Jan Tabaczyński współpracuje z TÜV Rheinland Polska jako ekspert techniczny w dziedzinie spawalnictwa. SpecVisit pozostaje niezależną firmą. Zlecenia dla TÜV są poufne i nie są tu opisywane.
  Zdjęcia z inspekcji
  Zdjęcia z realizacji, bez nazw firm i numerów projektów. Kliknięcie powiększa zdjęcie.
- Pomiar spoiny pachwinowej szablonem.
  Oględziny wnętrza króćca z latarką przed wysyłką.
  Panele rurowe przed zabezpieczeniem i pakowaniem.
  Skid z rurociągami i aparaturą w czasie odbioru FAT.
@@ -3044,7 +3041,6 @@ Doświadczenie: po stronie wykonawcy i klienta
  Pory na powierzchni spoiny. Miarka pokazuje, który odcinek naprawić.
  Spoina z numerem. Od niego zaczyna się dokumentacja.
  Rdza i odpryski. Przed malowaniem muszą zniknąć.
- Rurociąg po montażu, widok z pomostu.
  Ukosowanie przed spawaniem.
  Otwarte końce rur na placu zbierają piasek.
  Spoina w miejscu, do którego trudno zajrzeć.
