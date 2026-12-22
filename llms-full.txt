@@ -4,12 +4,24 @@
 URL: https://specvisit.com/
 
 Welding inspection and supplier acceptance in Poland and Europe
- We represent the buyer at the manufacturer’s works. We verify workmanship, production progress and acceptance documents, witness tests and check that the product is ready for shipment. The report states what we checked, which non-conformities we found and which issues need a decision before acceptance. Inspections are carried out by Jan Tabaczyński, International Welding Engineer (IWE).
- Report on the day of the visit
+ We inspect your supplier’s work on your behalf. The same day you get a report with photos: what is ready to ship, what needs correction and what needs your decision. Every inspection is carried out personally by Jan Tabaczyński, International Welding Engineer (IWE).
+ Independent representative of the buyer
+ Report with photos on the day of the visit
  IWE, VT level 2 with PED approval
- From Kraków: Poland and Europe
- Inspection day from €550
- Check availability and visit cost See sample reports What we check on a short visit
+ Based in Kraków, available across Europe
+ Poland from €550/day, abroad from €750/day plus travel
+ Check availability and visit cost See sample reports Example result: pre-shipment inspection of boiler modules
+ From a real report, anonymised. Membrane wall modules to ASME Section I, partial delivery.
+ 3 packages released for shipment 1 module rejected: contamination inside the tubes 2 modules not ready for inspection 2 uncontrolled versions of the packing list 3 / 6 pieces without a stamped heat number What we find before shipment and at FAT
+ Packing list does not match the delivery
+ Painted markings missing, coating not cured
+ No stamped heat number, no material traceability
+ Contamination inside tubes
+ Tube ends left open, preservation incomplete
+ Coating thickness locally below the specified minimum
+ Loose flange bolts before the pressure test
+ Pressure test report or NDT personnel qualifications missing
+ See both sample reports Download the PDF What we check on a short visit
  Production status (expediting)
  Progress against the schedule, photos, risks to the delivery date. One-off or regular visits on request.
  Pre-shipment inspection
@@ -99,10 +111,10 @@ Welding inspection and supplier acceptance in Poland and Europe
  Standards we work to
  PED
  Categories I–IV, modules, approvals EN 13480
- Piping: NDT 5–100 %, test 1.43 × PS EN 13445
+ Piping: NDT extent by category, pressure test EN 13445
  Vessels: testing groups 1–4 EN 12952
  Water-tube boilers: drums, headers, tubes EN 1090
- Structures: EXC2 10 %, EXC3 20 % EN ISO 3834
+ Structures: NDT extent by EXC and joint type EN ISO 3834
  Quality requirements for welding DNV-OS-C401
  Offshore: inspection categories NDT reports
  VT, PT, MT, UT, RT: what a report contains
@@ -195,7 +207,7 @@ Pressure Equipment Directive 2014/68/EU: categories and welding requirements
  3.1.3 NDT personnel approved by a third-party organisation recognised by a Member State III, IV 
  3.1.4 Heat treatment where manufacturing changes the material properties all 
  3.1.5 Traceability of the material of pressure parts from receipt to final test all 
- 3.2.2 and 7.4 Hydrostatic test: the greater of 1.25 × the maximum loading in service (with PS and TS) and 1.43 × PS all, category I series on a statistical basis 
+ 3.2.2 and 7.4 Hydrostatic test. Pressure vessels (7.4): the greater of 1.25 × the maximum loading in service (with PS and TS) and 1.43 × PS. Piping and other equipment: test pressure from the product standard, e.g. EN 13480-5 all, category I series on a statistical basis 
  4.3 Material manufacturer’s document; for main pressure parts a certificate of specific product control (in practice EN 10204 3.1) II, III, IV 
  What we check at a PED manufacturer
  The category in the documents: fluid group, PS, V or DN and the right table of Annex II
@@ -279,7 +291,7 @@ Industrial piping to EN 13480: NDT, pressure test, documents
  Preheat Temperature from the WPS for tacking and throughout welding, checked by instrument or crayon 9.11.1 
  Backing rings Permanent rings not allowed in cat. III; in cat. I and II gap up to 0.4 mm 9.12.2 
  Temporary attachments Qualified WPS, removed by cutting or grinding, not by hammering, not below the calculated thickness 9.13.2 
- PWHT, groups 1.1 to 1.3 From 35 mm controlling thickness: 550 to 600 °C, w minutes, at least 60 min table 9.14.1-1 
+ PWHT, groups 1.1 to 1.3 From 35 mm controlling thickness: 550 to 600 °C; holding time depends on thickness, see the table table 9.14.1-1 
  Identification Welder’s symbol next to the weld or a record in the documents 9.15 
  Pressure test (EN 13480-5, 9.3.2)
  Pt not less than the greater of 1.25 × PS × ftest / f and 1.43 × PS
@@ -1251,7 +1263,7 @@ Pressure test report template
  Compressed gas stores far more energy than water. It needs its own procedure and risk assessment.
  Short answers
  What should the hydrostatic test pressure be?
- PED, Annex I, point 7.4, takes the higher of two values: 1.43 × PS, or 1.25 × the highest loading in service, allowing for pressure and temperature. The product standard shows how to calculate it.
+ For pressure vessels, PED Annex I, point 7.4, takes the higher of two values: 1.43 × PS, or 1.25 × the highest loading in service, allowing for pressure and temperature. For piping and other equipment the product standard sets the test pressure, e.g. EN 13480-5.
  Who has to attend the test?
  Put it in the ITP . The buyer usually has a hold point here. A notified body attends if the conformity module requires it.
  Does the test replace NDT?
@@ -1313,14 +1325,14 @@ Sample inspection reports
  Overall result
  Fulfilled in part
  Result in brief
- Three colli accepted and released for dispatch. One module rejected and not released. Two modules not ready for inspection, moved to the next day.
+ Three packages accepted and released for dispatch. One module rejected and not released. Two modules not ready for inspection, moved to the next day.
  No. Finding Requirement Action Status 
  1 Module A: internal contamination of tubes, most likely residual blasting media. Local coating defects: wrinkling and runs. Purchaser specification, tube cleaning Clean, repair coating, re-inspect Rejected 
  2 Module A: local coating thickness 70 and 72 µm against the manufacturer system of 100 µm. Contract minimum of 50 µm met. Manufacturer coating system Touch-up painting Open 
  3 Modules B and C: painted markings missing, paint still wet despite waiting for curing. ITP, marking Inspection the next day Not ready 
  4 Crate: 3 of 6 pieces without stamped heat number. Material traceability Numbers stamped on site before loading, no NCR Closed 
  5 Packing list: two uncontrolled versions with different net and gross weights. Frame label shows the old weight. Packing list, document control Clarify revision, correct label Open 
- 6 Tube ends: capping in progress, some openings still open. Specification, protection of openings Check before dispatch of the next colli Open 
+ 6 Tube ends: capping in progress, some openings still open. Specification, protection of openings Check before dispatch of the next package Open 
  7 Readiness: inspector on site from 07:30, items presented at 13:30. Readiness notice Confirm readiness the day before Remark 
  Recommendations
  Confirm readiness for inspection the day before
@@ -1548,6 +1560,7 @@ URL: https://specvisit.com/contact/
 
 Inspection enquiry
  A few sentences are enough: product, standard, location and date. Leave out confidential details. We reply by e-mail with scope, price and date.
+ Prefer e-mail? contact@specvisit.com 
  E-mail Company (optional) What do you need? ITP W and H points at the manufacturer Pressure test witness Document review Supplier audit or bidder verification Expediting Welder tests or qualification Final inspection before shipment Surveillance of a whole order Factory acceptance test (FAT) Review of NDT reports Not sure yet Supplier’s town (optional) Preferred date (optional) Scope of inspection Website Send the enquiry 
  Jan Tabaczyński
  Engineer in foundry and welding engineering AGH University of Krakow, Wrocław University of Science and Technology International Welding Engineer (IWE) Gliwice, diploma 2023, no expiry Visual testing VT level 2, EN ISO 9712, multi-sector, with PED approval Valid until May 2028 SCC for supervisors Valid until September 2028 VCA for supervisors (VOL) Valid until February 2036 Company details
@@ -1558,12 +1571,24 @@ Inspection enquiry
 URL: https://specvisit.com/pl/
 
 Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
- Reprezentujemy zamawiającego w zakładzie producenta. Weryfikujemy jakość wykonania, postęp produkcji i dokumentację odbiorową, uczestniczymy w próbach i sprawdzamy gotowość wyrobu do wysyłki. W raporcie wskazujemy, co sprawdziliśmy, jakie niezgodności wykryliśmy i które kwestie wymagają decyzji przed odbiorem. Inspekcje prowadzi Jan Tabaczyński, międzynarodowy inżynier spawalnik (IWE).
- Raport w dniu wizyty
+ Sprawdzamy pracę Twojego dostawcy w Twoim imieniu. Tego samego dnia dostajesz raport ze zdjęciami: co jest gotowe do wysyłki, co trzeba poprawić i co wymaga Twojej decyzji. Każdą inspekcję prowadzi osobiście Jan Tabaczyński, międzynarodowy inżynier spawalnik (IWE).
+ Niezależny przedstawiciel kupującego
+ Raport ze zdjęciami w dniu wizyty
  IWE, VT 2 z zatwierdzeniem PED
- Z Krakowa: Polska i Europa
- Dzień inspekcji od 550 €
- Sprawdź dostępność i koszt wizyty Zobacz przykładowe raporty Co sprawdzamy podczas krótkiej wizyty
+ Baza w Krakowie, inspekcje w całej Europie
+ Polska od 550 €/dzień, za granicą od 750 €/dzień + podróż
+ Sprawdź dostępność i koszt wizyty Zobacz przykładowe raporty Przykładowy wynik: odbiór modułów kotła przed wysyłką
+ Z prawdziwego raportu, po anonimizacji. Moduły ścian membranowych według ASME Sec. I, dostawa częściowa.
+ 3 paczki zwolnione do wysyłki 1 moduł odrzucony: zanieczyszczenie wewnątrz rur 2 moduły niegotowe do odbioru 2 różne wersje listy pakowej w obiegu 3 / 6 elementy bez wybitego numeru wytopu Co znajdujemy przed wysyłką i przy odbiorze FAT
+ Lista pakowa nie zgadza się z dostawą
+ Brak malowanych oznaczeń, powłoka niewyschnięta
+ Brak wybitego numeru wytopu, brak identyfikowalności materiału
+ Zanieczyszczenia wewnątrz rur
+ Otwarte końce rur, niepełna konserwacja
+ Grubość powłoki miejscowo poniżej wymaganego minimum
+ Luźne śruby kołnierzy przed próbą ciśnieniową
+ Brak protokołu próby albo kwalifikacji personelu NDT
+ Zobacz oba przykładowe raporty Pobierz PDF Co sprawdzamy podczas krótkiej wizyty
  Status produkcji (expediting)
  Stan wykonania względem harmonogramu, zdjęcia, ryzyka dla terminu. Na zlecenie jednorazowo lub cyklicznie.
  Kontrola przed wysyłką
@@ -1653,10 +1678,10 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Normy, według których pracujemy
  Dyrektywa PED
  Kategorie I–IV, moduły, zatwierdzenia EN 13480
- Rurociągi: NDT 5–100 %, próba 1,43 × PS EN 13445
+ Rurociągi: zakres NDT według kategorii, próba ciśnieniowa EN 13445
  Zbiorniki: grupy badań 1–4 EN 12952
  Kotły wodnorurowe: walczaki, komory, rury EN 1090
- Konstrukcje: EXC2 10 %, EXC3 20 % EN ISO 3834
+ Konstrukcje: zakres NDT według EXC i rodzaju złącza EN ISO 3834
  Wymagania jakości dla spawania DNV-OS-C401
  Offshore: kategorie inspekcji Raporty NDT
  VT, PT, MT, UT, RT: co zawiera raport
@@ -1747,7 +1772,7 @@ Dyrektywa PED 2014/68/UE: kategorie i wymagania dla spawania
  3.1.3 Personel NDT zatwierdzony przez organizację strony trzeciej uznaną przez państwo członkowskie III, IV 
  3.1.4 Obróbka cieplna, jeśli wytwarzanie zmienia właściwości materiału wszystkie 
  3.1.5 Identyfikowalność materiału części ciśnieniowych od odbioru do próby końcowej wszystkie 
- 3.2.2 i 7.4 Próba hydrauliczna: większa z wartości 1,25 × najwyższe obciążenie w eksploatacji (z PS i TS) oraz 1,43 × PS wszystkie, kat. I seryjnie statystycznie 
+ 3.2.2 i 7.4 Próba hydrauliczna. Zbiorniki ciśnieniowe (7.4): większa z wartości 1,25 × najwyższe obciążenie w eksploatacji (z PS i TS) oraz 1,43 × PS. Rurociągi i inne urządzenia: ciśnienie próby według normy wyrobu, np. EN 13480-5 wszystkie, kat. I seryjnie statystycznie 
  4.3 Dokument producenta materiału; dla głównych części ciśnieniowych certyfikat kontroli określonego produktu (w praktyce EN 10204 3.1) II, III, IV 
  Co sprawdzamy u wytwórcy urządzeń PED
  Kategorię w dokumentacji: grupa płynu, PS, V lub DN i właściwa tablica załącznika II
@@ -1831,7 +1856,7 @@ Rurociągi przemysłowe według EN 13480: NDT, próba, dokumenty
  Podgrzewanie Temperatura z WPS przy sczepianiu i przez całe spawanie, mierzona przyrządem lub kredą 9.11.1 
  Pierścienie podkładkowe Trwałe zakazane w kat. III; w kat. I i II szczelina do 0,4 mm 9.12.2 
  Uchwyty tymczasowe Kwalifikowana WPS, usuwane cięciem lub szlifowaniem, nie młotkiem, bez pocienienia poniżej grubości obliczeniowej 9.13.2 
- PWHT grup 1.1 do 1.3 Od 35 mm grubości miarodajnej: 550 do 600 °C, w minutach równa w, co najmniej 60 min tabl. 9.14.1-1 
+ PWHT grup 1.1 do 1.3 Od 35 mm grubości miarodajnej: 550 do 600 °C; czas wygrzewania zależy od grubości, patrz tablica tabl. 9.14.1-1 
  Identyfikacja Znak spawacza przy spoinie albo zapis w dokumentacji 9.15 
  Próba ciśnieniowa (EN 13480-5, 9.3.2)
  Pt nie mniejsze niż większa z wartości 1,25 × PS × ftest / f oraz 1,43 × PS
@@ -2803,7 +2828,7 @@ Protokół próby ciśnieniowej: wzór
  Sprężony gaz magazynuje dużo więcej energii niż woda. Wymaga osobnej procedury i oceny ryzyka.
  Krótkie odpowiedzi
  Jakie ma być ciśnienie próby wodnej?
- PED, załącznik I, punkt 7.4, podaje większą z dwóch wartości: 1,43 × PS albo 1,25 × najwyższe obciążenie w pracy z uwzględnieniem ciśnienia i temperatury. Norma wyrobu pokazuje, jak to policzyć.
+ Dla zbiorników ciśnieniowych PED, załącznik I, punkt 7.4, podaje większą z dwóch wartości: 1,43 × PS albo 1,25 × najwyższe obciążenie w pracy z uwzględnieniem ciśnienia i temperatury. Dla rurociągów i innych urządzeń ciśnienie próby podaje norma wyrobu, np. EN 13480-5.
  Kto musi być przy próbie?
  Zapisz to w ITP . Kupujący zwykle ma tu punkt H. Jednostka notyfikowana uczestniczy, jeśli wymaga tego moduł oceny zgodności.
  Czy próba zastępuje badania NDT?
@@ -3100,6 +3125,7 @@ URL: https://specvisit.com/pl/kontakt/
 
 Zapytanie o inspekcję
  Wystarczy kilka zdań: wyrób, norma, miejsce i termin. Bez danych poufnych. Odpowiadamy e-mailem z zakresem, ceną i terminem.
+ Wolisz e-mail? contact@specvisit.com 
  E-mail Firma (opcjonalnie) Czego potrzebujesz? Punkty W i H z ITP u wytwórcy Świadek próby ciśnieniowej Przegląd dokumentacji Audyt dostawcy lub weryfikacja oferenta Expediting Testy lub egzaminy spawaczy Odbiór przed wysyłką Nadzór nad całym zamówieniem Odbiór fabryczny (FAT) Ocena raportów NDT Jeszcze nie wiem Miejscowość dostawcy (opcjonalnie) Preferowany termin (opcjonalnie) Zakres inspekcji Website Wyślij zapytanie 
  Jan Tabaczyński
  Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036 Dane firmy

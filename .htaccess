@@ -27,6 +27,9 @@ RewriteRule ^(.*)$ https://specvisit.com/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^specvisit\.com$ [NC]
 RewriteCond %{SERVER_PORT} ^80$
 RewriteRule ^(.*)$ https://specvisit.com/$1 [R=301,L]
+# one address per page: /index.html -> folder
+RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?]
+RewriteRule ^ /%1 [R=301,L]
 # old addresses
 RewriteRule ^industrial-piping-inspection/?$ /en-13480-piping-ndt-pressure-test/ [R=301,L]
 RewriteRule ^pl/inspekcja-rurociagow/?$ /pl/en-13480-rurociagi-ndt-proba/ [R=301,L]
