@@ -10,18 +10,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  IWE, VT level 2 with PED approval
  Based in Kraków, available across Europe
  Poland from €550/day, abroad from €750/day plus travel
- Check availability and visit cost See sample reports Example result: pre-shipment inspection of boiler modules
- From a real report, anonymised. Membrane wall modules to ASME Section I, partial delivery.
- 3 packages released for shipment 1 module rejected: contamination inside the tubes 2 modules not ready for inspection 2 uncontrolled versions of the packing list 3 / 6 pieces without a stamped heat number What we find before shipment and at FAT
- Packing list does not match the delivery
- Painted markings missing, coating not cured
- No stamped heat number, no material traceability
- Contamination inside tubes
- Tube ends left open, preservation incomplete
- Coating thickness locally below the specified minimum
- Loose flange bolts before the pressure test
- Pressure test report or NDT personnel qualifications missing
- See both sample reports Download the PDF What we check on a short visit
+ Check availability and visit cost See sample reports What we check on a short visit
  Production status (expediting)
  Progress against the schedule, photos, risks to the delivery date. One-off or regular visits on request.
  Pre-shipment inspection
@@ -32,13 +21,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  We witness the test with our own check gauge: pressure, holding time, tightness, record.
  Skid or module with piping
  Before acceptance we check that equipment is complete, nozzles are in position and connections match the approved drawing.
- Remarks on the handover file, from our inspections Document Remark 
- RT report, weld S23 Film not readable, test to be repeated 
- RT report, weld S18 Exposure for the wrong pipe diameter 
- Piping file RT film missing for weld S3.4 
- 3.1 certificates, 6 items 3 items without stamped heat number 
- Packing list Two uncontrolled versions, different weights 
- Remarks from real inspections, without client or project data First check of the documents
+ First check of the documents
  We compare the list of required documents with the acceptance dossier provided. We point out missing reports, outdated revisions and inconsistent identification.
  Also
  Supplier or bidder audit before the order: certificates, welders, equipment, sample documentation
@@ -69,19 +52,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  Who carries out the inspections
  Jan Tabaczyński, engineer in foundry and welding engineering, International Welding Engineer (IWE). He has worked on both sides of acceptance: in Germany, Norway and Bydgoszcz for the contractor, with subcontractors to the main contractor; in Italy and the Netherlands for the client, as client representative at the manufacturer.
  Qualifications
- Engineer in foundry and welding engineering AGH University of Krakow, Wrocław University of Science and Technology International Welding Engineer (IWE) Gliwice, diploma 2023, no expiry Visual testing VT level 2, EN ISO 9712, multi-sector, with PED approval Valid until May 2028 SCC for supervisors Valid until September 2028 VCA for supervisors (VOL) Valid until February 2036 Coverage
- Based in Kraków. We drive to Germany, Czechia, Slovakia, Austria and Hungary, and fly wherever there is a direct flight from Kraków.
- Coverage Project locations Base
- By car
- Direct flight
- On request
- Airport with a flight from Kraków
- Worked here
- Place of work
- Poland
- Base. We cover the whole of Poland. Within 150 km of Kraków travel is included in the day rate.
- Experience: steel structures, power plant piping to PED, steel ducts, pipe manifolds and the power sector.
- Prices
+ Engineer in foundry and welding engineering AGH University of Krakow, Wrocław University of Science and Technology International Welding Engineer (IWE) Gliwice, diploma 2023, no expiry Visual testing VT level 2, EN ISO 9712, multi-sector, with PED approval Valid until May 2028 SCC for supervisors Valid until September 2028 VCA for supervisors (VOL) Valid until February 2036 Prices
  Net prices. Invoiced in EUR or PLN. We confirm scope and price before the job.
  Document review
  Remote: WPS and WPQR, welder qualifications, material certificates, NDT plan, ITP or final dossier. List of gaps with the clause of the standard within 3 working days.
@@ -108,16 +79,6 @@ Welding inspection and supplier acceptance in Poland and Europe
  Usually within a few working days. Send the date and we confirm availability.
  Do you carry out NDT?
  Visual testing yes (VT level 2 to EN ISO 9712). RT, UT, MT and PT are done by a laboratory; we check extent and reports and witness tests on request.
- Standards we work to
- PED
- Categories I–IV, modules, approvals EN 13480
- Piping: NDT extent by category, pressure test EN 13445
- Vessels: testing groups 1–4 EN 12952
- Water-tube boilers: drums, headers, tubes EN 1090
- Structures: NDT extent by EXC and joint type EN ISO 3834
- Quality requirements for welding DNV-OS-C401
- Offshore: inspection categories NDT reports
- VT, PT, MT, UT, RT: what a report contains
 
 ## How to arrange a supplier inspection in Poland | SpecVisit
 URL: https://specvisit.com/supplier-inspection-poland/
@@ -1577,18 +1538,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  IWE, VT 2 z zatwierdzeniem PED
  Baza w Krakowie, inspekcje w całej Europie
  Polska od 550 €/dzień, za granicą od 750 €/dzień + podróż
- Sprawdź dostępność i koszt wizyty Zobacz przykładowe raporty Przykładowy wynik: odbiór modułów kotła przed wysyłką
- Z prawdziwego raportu, po anonimizacji. Moduły ścian membranowych według ASME Sec. I, dostawa częściowa.
- 3 paczki zwolnione do wysyłki 1 moduł odrzucony: zanieczyszczenie wewnątrz rur 2 moduły niegotowe do odbioru 2 różne wersje listy pakowej w obiegu 3 / 6 elementy bez wybitego numeru wytopu Co znajdujemy przed wysyłką i przy odbiorze FAT
- Lista pakowa nie zgadza się z dostawą
- Brak malowanych oznaczeń, powłoka niewyschnięta
- Brak wybitego numeru wytopu, brak identyfikowalności materiału
- Zanieczyszczenia wewnątrz rur
- Otwarte końce rur, niepełna konserwacja
- Grubość powłoki miejscowo poniżej wymaganego minimum
- Luźne śruby kołnierzy przed próbą ciśnieniową
- Brak protokołu próby albo kwalifikacji personelu NDT
- Zobacz oba przykładowe raporty Pobierz PDF Co sprawdzamy podczas krótkiej wizyty
+ Sprawdź dostępność i koszt wizyty Zobacz przykładowe raporty Co sprawdzamy podczas krótkiej wizyty
  Status produkcji (expediting)
  Stan wykonania względem harmonogramu, zdjęcia, ryzyka dla terminu. Na zlecenie jednorazowo lub cyklicznie.
  Kontrola przed wysyłką
@@ -1599,13 +1549,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Udział jako świadek z własnym manometrem kontrolnym: ciśnienie, czas, szczelność, protokół.
  Skid lub moduł z rurociągami
  Przed odbiorem sprawdzamy kompletność wyposażenia, położenie króćców i zgodność przyłączy z zatwierdzonym rysunkiem.
- Uwagi do teczki odbiorowej, z naszych odbiorów Dokument Uwaga 
- Raport RT, spoina S23 Film nieczytelny, badanie do powtórzenia 
- Raport RT, spoina S18 Ekspozycja dla złej średnicy rury 
- Teczka rurociągu Brak filmu RT dla spoiny S3.4 
- Atesty 3.1, 6 elementów 3 elementy bez nabitego numeru wytopu 
- Packing list Dwie niekontrolowane wersje, różne masy 
- Uwagi z rzeczywistych odbiorów, bez danych klienta i projektu Wstępny przegląd dokumentacji
+ Wstępny przegląd dokumentacji
  Porównujemy wykaz wymaganych dokumentów z przekazaną teczką odbiorową. Wskazujemy brakujące raporty, nieaktualne rewizje i rozbieżności w oznaczeniach.
  Również
  Audyt dostawcy lub oferenta przed zamówieniem: certyfikaty, spawacze, sprzęt, przykładowa dokumentacja
@@ -1636,19 +1580,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Kto prowadzi inspekcje
  Jan Tabaczyński, inżynier odlewnictwa i spawalnictwa, międzynarodowy inżynier spawalnik (IWE). Pracował po obu stronach odbioru: w Niemczech, Norwegii i w Bydgoszczy po stronie wykonawcy, u podwykonawców generalnych wykonawców; we Włoszech i w Holandii po stronie klienta, jako przedstawiciel klienta u wytwórcy.
  Uprawnienia
- Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036 Obszar działania
- Baza to Kraków. Samochodem dojeżdżamy do Niemiec, Czech, Słowacji, Austrii i na Węgry, samolotem tam, dokąd lata się z Krakowa bez przesiadki.
- Zasięg Miejsca realizacji Baza
- Samochodem
- Lot bez przesiadki
- Na zapytanie
- Lotnisko z lotem z Krakowa
- Miejsca realizacji
- Miejsce pracy
- Polska
- Baza. Obsługujemy całą Polskę. Do 150 km od Krakowa dojazd jest w cenie dnia.
- Doświadczenie: konstrukcje stalowe, rurociągi elektrociepłowni według PED, kanały stalowe, kolektory rurowe i energetyka.
- Cennik
+ Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036 Cennik
  Ceny netto. Fakturujemy w EUR lub PLN. Zakres i cenę potwierdzamy przed zleceniem.
  Przegląd dokumentacji
  Zdalnie: WPS i WPQR, kwalifikacje spawaczy, atesty, plan NDT, ITP lub teczka końcowa. Lista braków z odniesieniem do normy w 3 dni robocze.
@@ -1675,16 +1607,6 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Zwykle w ciągu kilku dni roboczych. Napisz termin, potwierdzimy dostępność.
  Czy wykonujecie badania NDT?
  Badania wizualne tak (VT 2 według EN ISO 9712). RT, UT, MT i PT wykonuje laboratorium; sprawdzamy zakres i raporty, a na życzenie jesteśmy świadkiem.
- Normy, według których pracujemy
- Dyrektywa PED
- Kategorie I–IV, moduły, zatwierdzenia EN 13480
- Rurociągi: zakres NDT według kategorii, próba ciśnieniowa EN 13445
- Zbiorniki: grupy badań 1–4 EN 12952
- Kotły wodnorurowe: walczaki, komory, rury EN 1090
- Konstrukcje: zakres NDT według EXC i rodzaju złącza EN ISO 3834
- Wymagania jakości dla spawania DNV-OS-C401
- Offshore: kategorie inspekcji Raporty NDT
- VT, PT, MT, UT, RT: co zawiera raport
 
 ## Jak zorganizować inspekcję u dostawcy w Polsce | SpecVisit
 URL: https://specvisit.com/pl/inspekcja-u-dostawcy-w-polsce/
