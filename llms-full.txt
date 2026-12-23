@@ -147,6 +147,7 @@ Pressure Equipment Directive 2014/68/EU: categories and welding requirements
  For main pressure parts in categories II to IV, a 3.1 certificate to EN 10204 (Annex I, 4.3).
  6 Test and documents
  Test pressure, test record, EU declaration of conformity and instructions for use.
+ Calculator: check the category of your equipment and the exclusions in the PED calculator .
  When equipment falls under the PED (Article 4(1))
  Equipment and fluid Group 1 fluids Group 2 fluids 
  Vessel: gas, vapour, liquid with vapour pressure > 0.5 bar V > 1 L and PS·V > 25 bar·L, or PS > 200 bar (table 1) V > 1 L and PS·V > 50 bar·L, or PS > 1000 bar (table 2) 
@@ -754,6 +755,29 @@ Pre-shipment inspection in Poland
  Yes. We check each package against the packing list and photograph it on the truck, if the workshop allows photos.
  What if something is not ready?
  We do not release items that are not ready. The buyer gets a list of what is missing and decides whether the rest ships.
+
+## PED category calculator and exclusions check | SpecVisit
+URL: https://specvisit.com/ped-category-calculator/
+
+PED category calculator and exclusions check
+ Enter a few values and see at once the category of your equipment under Directive 2014/68/EU, what it means for the manufacturer and for welding, and whether the equipment is covered by the PED at all.
+ The calculator needs JavaScript. The tables are on the PED page. PED 
+ Guidance only, based on Directive 2014/68/EU (Articles 1, 13, 14 and Annex II). It does not replace the assessment by the manufacturer or a notified body. Assemblies need a global assessment. Last checked: December 2026.
+ Which table the calculator uses
+ Equipment Gas or vapour, group 1 Gas or vapour, group 2 Liquid, group 1 Liquid, group 2 
+ Vessel (volume V) table 1 table 2 table 3 table 4 
+ Piping and valves (DN) table 6 table 7 table 8 table 9 
+ Frequently asked questions
+ What does Article 4(3) mean?
+ The equipment is below the category I threshold. It is designed and manufactured in accordance with sound engineering practice, with instructions and manufacturer identification, but without CE marking and without a PED declaration of conformity.
+ From which category is a notified body needed?
+ From category II. In category I the manufacturer assesses conformity alone under module A.
+ How are valves classified?
+ Valves and other pressure accessories are classified by PS and by DN or volume, in practice usually by DN using the piping tables. Where both are relevant, the higher category applies.
+ What does the category change for welding and NDT?
+ From category II, welding procedures and welders are approved by a notified body or a recognised third-party organisation. In categories III and IV, NDT personnel must be approved by a recognised third-party organisation.
+ Does the calculator replace conformity assessment?
+ No. It shows the Annex II category and the usual exclusions. The manufacturer determines the category; more on PED categories and modules .
 
 ## Templates: inspection report, NCR, ITP, release | SpecVisit
 URL: https://specvisit.com/templates/
@@ -1673,6 +1697,7 @@ Dyrektywa PED 2014/68/UE: kategorie i wymagania dla spawania
  Dla głównych części ciśnieniowych kategorii II–IV certyfikat 3.1 według EN 10204 (załącznik I, 4.3).
  6 Próba i dokumenty
  Ciśnienie próby, protokół, deklaracja zgodności UE i instrukcja użytkowania.
+ Kalkulator: sprawdź kategorię swojego urządzenia i wyłączenia w kalkulatorze PED .
  Kiedy urządzenie podlega PED (art. 4 ust. 1)
  Urządzenie i medium Płyny grupy 1 Płyny grupy 2 
  Zbiornik: gaz, para, ciecz o prężności pary > 0,5 bar V > 1 L i PS·V > 25 bar·L albo PS > 200 bar (tablica 1) V > 1 L i PS·V > 50 bar·L albo PS > 1000 bar (tablica 2) 
@@ -2280,6 +2305,29 @@ Kontrola przed wysyłką u dostawcy
  Tak. Każde opakowanie porównujemy z listą pakową i fotografujemy na pojeździe, jeśli zakład zezwala na zdjęcia.
  Co, jeśli coś nie jest gotowe?
  Niegotowych pozycji nie zwalniamy. Kupujący otrzymuje listę braków i decyduje, czy pozostała część ma wyjechać.
+
+## Kalkulator kategorii PED i wyłączeń z dyrektywy | SpecVisit
+URL: https://specvisit.com/pl/kalkulator-kategorii-ped/
+
+Kalkulator kategorii PED i wyłączeń
+ Wpisz kilka danych i od razu zobacz kategorię urządzenia według dyrektywy 2014/68/UE, co z niej wynika dla producenta i spawania oraz czy urządzenie w ogóle podlega PED.
+ Kalkulator działa w przeglądarce z włączonym JavaScriptem. Tablice znajdziesz na stronie o dyrektywie PED. PED 
+ Wynik orientacyjny według dyrektywy 2014/68/UE (art. 1, art. 13, art. 14, załącznik II). Nie zastępuje oceny producenta ani jednostki notyfikowanej. Przy zespołach liczy się ocena całości. Ostatnia kontrola: grudzień 2026.
+ Którą tablicę stosuje kalkulator
+ Urządzenie Gaz lub para, grupa 1 Gaz lub para, grupa 2 Ciecz, grupa 1 Ciecz, grupa 2 
+ Zbiornik (pojemność V) tablica 1 tablica 2 tablica 3 tablica 4 
+ Rurociąg i armatura (DN) tablica 6 tablica 7 tablica 8 tablica 9 
+ Najczęstsze pytania
+ Co oznacza art. 4 ust. 3?
+ Urządzenie leży poniżej progu kategorii I. Projektuje się je i wykonuje według dobrej praktyki inżynierskiej, z instrukcją i oznaczeniem producenta, ale bez znaku CE i bez deklaracji zgodności PED.
+ Od której kategorii potrzebna jest jednostka notyfikowana?
+ Od kategorii II. W kategorii I producent ocenia zgodność sam, według modułu A.
+ Jak klasyfikuje się armaturę?
+ Zawory i inne akcesoria ciśnieniowe klasyfikuje się według PS oraz DN albo pojemności, w praktyce zwykle według DN z tablic dla rurociągów. Gdy właściwe są obie wielkości, obowiązuje wyższa kategoria.
+ Co zmienia kategoria dla spawania i badań?
+ Od kategorii II technologie spawania i spawaczy zatwierdza jednostka notyfikowana lub uznana organizacja strony trzeciej. W kategoriach III i IV personel badań nieniszczących musi być zatwierdzony przez uznaną organizację strony trzeciej.
+ Czy kalkulator zastępuje ocenę zgodności?
+ Nie. Pokazuje kategorię z załącznika II i typowe wyłączenia. Kategorię ustala producent; więcej o kategoriach i modułach PED .
 
 ## Wzory: raport z inspekcji, NCR, ITP, zwolnienie | SpecVisit
 URL: https://specvisit.com/pl/wzory-dokumentow/
