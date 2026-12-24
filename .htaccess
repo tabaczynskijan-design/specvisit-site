@@ -1,7 +1,3 @@
-ErrorDocument 503 "SpecVisit: website under maintenance. Contact: contact@specvisit.com"
-RewriteEngine On
-RewriteCond %{ENV:REDIRECT_STATUS} ^$
-RewriteRule ^ - [R=503,L]
 # SpecVisit on OVH web hosting
 Options -Indexes
 RedirectMatch 404 /\.git
