@@ -794,13 +794,170 @@ Pre-shipment inspection in Poland
  What if something is not ready?
  We do not release items that are not ready. The buyer gets a list of what is missing and decides whether the rest ships.
 
-## PED category calculator and exclusions check | SpecVisit
+## PED calculator and guide to Directive 2014/68/EU | SpecVisit
 URL: https://specvisit.com/ped-category-calculator/
 
-PED category calculator and exclusions check
- Enter a few values and see at once the category of your equipment under Directive 2014/68/EU, what it means for the manufacturer and for welding, and whether the equipment is covered by the PED at all.
+PED category calculator and directive guide
+ Enter a few values and see at once the category of your equipment under Directive 2014/68/EU. Below is a guide: SEP and exclusions, assemblies, notified bodies, hazard analysis, documents and inspection scope.
  The calculator needs JavaScript. The tables are on the PED page. PED 
  Guidance only, based on Directive 2014/68/EU (Articles 1, 13, 14 and Annex II). It does not replace the assessment by the manufacturer or a notified body. Assemblies need a global assessment. Last checked: December 2026.
+ Guide to the Pressure Equipment Directive
+ The calculator gives the category. Below we explain what it means in practice: when the directive applies at all, what an assembly is, when you need a notified body, which documents to collect and what to check at the fabricator. With references to Directive 2014/68/EU and the Commission’s PED Guidelines.
+ Contents Outside the PED, excluded or SEP? Four different situations 
+ PS, fluid and DN: three values that decide everything 
+ What counts as piping under the PED 
+ What an assembly is, and what an installation is 
+ Tricky cases: pump, valve, open system 
+ When you need a notified body 
+ Hazard analysis: where to start 
+ CE marking: what is allowed and what is not 
+ Standards we recommend 
+ Sound engineering practice, and why EN 13480 also for SEP 
+ The inspection scope we recommend 
+ Which documents to collect from the fabricator 
+ The most common mistakes 
+ Worked examples 
+ 1. Outside the PED, excluded or SEP? Four different situations
+ Most mistakes come from lumping different cases together:
+ Situation What it means What the manufacturer must do 
+ Outside the PED PS does not exceed 0.5 bar (Article 1(1)), e.g. a tank open to atmosphere. The PED does not apply. Other rules may, e.g. the machinery rules. 
+ Excluded from the PED The equipment belongs to a group in Article 1(2), e.g. a simple pressure vessel (point c), equipment in a machine up to category I (point f), a pump (point j). Meets the requirements of the other directive or rules that cover it. 
+ Article 4(3) (SEP) The equipment is within the PED but below the category I threshold. Design and manufacture to sound engineering practice, instructions, manufacturer identification. No CE marking and no EU declaration of conformity. 
+ Category I–IV The equipment is within the PED and has a category from Annex II. Essential safety requirements of Annex I, conformity assessment under Article 14, EU declaration of conformity and CE marking. 
+ Why exclusions matter. An exclusion does not mean no requirements. It means other rules apply, and the declaration and CE marking follow those rules. The mistake the other way is costly too: if equipment in a machine is category II or higher, the point (f) exclusion no longer works and a full PED assessment is needed.
+ SEP is not “outside the directive”. Article 4(3) equipment is still within the PED. It must be safe and come with instructions and manufacturer identification, and it must not bear the PED CE marking.
+ 2. PS, fluid and DN: three values that decide everything
+ PS is not the operating pressure. It is the highest pressure the equipment is designed for, taking into account all reasonably foreseeable conditions: start-up, operation, shutdown, flushing, standby (Guideline H-07). Downstream of a pump we usually take the pump pressure against a closed discharge valve, unless a safety valve limits it.
+ Fluid group. Group 1 covers dangerous fluids under the CLP Regulation: flammable, toxic, oxidising, e.g. natural gas, hydrogen, oxygen, ammonia. Water, steam, air, nitrogen and CO₂ are group 2.
+ Gas or liquid. A liquid whose vapour pressure at the maximum allowable temperature is more than 0.5 bar above atmospheric pressure is classified as a gas (Article 4(1)).
+ DN is the nominal size, not the outside diameter. A 114.3 mm pipe is DN 100, not DN 114. This mistake can change the category.
+ Each line on its own. The category is set for each pipe by its fluid, PS and DN. One skid can have SEP, category I and category II lines.
+ 3. What counts as piping under the PED
+ Piping means piping components intended for the transport of fluids, connected together into a pressure system (Article 2(3)): pipes, fittings, expansion joints, hoses and other pressure-bearing parts. Heat exchangers made of pipes for cooling or heating air also count as piping.
+ A single pipe or elbow from stock is not piping. It becomes piping once the connected section is finished (Guideline A-09).
+ A discharge pipe from a safety valve to atmosphere is piping too, even though it is pressurised only briefly (A-42).
+ Sprinkler and fire-fighting piping is within the PED (A-38).
+ The water network exclusion in Article 1(2)(b) covers potable water, waste water and sewage (A-16). Cooling or process water inside a plant does not fall under that definition.
+ Annex I section 6 adds requirements for piping only: support and forces at connections, drainage of gas lines, turbulence, vibration and fatigue, isolation of group 1 take-offs, marking of take-off points and a record of underground routes.
+ 4. What an assembly is, and what an installation is
+ An assembly is several pieces of pressure equipment put together by a manufacturer into an integrated and functional whole (Article 2(6)), e.g. a skid with a vessel, piping and a safety valve sold as one unit.
+ An assembly has one manufacturer , responsible for the whole, and the assembly goes through conformity assessment as a whole (Article 14(6)). It can be put together in the workshop or at the client’s site, as long as the assembly manufacturer does it.
+ An installation built by the user is not an assembly. The directive does not cover equipment put together on site under the responsibility of a user who is not the manufacturer, as with industrial installations (recital 7). Each item then comes with its own assessment, and acceptance and operation follow national rules of the country of use, in Poland the technical inspection (UDT) rules.
+ Category of an assembly. Integration of the items (Annex I, 2.3, 2.8 and 2.9) is assessed at the highest category of the equipment in the assembly, excluding safety accessories. Protection against exceeding the allowable limits (2.10 and 3.2.3) is assessed at the highest category of the equipment protected (Article 14(6)).
+ Items with their own CE marking keep it. The CE marking and the declaration of the assembly cover the whole (Article 19).
+ Non-PED items , e.g. a pump or a drive, can be part of the assembly, but the PED assessment does not cover them (Guideline C-13).
+ Practical tip: write the assembly boundaries into the order. Then it is clear who issues the declaration, who does the hazard analysis for the whole and who selects the safety valves.
+ 5. Tricky cases: pump, valve, open system
+ Gravity tank, then a pump and a discharge line. A tank at atmospheric pressure (PS up to 0.5 bar) is outside the PED. The pump is usually excluded under Article 1(2)(j), because strength and rigidity rather than pressure drive its design; this is judged case by case (Guidelines A-11 and A-19). The discharge line is within the PED if its PS exceeds 0.5 bar. Take PS from the pump pressure against a closed valve, and the category from the fluid and DN of each line.
+ A valve that is normally open but can be closed. What counts is what can reasonably happen, not the usual operating state (H-07). If closing the valve raises the pressure to the pump’s zero-flow pressure, that value is PS or protection is needed (Annex I, 2.10). Liquid trapped between two valves and heated, e.g. by the sun, is especially dangerous: its pressure rises fast and high. The answer is a thermal relief valve or locking the valves open, recorded in the hazard analysis.
+ A system open at the end, e.g. water flowing into an open tank. An open end does not exclude the whole system. Every section in which the pressure during flow, or with a closed valve, exceeds 0.5 bar is pressure equipment; the open tank at the end is not. For water (group 2 liquid) many such lines fall under Article 4(3), because category I starts only at PS above 10 bar, DN above 200 and PS·DN above 5000 (table 9).
+ Steam and water above 110 °C. Assemblies for generating steam or water above 110 °C with fired equipment, or equipment otherwise heated with a risk of overheating, have their own rules (Article 4(2)(a) and table 5). The calculator alone is not enough here.
+ 6. When you need a notified body
+ Category Modules (Article 14) Notified body Welding and NDT 
+ Article 4(3) — No Sound engineering practice 
+ I A No, the manufacturer assesses alone Sound engineering practice; we recommend qualified WPS and welders 
+ II A2, D1, E1 Yes Procedures and welders approved by a notified body or recognised third-party organisation (Annex I, 3.1.2) 
+ III B+D, B+F, B+E, B+C2, H Yes As category II, plus NDT personnel approved by a recognised third-party organisation (3.1.3) 
+ IV B+D, B+F, G, H1 Yes As category III 
+ The manufacturer may choose a procedure from a higher category (Article 14(3)).
+ Main pressure-bearing parts in categories II to IV need a certificate of specific product control, in practice 3.1 to EN 10204 (Annex I, 4.3; Guideline G-05).
+ A material outside harmonised standards and without European approval needs a particular material appraisal (PMA). In categories III and IV the notified body assesses it (Annex I, 4.2).
+ If the notified body takes part in production control, its identification number follows the CE marking (Article 19).
+ We work with notified bodies and organise their inspections at the fabricator. We can also prepare the documents for assessment. 7. Hazard analysis: where to start
+ The manufacturer must analyse the hazards and risks arising from pressure, and then design and build the equipment taking them into account (Annex I, preliminary observation 3). A good analysis is a short, specific document tied to the design, not a generic form.
+ Describe the boundaries and intended use. Fluid and group, PS and TS (minimum and maximum), number of cycles, place of installation, who operates it. 
+ List foreseeable states. Start-up, operation, shutdown, flushing, testing, standby, transport and foreseeable operator errors. 
+ Go through Annex I point by point. 2.2 strength, 2.3 safe handling, 2.4 means of examination, 2.5 draining and venting, 2.6 corrosion, 2.7 wear, 2.9 filling and discharge, 2.10 protection against exceeding limits, 2.11 safety accessories, 2.12 external fire, and for piping also section 6. 
+ For each hazard, record the measure and the evidence. A calculation, a clause of a standard, a drawing, a valve sizing or a procedure. 
+ Move the residual risk into the instructions. What design cannot remove goes into the instructions and marking (Annex I, 3.4). 
+ Sample extract of an analysis for a nitrogen buffer vessel, 200 L, PS 10 bar (category III):
+ Annex I point Hazard Measure Evidence For the instructions 
+ 2.2 Shell rupture Calculation to EN 13445-3 for PS 10 bar, TS −10 to 50 °C Calculation report — 
+ 2.10 Pressure rise after regulator failure Safety valve set at PS, sized to EN ISO 4126-1 Valve sizing sheet Periodic valve check 
+ 2.6 Corrosion from moisture Corrosion allowance, drain nozzle at the lowest point Drawing Regular draining 
+ 2.3 Dismantling under pressure Vent valve and pressure gauge P&ID Warning: depressurise before opening 
+ 2.12 Pressure rise in a fire Safety valve, assessment of the installation site Site assessment Information for the user 
+ 3.1.2 Defective welded joints WPQR and welders approved by a notified body or recognised organisation Certificates — 
+ 3.2.2 Leaks, hidden defects Hydrostatic test at no less than 1.43 × PS (section 7.4) Test report — 
+ Illustrative example. The analysis of real equipment depends on its intended use and place of operation.
+ 8. CE marking: what is allowed and what is not
+ The manufacturer affixes the PED CE marking to category I–IV equipment and to assemblies, after conformity assessment and before placing on the market (Article 19).
+ Article 4(3) (SEP) equipment must not bear the PED CE marking.
+ Equipment excluded from the PED may bear CE marking under other rules, e.g. machinery. The declaration then cites those rules, not the PED.
+ If a notified body takes part in production control, its number follows the CE marking.
+ Items of an assembly need no separate CE marking, and those that already have it keep it (Article 19).
+ The CE marking does not replace the marking data: year of manufacture, identification of the equipment and the essential allowable limits, e.g. PS, TS, volume or DN, test pressure (Annex I, 3.3).
+ An installation built on site by the user is not marked with one PED CE marking, because it is not an assembly within the meaning of the directive.
+ 9. Standards we recommend
+ Standards harmonised under the PED give a presumption of conformity with the requirements they cover. The Commission publishes the current list in Implementing Decision (EU) 2025/165 as amended. Harmonised standards include EN 13480, EN 13445, EN 12952, EN 12953, EN ISO 4126, EN 764-7 and EN 1092-1.
+ Purpose Standard 
+ Industrial piping EN 13480 
+ Unfired pressure vessels EN 13445 
+ Water-tube and shell boilers EN 12952, EN 12953 
+ Protection against excessive pressure EN ISO 4126, EN 764-7 
+ Flanges EN 1092-1 
+ Welding procedure and welder qualification EN ISO 15614-1, EN ISO 9606-1 
+ Quality requirements for welding EN ISO 3834 
+ Weld quality levels EN ISO 5817 
+ NDT personnel EN ISO 9712 
+ Material inspection documents EN 10204 
+ Before citing a standard in an order, check its current edition in the list of harmonised standards.
+ 10. Sound engineering practice, and why EN 13480 also for SEP
+ The directive does not define sound engineering practice. It requires the equipment to be designed and made to the sound engineering practice of a Member State, with instructions and manufacturer identification (Article 4(3)), and the manufacturer must take all relevant safety factors into account (Guideline I-01). We regard as sound practice:
+ design to a recognised standard, with calculations or a proven standard solution,
+ materials with inspection documents; for pressure parts we recommend 3.1 certificates to EN 10204,
+ qualified welding procedures (EN ISO 15614-1) and welders (EN ISO 9606-1),
+ 100 % visual testing of welds and a pressure test with a report,
+ manufacturer identification, instructions and a full document set for the user.
+ Why we recommend EN 13480 also for SEP piping: 
+ It is the simplest proof of sound practice at an inspection, acceptance or dispute. “Made to EN 13480” ends the discussion, “made properly” does not.
+ Category limits move easily. A change of DN, PS or fluid during the project can turn an SEP line into a category I line. If everything was made to EN 13480, nothing needs fixing.
+ The fabricator gets clear criteria for materials, welding, testing and the pressure test. Without a standard, everyone reads sound practice differently.
+ One installation has SEP lines next to category I and II lines. One standard for all of them simplifies documents and acceptance.
+ This is our recommendation, not a requirement of the directive. We set the NDT extent for SEP lines in the order specification.
+ 11. The inspection scope we recommend
+ The directive says what the manufacturer must do. Below is what we recommend the buyer checks, to be sure the fabricator did everything right.
+ Category Recommended scope 
+ Article 4(3) Review of WPS, welder certificates and material certificates, visual testing of welds, dimensions, attending the pressure test, marking and instructions. 
+ I As above, plus checking the classification (PS, fluid, DN), the hazard analysis, the declaration of conformity and the NDT extent. 
+ II As above, plus the notified body’s involvement (module and scope), third-party approval of WPQR and welders, 3.1 certificates, W and H points in the inspection plan. 
+ III–IV As above, plus the EU type-examination certificate or quality system approval, NDT personnel approval, any PMA and the final assessment with the notified body. Usually two or three visits: first welds, before painting or the test, final inspection. 
+ Assembly In addition: assembly boundaries, global assessment, selection and set pressures of safety accessories, one declaration for the whole. 
+ How our inspection at your supplier works 
+ 12. Which documents to collect from the fabricator
+ The manufacturer keeps the technical documentation for 10 years. The buyer receives what is needed for safe operation, plus whatever the contract says. So agree the document list when you place the order.
+ Category Required by the directive We recommend adding to the contract 
+ Article 4(3) Instructions, manufacturer identification Drawings or isometrics, material certificates, WPS and welder certificates, VT report, test report, statement of manufacture under Article 4(3) 
+ I EU declaration of conformity, CE marking, marking (3.3), instructions (3.4) As above, plus NDT reports and the user-related part of the hazard analysis 
+ II As category I, notified body number with the CE marking, 3.1 certificates for main parts As above, plus WPQR and welder approvals, notified body reports 
+ III–IV As category II As above, plus module B or quality system certificate, NDT personnel approvals, final assessment report 
+ Assembly EU declaration of conformity for the assembly, instructions for the whole List of items with their categories and declarations, safety accessory documents 
+ 13. The most common mistakes
+ PS equal to operating pressure. The pump pressure against a closed valve, or thermal expansion of trapped liquid, is ignored.
+ “Low pressure, so no PED”. Natural gas at DN 100 and 1.5 bar is already category I (table 6).
+ DN confused with outside diameter. 114.3 mm is DN 100.
+ Wrong fluid group. Oxygen is group 1 (oxidising), nitrogen and air are group 2.
+ SEP treated as “outside the directive”. No instructions or marking, or the other way round: CE marking on SEP equipment.
+ An on-site installation called an assembly , or a supplier’s assembly without global assessment and without one declaration.
+ Cooling water treated as excluded under Article 1(2)(b), although that exclusion covers potable water and sewage.
+ The machinery exclusion above category I. Point (f) covers only equipment no higher than category I.
+ 2.2 certificates instead of 3.1 for main pressure-bearing parts in categories II to IV.
+ Welders without third-party approval from category II, NDT personnel without approval in categories III and IV.
+ A template hazard analysis , without protection against exceeding limits and with no link to the instructions.
+ A compressed-air receiver assessed under the PED although, as a simple series-made vessel, it falls under Directive 2014/29/EU, or the other way round.
+ 14. Worked examples
+ Example figures. You can check every result in the calculator above.
+ Case Data Result What it means 
+ Cooling water to an open tank Liquid gr. 2, PS 6 bar (pump against a closed valve), DN 150 Article 4(3) No CE. We recommend EN 13480, VT, a test and instructions. 
+ Same water, bigger pump and pipe Liquid gr. 2, PS 16 bar, DN 400, PS·DN 6400 Cat. I (table 9) CE and declaration, module A, no notified body. 
+ Natural gas to burners Gas gr. 1, PS 1.5 bar, DN 100 Cat. I (table 6) Low pressure does not take it out of the PED. 
+ Nitrogen Gas gr. 2, PS 16 bar, DN 150, PS·DN 2400 Cat. I (table 7) Module A. 
+ Nitrogen, higher pressure Gas gr. 2, PS 25 bar, DN 150, PS·DN 3750 Cat. II (table 7) Notified body, third-party approved welding, 3.1 certificates. 
+ Nitrogen buffer on a skid Gas gr. 2, PS 10 bar, V 200 L, PS·V 2000 Cat. III (table 2) A skid sold as a unit is a category III assembly with a global assessment. 
+ Compressed-air receiver Gas gr. 2, PS 11 bar, V 500 L, PS·V 5500 Cat. IV under the PED A simple series-made non-alloy steel vessel for air or nitrogen (PS up to 30 bar, PS·V up to 10,000 bar·L) falls under Directive 2014/29/EU and is excluded from the PED. 
+ Need a second opinion?
+ We check the classification, the documents and the work at your supplier. We work with notified bodies and organise their inspections at the fabricator.
+ Ask for a document review This guide summarises the directive and the Commission guidelines. It does not replace the directive text or the assessment by the manufacturer and the notified body. As of December 2026.
  Which table the calculator uses
  Equipment Gas or vapour, group 1 Gas or vapour, group 2 Liquid, group 1 Liquid, group 2 
  Vessel (volume V) table 1 table 2 table 3 table 4 
@@ -816,6 +973,17 @@ PED category calculator and exclusions check
  From category II, welding procedures and welders are approved by a notified body or a recognised third-party organisation. In categories III and IV, NDT personnel must be approved by a recognised third-party organisation.
  Does the calculator replace conformity assessment?
  No. It shows the Annex II category and the usual exclusions. The manufacturer determines the category; more on PED categories and modules .
+ How does SEP differ from equipment outside the directive?
+ SEP equipment (Article 4(3)) is within the PED but below category I: it needs sound engineering practice, instructions and manufacturer identification, and no CE marking. Equipment with PS up to 0.5 bar, or excluded under Article 1(2), is not covered by this directive at all.
+ Is an installation built at my plant an assembly?
+ Not if you put it together on site under your own responsibility. An assembly is a whole put together by one manufacturer and placed on the market as an assembly (Article 2(6), recital 7 of the directive).
+ When is a hazard analysis needed?
+ When the equipment must meet the essential safety requirements, that is in categories I to IV and for assemblies. Annex I, preliminary observation 3, requires it.
+ Sources
+ Directive 2014/68/EU (PED), EUR-Lex 
+ Guidelines related to the PED 2014/68/EU, European Commission 
+ Implementing Decision (EU) 2025/165: harmonised standards under the PED 
+ Directive 2014/29/EU (simple pressure vessels)
 
 ## Templates: inspection report, NCR, ITP, release | SpecVisit
 URL: https://specvisit.com/templates/
@@ -2384,13 +2552,170 @@ Kontrola przed wysyłką u dostawcy
  Co, jeśli coś nie jest gotowe?
  Niegotowych pozycji nie zwalniamy. Kupujący otrzymuje listę braków i decyduje, czy pozostała część ma wyjechać.
 
-## Kalkulator kategorii PED i wyłączeń z dyrektywy | SpecVisit
+## Kalkulator PED i przewodnik po dyrektywie 2014/68/UE | SpecVisit
 URL: https://specvisit.com/pl/kalkulator-kategorii-ped/
 
-Kalkulator kategorii PED i wyłączeń
- Wpisz kilka danych i od razu zobacz kategorię urządzenia według dyrektywy 2014/68/UE, co z niej wynika dla producenta i spawania oraz czy urządzenie w ogóle podlega PED.
+Kalkulator kategorii PED i przewodnik po dyrektywie
+ Wpisz kilka danych i od razu zobacz kategorię urządzenia według dyrektywy 2014/68/UE. Niżej znajdziesz przewodnik: SEP i wyłączenia, zespoły, jednostka notyfikowana, analiza zagrożeń, dokumenty i zakres inspekcji.
  Kalkulator działa w przeglądarce z włączonym JavaScriptem. Tablice znajdziesz na stronie o dyrektywie PED. PED 
  Wynik orientacyjny według dyrektywy 2014/68/UE (art. 1, art. 13, art. 14, załącznik II). Nie zastępuje oceny producenta ani jednostki notyfikowanej. Przy zespołach liczy się ocena całości. Ostatnia kontrola: grudzień 2026.
+ Przewodnik po dyrektywie PED
+ Kalkulator podaje kategorię. Poniżej wyjaśniamy, co z niej wynika w praktyce: kiedy dyrektywa w ogóle obowiązuje, czym jest zespół, kiedy potrzebna jest jednostka notyfikowana, jakie dokumenty odebrać i co sprawdzić u wykonawcy. Z odwołaniami do dyrektywy 2014/68/UE i wytycznych Komisji (PED Guidelines).
+ Spis treści Poza PED, wyłączone czy SEP? Cztery różne sytuacje 
+ PS, płyn i DN: trzy dane, od których wszystko zależy 
+ Co jest rurociągiem w rozumieniu PED 
+ Co jest zespołem, a co instalacją 
+ Trudne przypadki: pompa, zawór, układ otwarty 
+ Kiedy potrzebna jest jednostka notyfikowana 
+ Analiza zagrożeń: od czego zacząć 
+ Znak CE: co wolno, a czego nie 
+ Normy, które polecamy 
+ Dobra praktyka inżynierska i dlaczego EN 13480 także dla SEP 
+ Jaki zakres inspekcji zalecamy 
+ Jakie dokumenty odebrać od wykonawcy 
+ Najczęstsze błędy 
+ Przykłady z obliczeniami 
+ 1. Poza PED, wyłączone czy SEP? Cztery różne sytuacje
+ Najwięcej błędów bierze się z wrzucenia do jednego worka różnych przypadków:
+ Sytuacja Co to znaczy Co musi zrobić wytwórca 
+ Poza zakresem PED PS nie przekracza 0,5 bar (art. 1 ust. 1), np. zbiornik otwarty do atmosfery. PED nie obowiązuje. Mogą obowiązywać inne przepisy, np. dyrektywa maszynowa. 
+ Wyłączone z PED Urządzenie należy do grupy z art. 1 ust. 2, np. prosty zbiornik ciśnieniowy (lit. c), urządzenie w maszynie do kategorii I (lit. f), pompa (lit. j). Spełnia wymagania innej dyrektywy lub przepisów, które je obejmują. 
+ Art. 4 ust. 3 (SEP) Urządzenie podlega PED, ale leży poniżej progu kategorii I. Projekt i wykonanie według dobrej praktyki inżynierskiej, instrukcja, oznaczenie wytwórcy. Bez znaku CE i bez deklaracji zgodności UE. 
+ Kategoria I–IV Urządzenie podlega PED i ma kategorię z załącznika II. Wymagania zasadnicze z załącznika I, ocena zgodności według art. 14, deklaracja zgodności UE i znak CE. 
+ Dlaczego wyłączenia są ważne. Wyłączenie nie oznacza braku wymagań. Oznacza, że urządzenie podlega innym przepisom i według nich wystawia się deklarację i znak CE. Pomyłka w drugą stronę też kosztuje: jeśli urządzenie w maszynie ma kategorię II lub wyższą, wyłączenie z lit. f nie działa i potrzebna jest pełna ocena według PED.
+ SEP to nie „poza dyrektywą”. Urządzenie z art. 4 ust. 3 nadal podlega PED. Musi być bezpieczne, mieć instrukcję i oznaczenie wytwórcy, a nie może mieć znaku CE według PED.
+ 2. PS, płyn i DN: trzy dane, od których wszystko zależy
+ PS to nie ciśnienie robocze. To najwyższe ciśnienie, na które projektuje się urządzenie, z uwzględnieniem wszystkich racjonalnie przewidywalnych warunków: rozruchu, pracy, zatrzymania, płukania, postoju (wytyczna H-07). Za pompą zwykle przyjmujemy ciśnienie pompy przy zamkniętym zaworze tłocznym, chyba że ogranicza je zawór bezpieczeństwa.
+ Grupa płynu. Grupa 1 to płyny niebezpieczne według rozporządzenia CLP: palne, toksyczne, utleniające, np. gaz ziemny, wodór, tlen, amoniak. Woda, para wodna, powietrze, azot i CO₂ to grupa 2.
+ Gaz czy ciecz. Ciecz, która w najwyższej dopuszczalnej temperaturze ma prężność pary wyższą o ponad 0,5 bar od ciśnienia atmosferycznego, klasyfikuje się jak gaz (art. 4 ust. 1).
+ DN to średnica nominalna, nie zewnętrzna. Rura 114,3 mm to DN 100, a nie DN 114. Ta pomyłka potrafi zmienić kategorię.
+ Każda linia osobno. Kategorię wyznacza się dla każdego rurociągu według jego płynu, PS i DN. Jeden skid może mieć linie SEP, kategorii I i kategorii II.
+ 3. Co jest rurociągiem w rozumieniu PED
+ Rurociąg to elementy rurowe do transportu płynów, połączone w układ ciśnieniowy (art. 2 pkt 3): rury, kształtki, kompensatory, węże i inne części ciśnieniowe. Wymienniki z rur do chłodzenia lub ogrzewania powietrza też liczy się jako rurociąg.
+ Pojedyncza rura czy kolano z magazynu nie jest rurociągiem. Staje się nim gotowy, połączony odcinek (wytyczna A-09).
+ Rura wydmuchowa z zaworu bezpieczeństwa do atmosfery też jest rurociągiem, choć ciśnienie pojawia się w niej tylko na chwilę (A-42).
+ Rurociągi tryskaczowe i gaśnicze podlegają PED (A-38).
+ Wyłączenie sieci wodnych z art. 1 ust. 2 lit. b dotyczy wody pitnej, ścieków i kanalizacji (A-16). Woda chłodząca czy technologiczna w zakładzie nie mieści się w tej definicji.
+ Załącznik I pkt 6 dodaje wymagania tylko dla rurociągów: podparcie i siły na połączeniach, odwodnienie linii gazowych, zawirowania, drgania i zmęczenie, odcinanie odgałęzień z płynami grupy 1, oznaczenie punktów poboru i zapis trasy rurociągów podziemnych.
+ 4. Co jest zespołem, a co instalacją
+ Zespół to kilka urządzeń ciśnieniowych zmontowanych przez wytwórcę w zintegrowaną i funkcjonalną całość (art. 2 pkt 6), np. skid ze zbiornikiem, rurociągami i zaworem bezpieczeństwa, sprzedawany jako jedna całość.
+ Zespół ma jednego wytwórcę , który odpowiada za całość, a ocenę zgodności przechodzi zespół jako całość (art. 14 ust. 6). Montaż może odbyć się w warsztacie albo u klienta, jeśli robi go wytwórca zespołu.
+ Instalacja budowana u użytkownika nie jest zespołem. Dyrektywa nie obejmuje montażu urządzeń na miejscu i na odpowiedzialność użytkownika, który nie jest wytwórcą, jak w instalacjach przemysłowych (motyw 7). Każde urządzenie przychodzi wtedy z własną oceną, a odbiór i eksploatacja instalacji podlegają przepisom krajowym, w Polsce m.in. przepisom o dozorze technicznym.
+ Kategoria zespołu. Integrację elementów (zał. I pkt 2.3, 2.8 i 2.9) ocenia się według najwyższej kategorii urządzeń w zespole, bez osprzętu zabezpieczającego. Ochronę przed przekroczeniem dopuszczalnych parametrów (pkt 2.10 i 3.2.3) ocenia się według najwyższej kategorii urządzeń chronionych (art. 14 ust. 6).
+ Elementy z własnym znakiem CE zachowują go. Znak CE i deklaracja zespołu dotyczą całości (art. 19).
+ Elementy spoza PED , np. pompa czy napęd, mogą być w zespole, ale ocena według PED ich nie obejmuje (wytyczna C-13).
+ Praktyczna rada: wpisz granice zespołu do zamówienia. Wtedy wiadomo, kto wystawia deklarację, kto robi analizę zagrożeń dla całości i kto dobiera zawory bezpieczeństwa.
+ 5. Trudne przypadki: pompa, zawór, układ otwarty
+ Zbiornik grawitacyjny, za nim pompa i rurociąg tłoczny. Zbiornik pod ciśnieniem atmosferycznym (PS do 0,5 bar) nie podlega PED. Pompa jest zwykle wyłączona na podstawie art. 1 ust. 2 lit. j, bo o jej konstrukcji decyduje wytrzymałość i sztywność, a nie ciśnienie; ocenia się to indywidualnie (wytyczne A-11 i A-19). Rurociąg tłoczny podlega PED, jeśli jego PS przekracza 0,5 bar. PS ustal z ciśnienia pompy przy zamkniętym zaworze, a kategorię według płynu i DN każdej linii.
+ Zawór zwykle otwarty, ale da się go zamknąć. Liczy się to, co może się racjonalnie zdarzyć, a nie zwykły stan pracy (H-07). Jeśli po zamknięciu zaworu ciśnienie rośnie do ciśnienia pompy przy zerowym przepływie, ta wartość jest PS albo potrzebne jest zabezpieczenie (zał. I pkt 2.10). Szczególnie groźna jest ciecz zamknięta między dwoma zaworami i nagrzewana, np. przez słońce: jej ciśnienie rośnie szybko i wysoko. Rozwiązaniem jest zawór upustowy albo blokada zaworów w pozycji otwartej, opisane w analizie zagrożeń.
+ Układ otwarty na końcu, np. woda płynie do otwartego zbiornika. Otwarty koniec nie wyłącza całego układu. Każdy odcinek, w którym ciśnienie przy przepływie albo przy zamkniętym zaworze przekracza 0,5 bar, jest urządzeniem ciśnieniowym, a otwarty zbiornik na końcu nie jest. Dla wody (ciecz grupy 2) wiele takich linii wychodzi w art. 4 ust. 3, bo kategoria I zaczyna się dopiero przy PS powyżej 10 bar, DN powyżej 200 i PS·DN powyżej 5000 (tablica 9).
+ Para i woda powyżej 110 °C. Zespoły do wytwarzania pary lub wody o temperaturze powyżej 110 °C z urządzeniem ogrzewanym płomieniem lub w inny sposób z ryzykiem przegrzania mają osobne zasady (art. 4 ust. 2 lit. a i tablica 5). Tu sam kalkulator nie wystarczy.
+ 6. Kiedy potrzebna jest jednostka notyfikowana
+ Kategoria Moduły (art. 14) Jednostka notyfikowana Spawanie i NDT 
+ Art. 4 ust. 3 — Nie Według dobrej praktyki inżynierskiej 
+ I A Nie, wytwórca ocenia sam Według dobrej praktyki; zalecamy kwalifikowane WPS i spawaczy 
+ II A2, D1, E1 Tak Technologie i spawacze zatwierdzeni przez jednostkę notyfikowaną lub uznaną organizację strony trzeciej (zał. I pkt 3.1.2) 
+ III B+D, B+F, B+E, B+C2, H Tak Jak w kat. II, a personel NDT zatwierdzony przez uznaną organizację strony trzeciej (pkt 3.1.3) 
+ IV B+D, B+F, G, H1 Tak Jak w kat. III 
+ Wytwórca może wybrać procedurę z wyższej kategorii (art. 14 ust. 3).
+ Główne części ciśnieniowe w kategoriach II–IV wymagają świadectwa specyficznej kontroli wyrobu, w praktyce 3.1 według EN 10204 (zał. I pkt 4.3, wytyczna G-05).
+ Materiał spoza norm zharmonizowanych i bez europejskiego zatwierdzenia wymaga szczegółowej oceny materiału (PMA). W kategoriach III i IV ocenia ją jednostka notyfikowana (zał. I pkt 4.2).
+ Jeśli jednostka uczestniczy w kontroli produkcji, za znakiem CE stoi jej numer identyfikacyjny (art. 19).
+ Współpracujemy z jednostkami notyfikowanymi i organizujemy ich inspekcje u wykonawcy. Możemy też przygotować dokumenty do oceny. 7. Analiza zagrożeń: od czego zacząć
+ Wytwórca musi przeanalizować zagrożenia i ryzyka wynikające z ciśnienia, a potem zaprojektować i wykonać urządzenie z ich uwzględnieniem (zał. I, uwagi wstępne pkt 3). Dobra analiza to krótki, konkretny dokument powiązany z projektem, a nie ogólny formularz.
+ Opisz granice i przeznaczenie. Płyn i jego grupa, PS i TS (minimum i maksimum), liczba cykli, miejsce instalacji, kto obsługuje. 
+ Zbierz przewidywalne stany. Rozruch, praca, zatrzymanie, płukanie, próba, postój, transport i przewidywalne błędy obsługi. 
+ Przejdź przez załącznik I punkt po punkcie. 2.2 wytrzymałość, 2.3 bezpieczna obsługa, 2.4 możliwość kontroli, 2.5 odwodnienie i odpowietrzenie, 2.6 korozja, 2.7 zużycie, 2.9 napełnianie i opróżnianie, 2.10 ochrona przed przekroczeniem parametrów, 2.11 osprzęt zabezpieczający, 2.12 pożar zewnętrzny, a dla rurociągów także pkt 6. 
+ Dla każdego zagrożenia zapisz środek i dowód. Obliczenie, punkt normy, rysunek, dobór zaworu albo procedura. 
+ Ryzyko resztkowe przenieś do instrukcji. To, czego nie da się usunąć konstrukcją, trafia do instrukcji i oznakowania (zał. I pkt 3.4). 
+ Przykładowy fragment analizy dla zbiornika buforowego azotu, 200 L, PS 10 bar (kategoria III):
+ Punkt zał. I Zagrożenie Środek Dowód Do instrukcji 
+ 2.2 Rozerwanie płaszcza Obliczenia według EN 13445-3 dla PS 10 bar, TS od −10 do 50 °C Raport obliczeń — 
+ 2.10 Wzrost ciśnienia po awarii reduktora Zawór bezpieczeństwa nastawiony na PS, dobrany według EN ISO 4126-1 Karta doboru zaworu Okresowe sprawdzanie zaworu 
+ 2.6 Korozja od wilgoci Naddatek korozyjny, króciec spustowy w najniższym punkcie Rysunek Regularne odwadnianie 
+ 2.3 Demontaż pod ciśnieniem Zawór odpowietrzający i manometr Schemat P&ID Ostrzeżenie: rozprężyć przed otwarciem 
+ 2.12 Wzrost ciśnienia w pożarze Zawór bezpieczeństwa, ocena miejsca instalacji Analiza miejsca Informacja dla użytkownika 
+ 3.1.2 Wadliwe złącza spawane WPQR i spawacze zatwierdzeni przez jednostkę lub uznaną organizację Certyfikaty — 
+ 3.2.2 Nieszczelność, ukryte wady Próba hydrostatyczna co najmniej 1,43 × PS (pkt 7.4) Protokół próby — 
+ Przykład poglądowy. Analiza konkretnego urządzenia zależy od jego przeznaczenia i miejsca pracy.
+ 8. Znak CE: co wolno, a czego nie
+ Znak CE według PED umieszcza wytwórca na urządzeniach kategorii I–IV i na zespołach, po ocenie zgodności i przed wprowadzeniem do obrotu (art. 19).
+ Urządzenia z art. 4 ust. 3 (SEP) nie mogą mieć znaku CE według PED.
+ Urządzenie wyłączone z PED może mieć znak CE według innych przepisów, np. maszynowych. Deklaracja powołuje wtedy tamte przepisy, nie PED.
+ Jeśli jednostka notyfikowana uczestniczy w kontroli produkcji, za znakiem CE podaje się jej numer.
+ Elementy zespołu nie potrzebują osobnego znaku CE, a te, które go mają, zachowują go (art. 19).
+ Znak CE nie zastępuje oznakowania: rok produkcji, identyfikacja urządzenia i najważniejsze parametry dopuszczalne, np. PS, TS, pojemność lub DN, ciśnienie próbne (zał. I pkt 3.3).
+ Instalacji zbudowanej na miejscu przez użytkownika nie oznacza się jednym znakiem CE według PED, bo nie jest zespołem w rozumieniu dyrektywy.
+ 9. Normy, które polecamy
+ Normy zharmonizowane z PED dają domniemanie zgodności z wymaganiami, które obejmują. Aktualną listę publikuje Komisja w decyzji wykonawczej (UE) 2025/165 z późniejszymi zmianami. Zharmonizowane są m.in. EN 13480, EN 13445, EN 12952, EN 12953, EN ISO 4126, EN 764-7 i EN 1092-1.
+ Do czego Norma 
+ Rurociągi przemysłowe EN 13480 
+ Zbiorniki bezogniowe EN 13445 
+ Kotły wodnorurowe i płomienicowe EN 12952, EN 12953 
+ Zabezpieczenie przed nadciśnieniem EN ISO 4126, EN 764-7 
+ Kołnierze EN 1092-1 
+ Kwalifikowanie technologii i spawaczy EN ISO 15614-1, EN ISO 9606-1 
+ Wymagania jakości w spawalnictwie EN ISO 3834 
+ Poziomy jakości spoin EN ISO 5817 
+ Personel NDT EN ISO 9712 
+ Dokumenty kontroli materiałów EN 10204 
+ Przed powołaniem normy w zamówieniu sprawdź jej aktualne wydanie na liście norm zharmonizowanych.
+ 10. Dobra praktyka inżynierska i dlaczego EN 13480 także dla SEP
+ Dyrektywa nie definiuje dobrej praktyki inżynierskiej. Wymaga, by urządzenie było zaprojektowane i wykonane według dobrej praktyki inżynierskiej państwa członkowskiego, z instrukcją i oznaczeniem wytwórcy (art. 4 ust. 3), a wytwórca musi uwzględnić wszystkie istotne czynniki bezpieczeństwa (wytyczna I-01). Za dobrą praktykę uważamy:
+ projekt według uznanej normy, z obliczeniami albo sprawdzonym rozwiązaniem typowym,
+ materiały z dokumentami kontroli; dla części ciśnieniowych zalecamy świadectwa 3.1 według EN 10204,
+ kwalifikowane technologie spawania (EN ISO 15614-1) i spawaczy (EN ISO 9606-1),
+ 100 % badań wizualnych spoin i próbę ciśnieniową z protokołem,
+ oznaczenie wytwórcy, instrukcję i komplet dokumentów dla użytkownika.
+ Dlaczego zalecamy EN 13480 także dla rurociągów SEP: 
+ To najprostszy dowód dobrej praktyki przy kontroli, odbiorze albo sporze. „Wykonano według EN 13480” zamyka dyskusję, „wykonano porządnie” jej nie zamyka.
+ Granica kategorii łatwo się przesuwa. Zmiana DN, PS albo płynu w trakcie projektu potrafi zrobić z linii SEP linię kategorii I. Jeśli całość była robiona według EN 13480, nic nie trzeba poprawiać.
+ Wykonawca dostaje jasne kryteria dla materiałów, spawania, badań i próby. Bez normy każdy rozumie dobrą praktykę inaczej.
+ W jednej instalacji obok siebie są linie SEP i linie kategorii I–II. Jeden standard dla wszystkich upraszcza dokumentację i odbiór.
+ To nasza rekomendacja, nie wymóg dyrektywy. Zakres NDT dla linii SEP ustalamy w specyfikacji zamówienia.
+ 11. Jaki zakres inspekcji zalecamy
+ Dyrektywa określa, co musi zrobić wytwórca. Poniżej to, co zalecamy sprawdzić po stronie zamawiającego, żeby mieć pewność, że wykonawca zrobił wszystko dobrze.
+ Kategoria Zalecany zakres 
+ Art. 4 ust. 3 Przegląd WPS, uprawnień spawaczy i atestów, badanie wizualne spoin, wymiary, udział w próbie ciśnieniowej, oznakowanie i instrukcja. 
+ I Jak wyżej oraz weryfikacja klasyfikacji (PS, płyn, DN), analizy zagrożeń, deklaracji zgodności i zakresu NDT. 
+ II Jak wyżej oraz udział jednostki notyfikowanej (moduł i zakres), zatwierdzenia WPQR i spawaczy przez stronę trzecią, świadectwa 3.1, punkty W i H w planie kontroli. 
+ III–IV Jak wyżej oraz certyfikat badania typu UE albo zatwierdzenie systemu jakości, zatwierdzenie personelu NDT, ewentualna PMA i ocena końcowa z jednostką. Zwykle dwie lub trzy wizyty: pierwsze spoiny, przed malowaniem lub próbą, odbiór końcowy. 
+ Zespół Dodatkowo granice zespołu, ocena całościowa, dobór i nastawy osprzętu zabezpieczającego, jedna deklaracja dla całości. 
+ Jak wygląda nasza inspekcja u dostawcy 
+ 12. Jakie dokumenty odebrać od wykonawcy
+ Dokumentację techniczną wytwórca przechowuje u siebie przez 10 lat. Zamawiający dostaje to, czego potrzeba do bezpiecznej eksploatacji, oraz to, co wpisze w umowę. Dlatego listę dokumentów warto ustalić przy zamówieniu.
+ Kategoria Wymaga dyrektywa Zalecamy dopisać do umowy 
+ Art. 4 ust. 3 Instrukcja, oznaczenie wytwórcy Rysunki lub izometrie, atesty, WPS i uprawnienia spawaczy, raport VT, protokół próby, oświadczenie o wykonaniu według art. 4 ust. 3 
+ I Deklaracja zgodności UE, znak CE, oznakowanie (pkt 3.3), instrukcja (pkt 3.4) Jak wyżej oraz raporty NDT i część analizy zagrożeń dotycząca użytkownika 
+ II Jak w kat. I, numer jednostki przy znaku CE, świadectwa 3.1 dla głównych części Jak wyżej oraz zatwierdzenia WPQR i spawaczy, raporty jednostki notyfikowanej 
+ III–IV Jak w kat. II Jak wyżej oraz certyfikat modułu B lub systemu jakości, zatwierdzenia personelu NDT, raport z oceny końcowej 
+ Zespół Deklaracja zgodności UE zespołu, instrukcja całości Lista elementów z kategoriami i deklaracjami, dokumenty osprzętu zabezpieczającego 
+ 13. Najczęstsze błędy
+ PS równe ciśnieniu roboczemu. Pomija się ciśnienie pompy przy zamkniętym zaworze albo rozszerzalność cieplną zamkniętej cieczy.
+ „Niskie ciśnienie, więc bez PED”. Gaz ziemny DN 100 przy 1,5 bar to już kategoria I (tablica 6).
+ DN mylone ze średnicą zewnętrzną. 114,3 mm to DN 100.
+ Zła grupa płynu. Tlen jest grupą 1 (utleniający), azot i powietrze grupą 2.
+ SEP traktowane jak „poza dyrektywą”. Brak instrukcji i oznaczenia albo odwrotnie: znak CE na urządzeniu SEP.
+ Instalacja na miejscu nazwana zespołem albo zespół od dostawcy bez oceny całościowej i bez jednej deklaracji.
+ Woda chłodząca uznana za wyłączoną z art. 1 ust. 2 lit. b, choć to wyłączenie dotyczy wody pitnej i ścieków.
+ Wyłączenie maszynowe ponad kategorię I. Lit. f obejmuje tylko urządzenia nie wyższe niż kategoria I.
+ Świadectwa 2.2 zamiast 3.1 dla głównych części ciśnieniowych w kategoriach II–IV.
+ Spawacze bez zatwierdzenia strony trzeciej od kategorii II, personel NDT bez zatwierdzenia w kategoriach III i IV.
+ Analiza zagrożeń z szablonu , bez ochrony przed przekroczeniem parametrów i bez związku z instrukcją.
+ Zbiornik sprężonego powietrza oceniany według PED, choć jako prosty zbiornik seryjny podlega dyrektywie 2014/29/UE, albo odwrotnie.
+ 14. Przykłady z obliczeniami
+ Liczby przykładowe. Każdy wynik możesz sprawdzić w kalkulatorze powyżej.
+ Przypadek Dane Wynik Co z tego wynika 
+ Woda chłodząca do otwartego zbiornika Ciecz gr. 2, PS 6 bar (pompa przy zamkniętym zaworze), DN 150 Art. 4 ust. 3 Bez CE. Zalecamy EN 13480, VT, próbę i instrukcję. 
+ Ta sama woda, większa pompa i rura Ciecz gr. 2, PS 16 bar, DN 400, PS·DN 6400 Kat. I (tablica 9) CE i deklaracja, moduł A, bez jednostki notyfikowanej. 
+ Gaz ziemny do palników Gaz gr. 1, PS 1,5 bar, DN 100 Kat. I (tablica 6) Niskie ciśnienie nie zwalnia z PED. 
+ Azot Gaz gr. 2, PS 16 bar, DN 150, PS·DN 2400 Kat. I (tablica 7) Moduł A. 
+ Azot, wyższe ciśnienie Gaz gr. 2, PS 25 bar, DN 150, PS·DN 3750 Kat. II (tablica 7) Jednostka notyfikowana, spawanie zatwierdzone przez stronę trzecią, świadectwa 3.1. 
+ Bufor azotu na skidzie Gaz gr. 2, PS 10 bar, V 200 L, PS·V 2000 Kat. III (tablica 2) Skid sprzedawany jako całość to zespół kategorii III z oceną całościową. 
+ Zbiornik sprężonego powietrza Gaz gr. 2, PS 11 bar, V 500 L, PS·V 5500 Kat. IV według PED Prosty zbiornik seryjny ze stali niestopowej na powietrze lub azot (PS do 30 bar, PS·V do 10 000 bar·L) podlega dyrektywie 2014/29/UE i jest wyłączony z PED. 
+ Potrzebujesz drugiej opinii?
+ Sprawdzimy klasyfikację, dokumenty i wykonanie u dostawcy. Współpracujemy z jednostkami notyfikowanymi i organizujemy ich inspekcje u wykonawcy.
+ Zapytaj o przegląd dokumentacji Przewodnik streszcza dyrektywę i wytyczne Komisji. Nie zastępuje tekstu dyrektywy ani oceny wytwórcy i jednostki notyfikowanej. Stan na grudzień 2026.
  Którą tablicę stosuje kalkulator
  Urządzenie Gaz lub para, grupa 1 Gaz lub para, grupa 2 Ciecz, grupa 1 Ciecz, grupa 2 
  Zbiornik (pojemność V) tablica 1 tablica 2 tablica 3 tablica 4 
@@ -2406,6 +2731,17 @@ Kalkulator kategorii PED i wyłączeń
  Od kategorii II technologie spawania i spawaczy zatwierdza jednostka notyfikowana lub uznana organizacja strony trzeciej. W kategoriach III i IV personel badań nieniszczących musi być zatwierdzony przez uznaną organizację strony trzeciej.
  Czy kalkulator zastępuje ocenę zgodności?
  Nie. Pokazuje kategorię z załącznika II i typowe wyłączenia. Kategorię ustala producent; więcej o kategoriach i modułach PED .
+ Czym różni się SEP od urządzenia poza dyrektywą?
+ Urządzenie SEP (art. 4 ust. 3) podlega PED, ale jest poniżej kategorii I: potrzebuje dobrej praktyki inżynierskiej, instrukcji i oznaczenia wytwórcy, bez znaku CE. Urządzenie z PS do 0,5 bar albo wyłączone w art. 1 ust. 2 w ogóle nie podlega tej dyrektywie.
+ Czy instalacja zbudowana w moim zakładzie to zespół?
+ Nie, jeśli montujesz ją na miejscu na własną odpowiedzialność. Zespołem jest całość zmontowana przez jednego wytwórcę i wprowadzana jako zespół (art. 2 pkt 6, motyw 7 dyrektywy).
+ Kiedy potrzebna jest analiza zagrożeń?
+ Gdy urządzenie musi spełnić wymagania zasadnicze, czyli w kategoriach I–IV i w zespołach. Wymaga jej załącznik I, uwagi wstępne pkt 3.
+ Źródła
+ Dyrektywa 2014/68/UE (PED), EUR-Lex 
+ Guidelines related to the PED 2014/68/EU, Komisja Europejska 
+ Decyzja wykonawcza (UE) 2025/165: normy zharmonizowane PED 
+ Dyrektywa 2014/29/UE (proste zbiorniki ciśnieniowe)
 
 ## Wzory: raport z inspekcji, NCR, ITP, zwolnienie | SpecVisit
 URL: https://specvisit.com/pl/wzory-dokumentow/
