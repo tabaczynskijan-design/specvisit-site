@@ -84,17 +84,20 @@ Welding inspection and supplier acceptance in Poland and Europe
 URL: https://specvisit.com/supplier-inspection-poland/
 
 How to arrange an inspection at a supplier in Poland
- Put the right to inspect in your purchase order and ask for the welding documents first. Then send an inspector when welding starts, before painting and before loading.
+ Agree inspections with the supplier when you place the order and ask for the welding documents first. Then send an inspector when welding starts, before painting and before loading.
  Ask for a quote Within the marked circle an inspection day costs from €550 including travel.
  Five steps, in this order
- Write it into the order. Include access to the workshop, hold points, the documents you want and who pays for a second visit if the goods are not ready. Use the clause below. 
+ Agree inspections when you order. Agree access to the workshop, the visit points and the documents you get before welding. The checklist is below. 
  Ask for the papers before the visit. You need the drawings, welding procedures (WPS and WPQR), welder certificates, material certificates and the NDT plan. Many problems show up here, before anyone travels. 
  Pick the date by production stage. Agree that the supplier tells you when the first weld, the painting and the loading will happen. A calendar date alone often means an empty visit. 
  Let the inspector talk to the shop directly. Decide beforehand who may stop the work and who may release the goods. 
  Close the open points before the truck leaves. Every finding needs an answer and proof. After loading, you lose your strongest argument. 
- Inspection clause
- Paste this into your order Copy The buyer or an inspector named by the buyer may enter the workshop during working hours to check the work, the materials and the records for this order. The supplier gives at least 5 working days’ notice of: (1) the first production welds, (2) the start of painting, (3) loading. Painting and loading start only after written release or after the agreed date has passed without a visit. If the goods are not ready on the notified date, the supplier pays the cost of the repeat visit. The supplier sends the WPS, WPQR, welder certificates, material certificates and NDT plan before the first production weld.
- Have your lawyer check the clause against your contract terms.
+ Checklist What to agree with the supplier when you order
+ The inspector can enter the workshop and see the goods, materials and records for this order.
+ The supplier lets you know a few days ahead (e.g. 5 working days) before the first welds, painting and loading.
+ Painting and loading start after the inspection is accepted.
+ Before welding you get the WPS, WPQR, welder certificates, material certificates and NDT plan.
+ Want me to check whether your order covers this? Get in touch 
  When to send the inspector
  Stage You can still fix Too late for 
  First welds Procedure, settings, preheating, welder certificates Nothing yet 
@@ -120,7 +123,7 @@ How to arrange an inspection at a supplier in Poland
  Template for this stage: Inspection report 
  Short answers
  Will a Polish supplier accept my inspector?
- Suppliers that export are usually used to it. Put the right to inspect in the order, because without it they may refuse or charge you.
+ Suppliers that export are usually used to it. Agree it when you order, because later they may refuse or charge extra.
  Does the inspector have to speak Polish?
  It helps. Many quality managers speak English, but the welder who can explain a defect often does not.
  Which regions do you cover?
@@ -276,8 +279,12 @@ Industrial piping to EN 13480: NDT, pressure test, documents
  Marking information
  Declaration of design compliance and declaration of fabrication compliance
  Operating instructions; for cat. I to III an EU declaration of conformity under the PED
- NDT and documents for piping
- Paste this into your order Copy NDT extent to EN 13480-5:2017+A1:2019, table 8.2-1, for the category stated on the isometrics. The buyer or its inspector takes part in selecting the welds for testing. Each NDT report states the weld number, welder’s symbol, date and time of welding and of testing. Final documents to table 9.4-1 are a condition for release for shipment.
+ Checklist What to agree with your piping supplier
+ NDT extent to EN 13480-5, table 8.2-1, for the category on the isometrics.
+ You or your inspector have a say in which welds are tested.
+ Each NDT report states the weld number, welder’s symbol and the dates of welding and testing.
+ Shipment after the final documents to table 9.4-1 are complete.
+ Want me to check whether your order covers this? Get in touch 
  Pressure test with an inspector present
  We witness the test with our own check gauge. We check the test boundaries, venting, Pt, holding time and the inspection of welds at PS.
  Template for this stage: Pressure test report 
@@ -357,8 +364,11 @@ Pressure vessels to EN 13445: testing groups, NDT, pressure test
  PWHT chart
  Pressure test report and a photo of the nameplate
  EU declaration of conformity and instructions
- NDT and documents for vessels
- Paste this into your order Copy The vessel is made to EN 13445 in the testing group shown on the drawing, consistent with the joint coefficient used in the calculation. NDT to EN 13445-5, tables 6.6.1-1 and 6.6.2-1. Reports on production test plates, NDT, PWHT and the pressure test are a condition for release for shipment.
+ Checklist What to agree with your vessel supplier
+ The testing group on the drawing matches the joint coefficient in the calculation.
+ NDT to EN 13445-5, tables 6.6.1-1 and 6.6.2-1.
+ Shipment after the reports on test plates, NDT, PWHT and the pressure test.
+ Want me to check whether your order covers this? Get in touch 
  Water-tube boilers: EN 12952 .
  NDT reports against the weld map
  Every report is checked against the weld map and the testing group on the drawing: extent, method, acceptance criteria, weld crossings, operator certificate.
@@ -528,8 +538,12 @@ Steel structures to EN 1090-2: EXC, NDT, coordination
  NDT reports: lot, percentage, time since welding, operator certified to EN ISO 9712
  Flame straightening procedure for steel above S355
  Find the class and NDT extent 
- Class and NDT for steelwork
- Paste this into your order Copy Execution class: EXC[2/3] to EN 1090-2:2018+A1:2024. Supplementary NDT to Table 24 covers the welds of this order. NDT reports state the member, weld, time between the end of welding and testing, and the operator. With the order confirmation the manufacturer sends the EN 1090-1 certificate, the welding certificate and the welding plan.
+ Checklist What to agree with your steelwork fabricator
+ The execution class, EXC2 or EXC3 to EN 1090-2, is stated in the order.
+ Supplementary NDT to table 24 for the welds of this order.
+ Each NDT report states the member, weld, time from welding to testing and the operator.
+ With the order confirmation you get the EN 1090-1 certificate, the welding certificate and the welding plan.
+ Want me to check whether your order covers this? Get in touch 
  Inspection before painting
  Once painted, weld defects are no longer visible. Visual testing to EN ISO 5817 and NDT checked against EN 1090-2, Table 24, before coating.
  Template for this stage: NCR, non-conformance report 
@@ -694,8 +708,12 @@ Offshore welding inspection to DNV rules
  Dimensions after tacking, before the final weld
  Heat numbers moved to each part after cutting
  NDT plan compared with the weld map, so that no weld is tested twice or missed
- Supervision and waiting time
- Paste this into your order Copy The fabricator informs the buyer before any new welder or welding station starts work on this order. NDT starts no earlier than 48 hours after the end of welding, including repair welding, unless a shorter time is approved in writing. NDT reports state the end of welding and the start of testing. Repairs start only after release by the fabricator’s quality inspector, with a WPS at the workplace.
+ Checklist What to agree with an offshore fabricator
+ The fabricator tells you before a new welder or welding station starts on the order.
+ NDT no earlier than 48 hours after welding, also after repairs, unless agreed otherwise in writing.
+ Each NDT report states the end of welding and the start of testing.
+ Repairs only after the fabricator’s quality inspector releases them, with a WPS at the workplace.
+ Want me to check whether your order covers this? Get in touch 
  Examples from inspections in 2025
  Data from client-side supervision at fabricators of offshore structures in Italy. No company names or project numbers.
  DNV certificate for the wire and gas: the approval covers the wire with a given gas (e.g. M21), the grade (e.g. IV Y42S), the diameter range, the permitted positions (here all except vertical down), a restriction to lot numbers starting with E1, and the expiry date.
@@ -743,8 +761,11 @@ Pre-shipment inspection in Poland
  Documents Complete dossier sent before loading, not after 
  Loading Photo of each package on the truck and the plate number 
  The day before the inspection, confirm with the supplier that the product is painted, dry and marked. This reduces the risk of a visit without acceptance.
- Release before loading
- Paste this into your order Copy Loading starts only after written release by the buyer or its inspector. The supplier sends the packing list with revision number and date, the coating report and the final documents at least 2 working days before loading. The goods must be finished, dry, marked and accessible for inspection on the notified day. If they are not, the supplier pays for the repeat visit.
+ Checklist What to agree before loading
+ Loading starts after you or your inspector accept the final inspection.
+ 2 working days ahead you get the packing list with revision number, the coating report and the final documents.
+ On the day the goods are finished, dry, marked and accessible.
+ Want me to check whether your order covers this? Get in touch 
  Final inspection before shipment
  Closed NCRs, completeness against the packing list, marking, protection of ends and internals. Release after the final documents have been checked.
  Template for this stage: Inspection release note 
@@ -1636,17 +1657,20 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
 URL: https://specvisit.com/pl/inspekcja-u-dostawcy-w-polsce/
 
 Jak zorganizować inspekcję u dostawcy w Polsce
- Wpisz prawo do inspekcji do zamówienia i najpierw poproś o dokumenty spawalnicze. Potem wyślij inspektora trzy razy: na start spawania, przed malowaniem i przed załadunkiem.
+ Ustal inspekcje z dostawcą już przy zamówieniu i najpierw poproś o dokumenty spawalnicze. Potem wyślij inspektora trzy razy: na start spawania, przed malowaniem i przed załadunkiem.
  Zapytaj o wycenę W zaznaczonym kręgu dzień inspekcji kosztuje od 550 € z dojazdem.
  Pięć kroków, w tej kolejności
- Wpisz inspekcję do zamówienia. Podaj prawo wstępu na halę, punkty zatrzymania, listę dokumentów i to, kto płaci za drugą wizytę, jeśli wyrób nie będzie gotowy. Gotowy zapis jest niżej. 
+ Ustal inspekcje przy zamówieniu. Ustal z dostawcą wstęp na halę, momenty wizyt i dokumenty, które dostaniesz przed spawaniem. Lista jest niżej. 
  Przed wizytą poproś o dokumenty. Potrzebujesz rysunków, instrukcji i kwalifikacji technologii (WPS i WPQR), uprawnień spawaczy, atestów i planu badań NDT. Wiele problemów wychodzi już tutaj, zanim ktokolwiek wyjedzie. 
  Termin dopasuj do etapu produkcji. Ustal, że dostawca powiadomi Cię o pierwszej spoinie, malowaniu i załadunku. Sama data w kalendarzu często kończy się pustym wyjazdem. 
  Pozwól inspektorowi rozmawiać bezpośrednio z halą. Wcześniej zdecyduj, kto może wstrzymać pracę, a kto zwolnić wyrób. 
  Zamknij uwagi, zanim wyjedzie ciężarówka. Każda uwaga wymaga odpowiedzi i dowodu. Po załadunku tracisz najmocniejszy argument. 
- Prawo do inspekcji
- Wklej to do zamówienia Kopiuj Kupujący lub wskazany przez niego inspektor ma prawo wstępu do zakładu w godzinach pracy, aby sprawdzić wykonanie, materiały i zapisy dotyczące tego zamówienia. Dostawca powiadamia z wyprzedzeniem co najmniej 5 dni roboczych o: (1) pierwszych spoinach produkcyjnych, (2) rozpoczęciu malowania, (3) załadunku. Malowanie i załadunek można rozpocząć dopiero po pisemnym zwolnieniu albo gdy uzgodniony termin minął bez wizyty. Jeśli wyrób nie jest gotowy w zgłoszonym terminie, dostawca pokrywa koszt ponownej wizyty. Przed pierwszą spoiną produkcyjną dostawca przesyła WPS, WPQR, uprawnienia spawaczy, atesty materiałowe i plan badań NDT.
- Poproś prawnika, żeby sprawdził ten zapis z warunkami Twojej umowy.
+ Lista kontrolna Co ustalić z dostawcą przy zamówieniu
+ Inspektor może wejść na halę i zobaczyć wyrób, materiały i dokumenty tego zamówienia.
+ Dostawca daje znać kilka dni wcześniej (np. 5 dni roboczych) przed pierwszymi spoinami, malowaniem i załadunkiem.
+ Malowanie i załadunek ruszają po akceptacji kontroli.
+ Przed spawaniem dostajesz WPS, WPQR, uprawnienia spawaczy, atesty materiałowe i plan badań NDT.
+ Chcesz, żebym sprawdził, czy Twoje zamówienie to obejmuje? Napisz 
  Kiedy wysłać inspektora
  Etap Co można jeszcze poprawić Na co już za późno 
  Pierwsze spoiny Technologię, parametry, podgrzewanie, uprawnienia spawaczy Na nic 
@@ -1672,7 +1696,7 @@ Jak zorganizować inspekcję u dostawcy w Polsce
  Wzór do tego etapu: Raport z inspekcji 
  Krótkie odpowiedzi
  Czy dostawca zgodzi się na mojego inspektora?
- Firmy, które eksportują, zwykle są do tego przyzwyczajone. Wpisz prawo do inspekcji w zamówieniu, bo bez niego mogą odmówić albo doliczyć koszt.
+ Firmy, które eksportują, zwykle są do tego przyzwyczajone. Ustal to przy zamówieniu, bo później dostawca może odmówić albo doliczyć koszt.
  Czy wystarczy kontrola zdalna?
  Dokumenty można sprawdzić zdalnie, spoin nie. Zdjęcie pokazuje tylko to, co ktoś chciał pokazać.
  Jakie regiony obsługujecie?
@@ -1826,8 +1850,12 @@ Rurociągi przemysłowe według EN 13480: NDT, próba, dokumenty
  Dane oznakowania
  Deklaracja zgodności projektu i deklaracja zgodności wykonania
  Instrukcja eksploatacji; dla kat. I do III deklaracja zgodności UE według PED
- NDT i dokumenty dla rurociągów
- Wklej to do zamówienia Kopiuj Zakres NDT według EN 13480-5:2017+A1:2019, tablica 8.2-1, dla kategorii podanej na izometrykach. Kupujący lub jego inspektor uczestniczy w wyborze spoin do badań. Raport NDT zawiera numer spoiny, znak spawacza, datę i godzinę spawania oraz badania. Dokumentacja końcowa według tablicy 9.4-1 jest warunkiem zwolnienia do wysyłki.
+ Lista kontrolna Co ustalić z dostawcą rurociągu
+ Zakres NDT według EN 13480-5, tablica 8.2-1, dla kategorii podanej na izometrii.
+ Ty lub Twój inspektor macie wpływ na wybór spoin do badań.
+ Raport NDT podaje numer spoiny, znak spawacza oraz datę spawania i badania.
+ Wysyłka po skompletowaniu dokumentacji końcowej według tablicy 9.4-1.
+ Chcesz, żebym sprawdził, czy Twoje zamówienie to obejmuje? Napisz 
  Próba ciśnieniowa z udziałem inspektora
  Uczestniczymy w próbie jako świadek, z własnym manometrem kontrolnym. Sprawdzamy granice układu, odpowietrzenie, Pt, czas utrzymania i oględziny spoin przy PS.
  Wzór do tego etapu: Protokół próby ciśnieniowej 
@@ -1907,8 +1935,11 @@ Zbiorniki ciśnieniowe według EN 13445: grupy badań, NDT, próba
  Wykres PWHT
  Protokół próby i zdjęcie tabliczki
  Deklarację zgodności UE i instrukcję
- NDT i dokumenty dla zbiorników
- Wklej to do zamówienia Kopiuj Zbiornik wykonany według EN 13445 w grupie badań podanej na rysunku, zgodnej ze współczynnikiem złącza w obliczeniach. NDT według EN 13445-5, tablice 6.6.1-1 i 6.6.2-1. Raporty płyt próbnych, NDT, PWHT i próby ciśnieniowej są warunkiem zwolnienia do wysyłki.
+ Lista kontrolna Co ustalić z dostawcą zbiornika
+ Grupa badań na rysunku zgadza się ze współczynnikiem złącza z obliczeń.
+ NDT według EN 13445-5, tablice 6.6.1-1 i 6.6.2-1.
+ Wysyłka po raportach z płyt próbnych, NDT, PWHT i próby ciśnieniowej.
+ Chcesz, żebym sprawdził, czy Twoje zamówienie to obejmuje? Napisz 
  Kotły wodnorurowe: EN 12952 .
  Raporty NDT względem mapy spoin
  Każdy raport porównujemy z mapą spoin i grupą badań z rysunku: zakres, metoda, kryterium akceptacji, skrzyżowania spoin, certyfikat badającego.
@@ -2078,8 +2109,12 @@ Konstrukcje stalowe według EN 1090-2: EXC, NDT, koordynacja
  Raporty NDT: partia, procent, czas od spawania, badający z certyfikatem EN ISO 9712
  Procedurę prostowania płomieniowego dla stali powyżej S355
  Ustal klasę i zakres NDT 
- Klasa i NDT dla konstrukcji
- Wklej to do zamówienia Kopiuj Klasa wykonania: EXC[2/3] według EN 1090-2:2018+A1:2024. Uzupełniające NDT według tablicy 24 obejmuje spoiny tego zamówienia. Raporty NDT podają element, spoinę, czas od zakończenia spawania do badania i badającego. Z potwierdzeniem zamówienia wytwórca przesyła certyfikat EN 1090-1, certyfikat spawalniczy i plan spawania.
+ Lista kontrolna Co ustalić z wytwórcą konstrukcji
+ Klasa wykonania EXC2 lub EXC3 według EN 1090-2 jest zapisana w zamówieniu.
+ Uzupełniające NDT według tablicy 24 dla spoin tego zamówienia.
+ Raport NDT podaje element, spoinę, czas od spawania do badania i badającego.
+ Z potwierdzeniem zamówienia dostajesz certyfikat EN 1090-1, certyfikat spawalniczy i plan spawania.
+ Chcesz, żebym sprawdził, czy Twoje zamówienie to obejmuje? Napisz 
  Kontrola przed malowaniem
  Po malowaniu niezgodności spoin nie są widoczne. Badania wizualne według EN ISO 5817 i weryfikacja NDT z tablicy 24 EN 1090-2 przed nałożeniem powłok.
  Wzór do tego etapu: NCR, raport niezgodności 
@@ -2244,8 +2279,12 @@ Inspekcja spawania offshore według przepisów DNV
  Wymiary po sczepieniu, przed spoiną ostateczną
  Numery wytopów przeniesione na każdą część po cięciu
  Plan NDT porównany z mapą spoin, żeby żadnej nie pominąć ani nie badać dwa razy
- Nadzór i czas oczekiwania
- Wklej to do zamówienia Kopiuj Wykonawca powiadamia kupującego, zanim nowy spawacz lub nowe stanowisko rozpocznie pracę przy tym zamówieniu. Badania NDT zaczynają się najwcześniej 48 godzin po zakończeniu spawania, także po naprawie, chyba że krótszy czas zatwierdzono na piśmie. Raporty NDT podają koniec spawania i początek badania. Naprawy rozpoczynają się dopiero po zwolnieniu przez kontrolera jakości wykonawcy, z WPS na stanowisku.
+ Lista kontrolna Co ustalić z wytwórcą konstrukcji offshore
+ Wytwórca informuje, zanim nowy spawacz lub stanowisko zacznie pracę przy zamówieniu.
+ NDT najwcześniej 48 godzin po spawaniu, także po naprawie, chyba że ustalicie inaczej na piśmie.
+ Raport NDT podaje koniec spawania i początek badania.
+ Naprawa dopiero po decyzji kontroli jakości wytwórcy, z WPS na stanowisku.
+ Chcesz, żebym sprawdził, czy Twoje zamówienie to obejmuje? Napisz 
  Przykłady z odbiorów 2025
  Dane z nadzoru po stronie klienta u wytwórców konstrukcji offshore we Włoszech. Bez nazw firm i numerów projektów.
  Certyfikat DNV dla drutu z gazem: obowiązuje para drut i gaz (np. M21), stopień (np. IV Y42S), zakres średnic, dozwolone pozycje (tu bez pionowej z góry na dół), ograniczenie do partii o numerach zaczynających się od E1 i data ważności.
@@ -2293,8 +2332,11 @@ Kontrola przed wysyłką u dostawcy
  Dokumenty Komplet wysłany przed załadunkiem, nie po nim 
  Załadunek Zdjęcie każdego opakowania na pojeździe i numer rejestracyjny 
  Dzień przed odbiorem warto potwierdzić u dostawcy, że wyrób jest pomalowany, suchy i oznaczony. To ogranicza ryzyko wizyty bez odbioru.
- Zwolnienie przed załadunkiem
- Wklej to do zamówienia Kopiuj Załadunek rozpoczyna się dopiero po pisemnym zwolnieniu przez kupującego lub jego inspektora. Co najmniej 2 dni robocze wcześniej dostawca przesyła listę pakową z numerem i datą rewizji, raport z powłok i dokumenty końcowe. W zgłoszonym dniu wyrób musi być gotowy, suchy, oznaczony i dostępny do kontroli. W przeciwnym razie dostawca pokrywa koszt ponownej wizyty.
+ Lista kontrolna Co ustalić przed załadunkiem
+ Załadunek rusza po akceptacji odbioru przez Ciebie lub Twojego inspektora.
+ 2 dni robocze wcześniej dostajesz listę pakową z numerem rewizji, raport z powłok i dokumenty końcowe.
+ W dniu odbioru wyrób jest gotowy, suchy, oznaczony i dostępny.
+ Chcesz, żebym sprawdził, czy Twoje zamówienie to obejmuje? Napisz 
  Odbiór przed wysyłką
  Zamknięte NCR, kompletność według listy pakowej, oznaczenia, zabezpieczenie końców i wnętrza. Zwolnienie do wysyłki po sprawdzeniu dokumentacji końcowej.
  Wzór do tego etapu: Świadectwo zwolnienia 
