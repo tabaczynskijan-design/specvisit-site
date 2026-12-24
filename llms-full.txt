@@ -1498,44 +1498,13 @@ Weld log in Excel
  Is a weld log mandatory?
  Many contracts and quality systems require one. Even where it is not mandatory, it is hard to prove the NDT scope and traceability without it.
 
-## Sample inspection reports: pre-shipment and FAT | SpecVisit
+## Sample inspection report: FAT of a stainless steel skid | SpecVisit
 URL: https://specvisit.com/sample-inspection-reports/
 
-Sample inspection reports
- This is the report you get after a visit: the result first, then each finding with requirement, action and status. Both examples come from our real reports.
- Download both reports (PDF) Check availability and visit cost We removed client, project and manufacturer data, drawing and order numbers. The findings are from the original reports.
- Report 1. Pre-shipment inspection: boiler membrane wall modules
- Type
- In-process and pre-shipment inspection
- Product
- Boiler membrane wall modules, partial delivery
- Requirements
- ASME Sec. I, purchaser technical specification, ITP
- Scope
- Painting, internal tube protection with VpCI inhibitor, marking, packing lists, loading
- Overall result
- Fulfilled in part
- Result in brief
- Three packages accepted and released for dispatch. One module rejected and not released. Two modules not ready for inspection, moved to the next day.
- No. Finding Requirement Action Status 
- 1 Module A: internal contamination of tubes, most likely residual blasting media. Local coating defects: wrinkling and runs. Purchaser specification, tube cleaning Clean, repair coating, re-inspect Rejected 
- 2 Module A: local coating thickness 70 and 72 µm against the manufacturer system of 100 µm. Contract minimum of 50 µm met. Manufacturer coating system Touch-up painting Open 
- 3 Modules B and C: painted markings missing, paint still wet despite waiting for curing. ITP, marking Inspection the next day Not ready 
- 4 Crate: 3 of 6 pieces without stamped heat number. Material traceability Numbers stamped on site before loading, no NCR Closed 
- 5 Packing list: two uncontrolled versions with different net and gross weights. Frame label shows the old weight. Packing list, document control Clarify revision, correct label Open 
- 6 Tube ends: capping in progress, some openings still open. Specification, protection of openings Check before dispatch of the next package Open 
- 7 Readiness: inspector on site from 07:30, items presented at 13:30. Readiness notice Confirm readiness the day before Remark 
- Recommendations
- Confirm readiness for inspection the day before
- Control versions of packing lists and labels
- Check internal tube cleanliness before painting and inhibitor application
- Equipment
- Coating thickness gauge DeFelsko PosiTector 6000 with calibration certificate
- Photos
- Inside of a nozzle checked before shipment.
- Coating thickness measurement on a tube panel.
- Tube panels before protection and packing.
- Report 2. FAT: stainless steel nitrogen skid
+Sample inspection report
+ This is the report you get after a visit: the result first, then each finding with requirement, action and status. The example comes from a real report.
+ Download the report (PDF) Check availability and visit cost We removed client, project and manufacturer data, drawing and order numbers. The findings are from the original report.
+ FAT: stainless steel nitrogen skid
  Type
  Assembly inspection and FAT, follow-up visit
  Product
@@ -1664,8 +1633,6 @@ Experience: on the contractor and the client side
  Welding coordinator for power plant piping to PED, for a subcontractor to the main contractor: subcontractors, NCRs, NDT and pressure tests.
  2025–2026 Italy, near Bergamo; Netherlands, Maasvlakte
  Client representative at manufacturers of offshore wind structures to DNV rules: monopiles and support structure parts.
- 2026 TÜV Rheinland Polska
- Technical expert in welding.
  + Other places
  Gdańsk, Szczecin, Poznań, Zielona Góra, Przemków, Panowice, Zabrze, Poprad, Tapolca, Trieste, Bistrița, Ploiești, Varna, Stara Zagora, Esbjerg and Copenhagen.
  Contractor side: welding coordination and quality with subcontractors to the main contractor. Client side: surveillance of the manufacturer on behalf of the buyer.
@@ -1690,14 +1657,9 @@ Experience: on the contractor and the client side
  Steel structures and bridges
  Steel bridges in Norway: inspection plans, document files, welder tests. Before that, several years running steel structure production.
  Steel structures to EN 1090-2: EXC, NDT, coordination 
- Boiler module inspection
- Before boiler modules are shipped we check the coating, marking of parts and protection of nozzles.
- Water-tube boilers to EN 12952: NDT and pressure test 
  Procedures and welders
  We check that welder qualifications cover the joints in the design. We point out gaps and the tests needed.
  EN ISO 3834: quality requirements for welding 
- Working with TÜV Rheinland
- Since November 2026 Jan Tabaczyński has worked with TÜV Rheinland Polska as a technical expert in welding. SpecVisit remains an independent company. Jobs for TÜV are confidential and are not described here.
  Inspection photos
  Photos from our jobs, with no company names or project numbers. Click to enlarge.
  Curved steel frame moved by the overhead crane in the fabrication shop, Italy.
@@ -1709,13 +1671,10 @@ Experience: on the contractor and the client side
  Monopile cans in the shop, view along the axis.
  Bracing between the bridge girders, seen from below.
  Parameter log from the power source: current, voltage and energy, compared with the WPS.
- Panel tube ends sealed with caps before shipment.
  60° groove angle checked with a gauge before welding.
  Preheat temperature measured next to the weld with an IR thermometer.
  Heat number on the plate compared with the 3.1 certificate.
  Fillet weld measured with a gauge.
- Inside of a nozzle checked with a torch before shipment.
- Tube panels before protection and packing.
  Skid with piping and instruments during the FAT.
  Web butt weld of a bridge girder, Norway.
  UT of a monopile circumferential weld.
@@ -1741,8 +1700,6 @@ Experience: on the contractor and the client side
  A repair begins without a procedure and without approval.
  NDT is done too soon after welding.
  The heat number disappears when the plate is cut.
- The corrosion protection is in the documents but not on the product.
- Two versions of the packing list are in use.
  Qualifications
  Engineer in foundry and welding engineering AGH University of Krakow, Wrocław University of Science and Technology International Welding Engineer (IWE) Gliwice, diploma 2023, no expiry Visual testing VT level 2, EN ISO 9712, multi-sector, with PED approval Valid until May 2028 SCC for supervisors Valid until September 2028 VCA for supervisors (VOL) Valid until February 2036
 
@@ -3256,44 +3213,13 @@ Dziennik spawania w Excelu
  Czy dziennik spawania jest obowiązkowy?
  Wymaga go wiele umów i systemów jakości. Nawet gdy nie jest obowiązkowy, bez niego trudno udowodnić zakres badań i identyfikowalność.
 
-## Przykładowe raporty z inspekcji: odbiór przed wysyłką i FAT | SpecVisit
+## Przykładowy raport z inspekcji: odbiór FAT skidu | SpecVisit
 URL: https://specvisit.com/pl/przykladowe-raporty-z-inspekcji/
 
-Przykładowe raporty z inspekcji
- Tak wygląda raport, który dostajesz po wizycie: wynik na początku, potem ustalenia z wymaganiem, działaniem i statusem. Oba przykłady pochodzą z naszych rzeczywistych raportów.
- Pobierz oba raporty (PDF, EN) Sprawdź dostępność i koszt wizyty Usunęliśmy dane klienta, projektu, wytwórcy, numery rysunków i zamówień. Treść ustaleń jest z oryginalnych raportów.
- Raport 1. Odbiór przed wysyłką: moduły ścian membranowych kotła
- Rodzaj
- Inspekcja w toku produkcji i przed wysyłką
- Wyrób
- Moduły ścian membranowych kotła, dostawa częściowa
- Wymagania
- ASME Sec. I, specyfikacja techniczna zamawiającego, ITP
- Zakres
- Malowanie, ochrona wewnętrzna rur inhibitorem VpCI, oznakowanie, packing listy, załadunek
- Wynik ogólny
- Spełnione częściowo
- Wynik w skrócie
- Trzy kolli przyjęte i zwolnione do wysyłki. Jeden moduł odrzucony i niezwolniony. Dwa moduły niegotowe do inspekcji, przełożone na następny dzień.
- Nr Ustalenie Wymaganie Działanie Status 
- 1 Moduł A: zanieczyszczenie wewnątrz rur, najpewniej pozostałości ścierniwa. Lokalne wady powłoki: zmarszczenia i zacieki. Specyfikacja zamawiającego, czyszczenie rur Oczyścić, naprawić powłokę, ponowna inspekcja Odrzucony 
- 2 Moduł A: lokalnie grubość powłoki 70 i 72 µm przy systemie wytwórcy 100 µm. Minimum umowne 50 µm spełnione. System powłokowy wytwórcy Poprawka malowania Otwarte 
- 3 Moduły B i C: brak malowanych oznaczeń, powłoka mokra mimo oczekiwania na wyschnięcie. ITP, oznakowanie Inspekcja następnego dnia Niegotowe 
- 4 Skrzynia: 3 z 6 sztuk bez nabitego numeru wytopu. Identyfikowalność materiału Numery nabite na miejscu przed załadunkiem, bez NCR Zamknięte 
- 5 Packing list: dwie niekontrolowane wersje, różne masy netto i brutto. Etykieta na ramie z dawną masą. Lista pakunkowa, nadzór nad dokumentami Wyjaśnić rewizję, poprawić etykietę Otwarte 
- 6 Końce rur: zakładanie zaślepek w toku, część otworów jeszcze otwarta. Specyfikacja, zabezpieczenie otworów Sprawdzić przed wysyłką kolejnego kolli Otwarte 
- 7 Gotowość: inspektor na miejscu od 07:30, wyroby przedstawione o 13:30. Zgłoszenie gotowości Potwierdzać gotowość dzień wcześniej Uwaga 
- Zalecenia
- Potwierdzać gotowość wyrobów do inspekcji dzień wcześniej
- Nadzorować wersje packing list i etykiet
- Sprawdzać czystość wnętrza rur przed malowaniem i nałożeniem inhibitora
- Przyrządy
- Miernik grubości powłok DeFelsko PosiTector 6000 ze świadectwem wzorcowania
- Zdjęcia
- Oględziny wnętrza króćca przed wysyłką.
- Pomiar grubości powłoki na panelu rurowym.
- Panele rurowe przed zabezpieczeniem i pakowaniem.
- Raport 2. Odbiór FAT: skid azotowy ze stali nierdzewnej
+Przykładowy raport z inspekcji
+ Tak wygląda raport, który dostajesz po wizycie: wynik na początku, potem ustalenia z wymaganiem, działaniem i statusem. Przykład pochodzi z rzeczywistego raportu.
+ Pobierz raport (PDF, EN) Sprawdź dostępność i koszt wizyty Usunęliśmy dane klienta, projektu, wytwórcy, numery rysunków i zamówień. Treść ustaleń jest z oryginalnego raportu.
+ Odbiór FAT: skid azotowy ze stali nierdzewnej
  Rodzaj
  Inspekcja montażu i odbiór FAT, wizyta kolejna
  Wyrób
@@ -3422,8 +3348,6 @@ Doświadczenie: po stronie wykonawcy i klienta
  Koordynator spawania rurociągów elektrowni według PED, po stronie podwykonawcy generalnego wykonawcy: podwykonawcy, NCR, badania i próby ciśnieniowe.
  2025–2026 Włochy, okolice Bergamo; Holandia, Maasvlakte
  Przedstawiciel klienta u wytwórców konstrukcji dla morskiej energetyki wiatrowej, według przepisów DNV: monopale i elementy konstrukcji wsporczych.
- 2026 TÜV Rheinland Polska
- Ekspert techniczny w dziedzinie spawalnictwa.
  + Inne miejsca
  Gdańsk, Szczecin, Poznań, Zielona Góra, Przemków, Panowice, Zabrze, Poprad, Tapolca, Triest, Bistrița, Ploiești, Warna, Stara Zagora, Esbjerg i Kopenhaga.
  Po stronie wykonawcy: koordynacja spawania i jakość u podwykonawców generalnych wykonawców. Po stronie klienta: nadzór nad wytwórcą w imieniu zamawiającego.
@@ -3448,14 +3372,9 @@ Doświadczenie: po stronie wykonawcy i klienta
  Konstrukcje stalowe i mosty
  Stalowe mosty w Norwegii: plany kontroli, teczki dokumentacji, egzaminy spawaczy. Wcześniej kierowanie produkcją konstrukcji.
  Konstrukcje stalowe według EN 1090-2: EXC, NDT, koordynacja 
- Kontrola modułów kotłowych
- Przed wysyłką modułów kotłowych sprawdzamy stan powłoki, oznakowanie elementów i zabezpieczenie króćców.
- Kotły wodnorurowe według EN 12952: NDT i próba 
  Technologia i spawacze
  Sprawdzamy, czy kwalifikacje spawaczy obejmują złącza przewidziane w projekcie. Wskazujemy braki oraz zakres potrzebnych prób.
  EN ISO 3834: wymagania jakości dla spawania 
- Współpraca z TÜV Rheinland
- Od listopada 2026 roku Jan Tabaczyński współpracuje z TÜV Rheinland Polska jako ekspert techniczny w dziedzinie spawalnictwa. SpecVisit pozostaje niezależną firmą. Zlecenia dla TÜV są poufne i nie są tu opisywane.
  Zdjęcia z inspekcji
  Zdjęcia z realizacji, bez nazw firm i numerów projektów. Kliknięcie powiększa zdjęcie.
  Łukowa rama stalowa przenoszona suwnicą w hali wytwórni, Włochy.
@@ -3467,13 +3386,10 @@ Doświadczenie: po stronie wykonawcy i klienta
  Segmenty monopali w hali, widok wzdłuż osi.
  Stężenia między dźwigarami mostu, widok od spodu.
  Zapis parametrów z pamięci spawarki: prąd, napięcie i energia, porównane z WPS.
- Końce rur panelu zabezpieczone zaślepkami przed wysyłką.
  Kąt rowka 60° sprawdzany szablonem przed spawaniem.
  Pomiar temperatury podgrzewania wstępnego pirometrem przy spoinie.
  Numer wytopu na blasze porównany z atestem 3.1.
  Pomiar spoiny pachwinowej szablonem.
- Oględziny wnętrza króćca z latarką przed wysyłką.
- Panele rurowe przed zabezpieczeniem i pakowaniem.
  Skid z rurociągami i aparaturą w czasie odbioru FAT.
  Spoina czołowa środnika dźwigara mostowego, Norwegia.
  Badanie UT spoiny obwodowej monopala.
@@ -3499,8 +3415,6 @@ Doświadczenie: po stronie wykonawcy i klienta
  Naprawa zaczyna się bez instrukcji i bez zgody.
  Badania NDT robi się zbyt wcześnie po spawaniu.
  Numer wytopu znika po cięciu blachy.
- Ochrona antykorozyjna jest w dokumentach, a na wyrobie jej nie ma.
- Lista pakowa krąży w dwóch wersjach.
  Uprawnienia
  Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036
 
