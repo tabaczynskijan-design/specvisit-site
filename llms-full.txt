@@ -48,7 +48,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  Germany and Norway Boilers and piping, steel bridges: welding quality on the contractor side.
  Zabrze, Panowice EN 1090 implementation and audits.
  Slovakia and Romania, Poprad and Bistrița Welding wire complaint, trials of a new welding wire.
- Experience and photos 
+ Experience 
  Who carries out the inspections
  Jan Tabaczyński, engineer in foundry and welding engineering, International Welding Engineer (IWE). He has worked on both sides of acceptance: in Germany, Norway and Bydgoszcz for the contractor, with subcontractors to the main contractor; in Italy and the Netherlands for the client, as client representative at the manufacturer.
  Qualifications
@@ -1028,7 +1028,7 @@ URL: https://specvisit.com/inspection-report-template/
 Inspection report template
  A good report answers one question: can the product move on? Everything else is evidence.
  Download template (Word) All templates No sign-up and no e-mail needed.
- Example with invented data. The photo is real.
+ Example with invented data. The images are AI-generated.
  SAMPLE Inspection report
  Report no., revision
  R-014, 0
@@ -1107,7 +1107,7 @@ URL: https://specvisit.com/ncr-template-welding/
 NCR: non-conformance report template
  An NCR records that the product does not meet a requirement and makes sure someone decides what to do. Without it, repairs happen quietly.
  Download template (Word) All templates No sign-up and no e-mail needed.
- Example with invented data. The photo is real.
+ Example with invented data. The images are AI-generated.
  SAMPLE Non-conformance report (NCR)
  NCR no.
  NCR-003
@@ -1498,41 +1498,129 @@ Weld log in Excel
  Is a weld log mandatory?
  Many contracts and quality systems require one. Even where it is not mandatory, it is hard to prove the NDT scope and traceability without it.
 
-## Sample inspection report: FAT of a stainless steel skid | SpecVisit
+## 7 sample inspection reports: FAT, pressure test, pre-shipment | SpecVisit
 URL: https://specvisit.com/sample-inspection-reports/
 
-Sample inspection report
- This is the report you get after a visit: the result first, then each finding with requirement, action and status. The example comes from a real report.
- Download the report (PDF) Check availability and visit cost We removed client, project and manufacturer data, drawing and order numbers. The findings are from the original report.
- FAT: stainless steel nitrogen skid
- Type
- Assembly inspection and FAT, follow-up visit
- Product
- Skid with stainless steel piping, nitrogen system
- Requirements
- Purchaser documentation, ITP, recommendations from the previous visit
- Scope
- Piping assembly, welding, NDT, pressure test
- Overall result
- Satisfactory, subject to corrective actions
- Result in brief
- Workmanship and assembly satisfactory. Pressure test stopped due to unstable pressure; after corrections repeated with no pressure drop. To close: root oxidation, NDT qualifications and test report.
- No. Finding Requirement Action Status 
- 1 Several welds with root discoloration and oxidation, insufficient root gas shielding. WPS, stainless steel requirements Improve root purging, clean, pickle and passivate Open 
- 2 Uncontrolled arc strikes on the internal surface of a component. Good welding practice Repaired on site Closed 
- 3 Local corrosion after pickling, most likely insufficient rinsing. Stainless steel surface treatment Clean and re-inspect before shipment Open 
- 4 No in-house qualified NDT personnel, certification in progress. EN ISO 9712 Submit operator qualifications Open 
- 5 Pressure test: 3 flanged joints with loose bolts, incomplete venting, contamination inside the piping. Test preparation Test stopped, corrected, repeated with no pressure drop Closed 
- 6 Pressure test report not presented. ITP Submit the report Open 
- 7 Items of unknown status stored outdoors with surface corrosion. Material storage Clarify allocation, separate from project material Open 
- Recommendations
- Pre-test checklist: internal cleanliness, joint tightness, venting
- On pressure loss, stop the test, remove the cause, repeat
- Better control of purging gas and heat input on threaded sleeves
- Equipment
- Endoscope for weld examination without disassembly
- Photos
- Skid with piping and instruments during the FAT.
+Sample inspection reports
+ This is the report you get after a visit: the result first, then each finding with requirement, action and status. Choose the type of visit closest to your order.
+ The products, companies, numbers and findings are invented. The images are AI-generated from real inspection scenes, because we do not publish photos from our clients. In your report you get real photos.
+ 1. Pre-shipment inspection: heat exchanger headers and tube bundles
+ Result: Partly released. Five of six items are released for shipment. Header H3 stays at the manufacturer until the coating is repaired and measured again. Frame 2 must be weighed before loading.
+ Type: Final inspection before shipment
+ Product: 4 headers (H1 to H4) and 2 tube bundles (B1, B2), carbon steel
+ Requirements: EN 13445, purchase order, painting specification (nominal dry film thickness 160 µm), packing list
+ Scope: Cleanliness, coating, end protection, marking, packing
+ Equipment: Coating thickness gauge with valid calibration, torch, weld gauge
+ Item | Coating, measured | Protection and marking | Decision
+ H1, H2, H4 | 176 to 240 µm | Complete | Released
+ H3 | 118 to 205 µm | Complete | On hold
+ B1 | Not coated, oiled | Complete | Released
+ B2 | Not coated, oiled | Gasket replaced during the visit | Released
+ 1 Header H3: 118 µm next to nozzle N2. Single readings below 128 µm (80 % of nominal) are not accepted. | Painting specification, ISO 19840 | Repair the area, measure again, send the record | Open
+ 2 Header H1: machining chips inside one nozzle. | Order, internal cleanliness | Removed and checked with a torch during the visit | Closed
+ 3 Bundle B2: one blind cover fitted without a gasket. | Packing instruction | Gasket fitted, cover closed again | Closed
+ 4 Lifting label on frame 2 shows 1,840 kg. The packing list says 2,140 kg. | Packing list, safe lifting | Weigh the frame, correct the wrong document before loading | Open
+ 5 Heat numbers on 12 checked parts match the material certificates. | EN 10204, type 3.1 | None | Accepted
+ 2. Factory acceptance test: stainless steel dosing skid
+ Result: Accepted with a punch list. The skid may be shipped after points 1, 2 and 5 are closed. The pressure test and the repeated function test were passed.
+ Type: Factory acceptance test (FAT)
+ Product: Process water dosing skid, piping 1.4404, two pumps, 34 valves and instruments
+ Requirements: P&ID, EN 13480, PED 2014/68/EU Article 4(3), FAT procedure
+ Scope: Completeness, welds, pressure test, function test
+ Equipment: Endoscope, own check gauge 0 to 25 bar, class 0.6
+ Test | Requirement | Result | Decision
+ Hydrostatic test, PS 10 bar | 14.5 bar, 30 min | 14.5 bar held, no leaks | Passed
+ Dry-run protection of pump P2 | Pump stops at low level | Failed, passed after correction | Passed
+ Valve and instrument check | 34 items to P&ID | 32 correct, 2 tags swapped | Open
+ 1 Tags of valves V-107 and V-108 are swapped. | P&ID | Change the tags, send a photo | Open
+ 2 Heat tint above the agreed limit on 3 of 18 welds checked with the endoscope. | Order, surface finish | Pickle and passivate, send the record | Open
+ 3 The manufacturer’s test gauge had an expired calibration. | FAT procedure | Test carried out with the inspector’s calibrated gauge | Closed
+ 4 Pump P2 did not stop at low level. A level switch was connected to the wrong input. | FAT procedure | Wiring corrected, test repeated twice | Closed
+ 5 One pipe support without a plastic liner between the clamp and the stainless pipe. | Drawing | Fit the liner before packing | Open
+ 3. In-process inspection: stainless steel piping spools
+ Result: Production may continue with conditions. Twelve of 14 checked spools are accepted and two need rework. Purging must be measured before every root pass from now on.
+ Type: In-process inspection during prefabrication
+ Product: 36 piping spools for a food plant, 1.4404, DN 25 to DN 80
+ Requirements: EN 13480, EN ISO 5817 level B, project welding specification
+ Scope: Fit-up, purging, welds, traceability. 14 of 36 spools checked
+ Equipment: Endoscope, hi-lo gauge, weld gauge, torch
+ Check | Checked | Accepted | To be corrected
+ Fit-up before welding | 6 joints | 5 | 1
+ Finished welds, visual | 58 welds | 55 | 3
+ Heat numbers | 14 spools | 13 | 1
+ Spools in total | 14 | 12 | 2
+ 1 Residual oxygen 180 ppm before the root pass. The WPS allows 50 ppm. | WPS | Welding stopped, purge dams replaced, 35 ppm measured before restart | Closed
+ 2 Spool 11: internal misalignment 1.2 mm at an elbow. The project limit is 0.5 mm. | Project welding specification | Cut out and fit again, repeat the check | Open
+ 3 Spool 07: three welds with incompletely filled groove. | EN ISO 5817, level B | Repair to WPS, repeat visual and penetrant testing | Open
+ 4 Spool 04: heat number in the weld log has two digits swapped. | Material traceability | Log corrected against the marking on the pipe | Closed
+ 5 Finished spools stored without end caps. | Order, cleanliness | Close all ends on the day of completion | Open
+ 4. Production status visit: extraction ducts
+ Result: Behind schedule, recoverable. 54 of 72 sections (75 %) are accepted. The realistic delivery is one week later than the order requires, unless group C gets a second welding station.
+ Type: Expediting and quality check
+ Product: 72 welded duct sections with flanges, carbon steel, painted
+ Requirements: Drawings, EN ISO 5817 level C, painting specification (nominal dry film thickness 200 µm)
+ Scope: Count of parts, progress, welds, coating, delivery forecast
+ Equipment: Coating thickness gauge, tape, torch
+ Group | Ordered | Accepted | Remaining | Progress
+ A, straight ducts | 24 | 24 | 0 | 100 %
+ B, bends | 30 | 21 | 9 | 70 %
+ C, transitions | 18 | 9 | 9 | 50 %
+ Total | 72 | 54 | 18 | 75 %
+ 1 Four bends were primed before the welds were checked. Two of them have open pores under the primer. | Agreed inspection sequence | Remove primer, repair, inspect, paint again | Open
+ 2 Runs in the top coat on three sections, up to 420 µm. | Painting specification | Sand and repaint the areas | Open
+ 3 Section C-05: flange holes rotated by half a pitch. | Drawing | Cut the flange off and weld it in the right position | Open
+ 4 Sharp edges left on six cut-outs. | Painting specification, edge preparation | Round the edges before priming | Open
+ 5 All 24 sections of group A counted, measured and marked. | Drawings, parts list | None | Accepted
+ 5. Bidder verification: manufacturer of pipe manifolds
+ Result: Suitable, with three conditions. The manufacturer can make this product. Conditions 1 to 3 should be written into the order before it is signed.
+ Type: Supplier audit before the order
+ Product: Planned order: 20 distribution manifolds, 1.4307, with branches
+ Requirements: Draft order, EN 13480, EN ISO 3834-3
+ Scope: Welding documents, welders, equipment, traceability, one manifold in production
+ Equipment: Torch, inspection mirror, weld gauge
+ Area | What we saw | Rating
+ Welding procedures | WPQRs cover the material. Wall thickness below 3 mm is not covered | Condition 1
+ Welders | 9 welders. Six-month confirmation missing for 2 of them | Condition 2
+ Inspection during production | Burrs left inside branch openings are not found in time | Condition 3
+ Material traceability | 3 parts traced from the shelf to the certificate without gaps | Good
+ Equipment and storage | Stainless and carbon steel separated, filler metal dry | Good
+ 1 No WPQR for wall thickness below 3 mm. The order includes 2 mm branches. | EN ISO 15614-1 | Qualify a procedure before production starts | Open
+ 2 Certificates of two welders have no confirmation for the last six months. | EN ISO 9606-1 | Confirm or repeat the test, do not use them until then | Open
+ 3 Burrs inside 4 of 20 checked branch openings on a manifold in production. | Internal cleanliness | Add a check of every opening before the branch is welded | Open
+ 4 NDT is subcontracted. The laboratory’s certificates were shown and are valid. | EN ISO 9712 | None | Accepted
+ 6. Weekly surveillance: offshore lifting frame
+ Result: Work continues, one hold point. The main beams are welded. The box section must not be closed until the inside welds are tested and the reports are accepted.
+ Type: Client representative at the manufacturer, weekly report
+ Product: Welded lifting frame, S355, plates 20 to 60 mm
+ Requirements: DNV-OS-C401, client specification, ITP
+ Scope: Material, preheat, welding, dimensions, NDT timing
+ Equipment: Infrared thermometer, digital caliper, weld gauge
+ Assembly | Fit-up | Welding | NDT | Remark
+ Main beams | 100 % | 100 % | 60 % | On schedule
+ Box section | 100 % | 40 % | 0 % | Hold point before closing
+ Lifting lugs | 50 % | 0 % | 0 % | Waiting for machining
+ 1 Preheat 75 °C at the plate edge on a 60 mm joint. The WPS requires at least 100 °C. | WPS | Welding stopped, heated again, 115 °C measured before restart | Closed
+ 2 Magnetic testing of two welds done 31 hours after welding. The project requires 48 hours. | DNV-OS-C401, client specification | Repeat the test after 48 hours, cancel the first report | Open
+ 3 Heat number not readable on 1 of 22 checked plates. | Material traceability | Plate set aside until its identity is proven | Open
+ 4 Groove angle 52° on one lug. The drawing requires 60°. | Drawing, WPS | Corrected by grinding and measured again | Closed
+ 5 The box section was prepared for closing without NDT reports. | ITP, hold point | Hold point confirmed in writing with the manufacturer | Open
+ 7. Pressure test witness: hot water piping
+ Result: Passed after a repeated test. The first test was stopped because the pressure fell. After a valve packing was tightened, 23.0 bar was held for 30 minutes without leaks.
+ Type: Witness of a hydrostatic pressure test
+ Product: Hot water piping, P235GH, DN 50 to DN 150, PS 16 bar
+ Requirements: EN 13480-5, test plan of the manufacturer
+ Scope: Preparation, test, inspection of welds and joints, record
+ Equipment: Own check gauge 0 to 40 bar, class 0.6, valid calibration
+ Step | Pressure | Duration | Observation
+ First test | 23.0 to 22.6 bar | 10 min | Stopped, leak at a valve packing
+ Repeated test, 50 % | 11.5 bar | 5 min | No leaks
+ Repeated test, full pressure | 23.0 bar | 30 min | Pressure stable
+ Inspection of welds | 16.0 bar | Until complete | No leaks, no deformation
+ 1 Pressure drop of 0.4 bar in the first 10 minutes. | EN 13480-5, tightness | Packing of one valve tightened, test repeated | Closed
+ 2 High point without a vent. Air was trapped in the line. | Test plan, venting | Vent fitted before the repeated test | Closed
+ 3 The two gauges differed by 0.1 bar. | Test plan | Within the accuracy of the gauges | Accepted
+ 4 The test record did not show the gauge serial numbers. | EN 13480-5, test record | Added before signature | Closed
+ 5 Line not drained after the test. Frost is possible on site. | Test plan | Drain and dry, send a confirmation | Open
 
 ## Map: where we travel and where we have worked | SpecVisit
 URL: https://specvisit.com/coverage/
@@ -1617,7 +1705,7 @@ Coverage and project locations
  How early should I book?
  The earlier, the better. For a flight, a week is usually enough for a fair ticket price.
 
-## Experience and inspection photos | SpecVisit
+## Experience and inspections | SpecVisit
 URL: https://specvisit.com/experience/
 
 Experience: on the contractor and the client side
@@ -1660,40 +1748,23 @@ Experience: on the contractor and the client side
  Procedures and welders
  We check that welder qualifications cover the joints in the design. We point out gaps and the tests needed.
  EN ISO 3834: quality requirements for welding 
- Inspection photos
- Photos from our jobs, with no company names or project numbers. Click to enlarge.
- Curved steel frame moved by the overhead crane in the fabrication shop, Italy.
- Welding tent over a girder splice during bridge erection, Norway.
- Plate rolling for monopile cans, the Netherlands.
- Welding a girder splice inside the tent on the night shift, Norway.
- Grinding welds on a large welded structure before NDT.
- Piers and steel girder of the bridge above the valley, Norway.
- Monopile cans in the shop, view along the axis.
- Bracing between the bridge girders, seen from below.
- Parameter log from the power source: current, voltage and energy, compared with the WPS.
- 60° groove angle checked with a gauge before welding.
- Preheat temperature measured next to the weld with an IR thermometer.
- Heat number on the plate compared with the 3.1 certificate.
- Fillet weld measured with a gauge.
- Skid with piping and instruments during the FAT.
- Web butt weld of a bridge girder, Norway.
- UT of a monopile circumferential weld.
- Ultrasonic testing (UT) of a longitudinal weld.
- Monopile production hall.
- Longitudinal shell weld after grinding.
- Gauge during a piping pressure test, Germany.
- RT films with weld identification.
- Inside a boiler during piping erection.
- Yard of an offshore steel fabricator in Italy.
- Offshore structure part in the shop, before welding.
- Pipe rack at a power plant in winter.
- Line with a valve on the pipe rack, after painting.
- Stack and stairs after erection.
- Piping in the plant, between scaffolds.
- Light from the side shows what you cannot see from above.
- Pores on the weld surface. The tape shows which length to repair.
- A numbered weld. The documents start from this number.
- Rust and spatter. Both must go before painting.
+ Inspection scenes
+ AI-generated images of scenes from our real inspections. We do not publish photos from our clients. Click to enlarge.
+ Nozzle position on a header compared with the drawing.
+ Visual inspection of a hard-to-reach weld with a mirror and torch.
+ Pressure test witnessed from outside the barrier.
+ Curved steel frame lifted by the overhead crane.
+ Weld root checked with an endoscope.
+ Weld of a tubular joint before NDT.
+ Welding tent over a bridge girder splice.
+ Flange levelness checked before acceptance.
+ Coating thickness measured next to a flange.
+ Magnetic testing by the laboratory, witnessed for the client.
+ Plate rolling for monopile cans.
+ Edge preparation of a monopile can.
+ RT films compared with the laboratory report.
+ Welding a girder splice inside the tent.
+ Walkdown of a pipe rack before handover.
  Common reasons a delivery is stopped
  Situations from inspections at manufacturers.
  A new welding station starts before anyone checks the parameters.
@@ -2743,7 +2814,7 @@ URL: https://specvisit.com/pl/wzor-raportu-z-inspekcji/
 Wzór raportu z inspekcji
  Dobry raport odpowiada na jedno pytanie: czy wyrób może iść dalej? Reszta to dowody.
  Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
- Przykład z wymyślonymi danymi. Zdjęcie jest prawdziwe.
+ Przykład z wymyślonymi danymi. Obrazy wygenerowała AI.
  WZÓR Raport z inspekcji
  Nr raportu, rewizja
  R-014, 0
@@ -2822,7 +2893,7 @@ URL: https://specvisit.com/pl/ncr-raport-niezgodnosci-wzor/
 NCR: wzór raportu niezgodności
  NCR zapisuje, że wyrób nie spełnia wymagania, i pilnuje, żeby ktoś o tym zdecydował. Bez niego naprawa odbywa się po cichu.
  Pobierz wzór (Word) Wszystkie wzory Bez rejestracji i bez podawania e-maila.
- Przykład z wymyślonymi danymi. Zdjęcie jest prawdziwe.
+ Przykład z wymyślonymi danymi. Obrazy wygenerowała AI.
  WZÓR Raport niezgodności (NCR)
  Nr NCR
  NCR-003
@@ -3213,41 +3284,129 @@ Dziennik spawania w Excelu
  Czy dziennik spawania jest obowiązkowy?
  Wymaga go wiele umów i systemów jakości. Nawet gdy nie jest obowiązkowy, bez niego trudno udowodnić zakres badań i identyfikowalność.
 
-## Przykładowy raport z inspekcji: odbiór FAT skidu | SpecVisit
+## 7 przykładowych raportów z inspekcji: FAT, próba ciśnieniowa, wysyłka | SpecVisit
 URL: https://specvisit.com/pl/przykladowe-raporty-z-inspekcji/
 
-Przykładowy raport z inspekcji
- Tak wygląda raport, który dostajesz po wizycie: wynik na początku, potem ustalenia z wymaganiem, działaniem i statusem. Przykład pochodzi z rzeczywistego raportu.
- Pobierz raport (PDF, EN) Sprawdź dostępność i koszt wizyty Usunęliśmy dane klienta, projektu, wytwórcy, numery rysunków i zamówień. Treść ustaleń jest z oryginalnego raportu.
- Odbiór FAT: skid azotowy ze stali nierdzewnej
- Rodzaj
- Inspekcja montażu i odbiór FAT, wizyta kolejna
- Wyrób
- Skid z rurociągami ze stali nierdzewnej, instalacja azotu
- Wymagania
- Dokumentacja zamawiającego, ITP, zalecenia z poprzedniej wizyty
- Zakres
- Montaż rurociągów, spawanie, NDT, próba ciśnieniowa
- Wynik ogólny
- Zadowalający, pod warunkiem wykonania działań korygujących
- Wynik w skrócie
- Wykonanie i montaż zadowalające. Próba ciśnieniowa przerwana z powodu niestabilnego ciśnienia, po poprawkach powtórzona bez spadku ciśnienia. Do zamknięcia: utlenienie grani, kwalifikacje NDT i protokół próby.
- Nr Ustalenie Wymaganie Działanie Status 
- 1 Kilka spoin z przebarwieniem i utlenieniem grani, osłona gazowa grani niewystarczająca. WPS, wymagania dla stali nierdzewnej Poprawić formowanie grani, oczyścić, trawić i pasywować Otwarte 
- 2 Niekontrolowane zajarzenia łuku na wewnętrznej powierzchni elementu. Dobra praktyka spawalnicza Naprawa na miejscu Zamknięte 
- 3 Lokalna korozja po trawieniu, najpewniej niedostateczne płukanie. Obróbka powierzchni stali nierdzewnej Oczyścić i ponownie sprawdzić przed wysyłką Otwarte 
- 4 Brak własnego personelu NDT z kwalifikacjami, certyfikacja w toku. EN ISO 9712 Przedstawić kwalifikacje badających Otwarte 
- 5 Próba ciśnieniowa: 3 połączenia kołnierzowe z niedokręconymi śrubami, niepełne odpowietrzenie, zanieczyszczenia wewnątrz rur. Przygotowanie do próby Próba przerwana, poprawki, próba powtórzona bez spadku ciśnienia Zamknięte 
- 6 Protokół z próby ciśnieniowej nie przedstawiony. ITP Przekazać protokół Otwarte 
- 7 Elementy o nieznanym statusie składowane na zewnątrz, z korozją powierzchniową. Przechowywanie materiału Wyjaśnić przydział, oddzielić od materiału projektu Otwarte 
- Zalecenia
- Lista kontrolna przed próbą: czystość wnętrza, dokręcenie połączeń, odpowietrzenie
- Przy spadku ciśnienia przerwać próbę, usunąć przyczynę, powtórzyć
- Lepsza kontrola gazu formującego i ciepła przy spawaniu tulei gwintowanych
- Przyrządy
- Endoskop do oględzin spoin bez demontażu
- Zdjęcia
- Skid z rurociągami i aparaturą w czasie odbioru FAT.
+Przykładowe raporty z inspekcji
+ Tak wygląda raport, który dostajesz po wizycie: wynik na początku, potem ustalenia z wymaganiem, działaniem i statusem. Wybierz rodzaj wizyty najbliższy Twojemu zamówieniu.
+ Wyroby, firmy, liczby i ustalenia są wymyślone. Obrazy wygenerowała AI na podstawie scen z prawdziwych inspekcji, bo nie publikujemy zdjęć od naszych klientów. W Twoim raporcie będą prawdziwe zdjęcia.
+ 1. Kontrola przed wysyłką: kolektory i wiązki rur wymiennika ciepła
+ Wynik: Zwolnione częściowo. Pięć z sześciu pozycji zwolniono do wysyłki. Kolektor H3 zostaje u wytwórcy do naprawy i ponownego pomiaru powłoki. Ramę 2 trzeba zważyć przed załadunkiem.
+ Rodzaj: Kontrola końcowa przed wysyłką
+ Wyrób: 4 kolektory (H1 do H4) i 2 wiązki rur (B1, B2), stal węglowa
+ Wymagania: EN 13445, zamówienie, specyfikacja malarska (nominalna grubość powłoki 160 µm), lista pakowa
+ Zakres: Czystość, powłoka, zabezpieczenie końców, oznaczenia, pakowanie
+ Wyposażenie: Miernik grubości powłoki z ważną kalibracją, latarka, spoinomierz
+ Pozycja | Powłoka, pomiar | Zabezpieczenie i oznaczenia | Decyzja
+ H1, H2, H4 | 176 do 240 µm | Kompletne | Zwolnione
+ H3 | 118 do 205 µm | Kompletne | Wstrzymane
+ B1 | Bez powłoki, olejowana | Kompletne | Zwolnione
+ B2 | Bez powłoki, olejowana | Uszczelka wymieniona podczas wizyty | Zwolnione
+ 1 Kolektor H3: 118 µm obok króćca N2. Pojedyncze odczyty poniżej 128 µm (80 % wartości nominalnej) są niedopuszczalne. | Specyfikacja malarska, ISO 19840 | Naprawić miejsce, zmierzyć ponownie, przesłać zapis | Otwarte
+ 2 Kolektor H1: wióry po obróbce w jednym króćcu. | Zamówienie, czystość wewnętrzna | Usunięte i sprawdzone latarką podczas wizyty | Zamknięte
+ 3 Wiązka B2: jedna zaślepka kołnierzowa bez uszczelki. | Instrukcja pakowania | Uszczelka założona, zaślepka ponownie zamknięta | Zamknięte
+ 4 Etykieta do podnoszenia na ramie 2 podaje 1840 kg, a lista pakowa 2140 kg. | Lista pakowa, bezpieczne podnoszenie | Zważyć ramę, poprawić błędny dokument przed załadunkiem | Otwarte
+ 5 Numery wytopów na 12 sprawdzonych częściach zgodne z atestami. | EN 10204, typ 3.1 | Brak | Przyjęte
+ 2. Odbiór FAT: skid dozujący ze stali nierdzewnej
+ Wynik: Przyjęte z listą usterek. Skid można wysłać po zamknięciu punktów 1, 2 i 5. Próba ciśnieniowa i powtórzona próba działania dały wynik pozytywny.
+ Rodzaj: Odbiór u wytwórcy (FAT)
+ Wyrób: Skid dozujący wodę procesową, rurociągi 1.4404, dwie pompy, 34 zawory i przyrządy
+ Wymagania: P&ID, EN 13480, PED 2014/68/UE art. 4 ust. 3, procedura FAT
+ Zakres: Kompletność, spoiny, próba ciśnieniowa, próba działania
+ Wyposażenie: Endoskop, własny manometr kontrolny 0 do 25 bar, klasa 0,6
+ Próba | Wymaganie | Wynik | Decyzja
+ Próba hydrostatyczna, PS 10 bar | 14,5 bar, 30 min | 14,5 bar utrzymane, bez przecieków | Pozytywny
+ Zabezpieczenie pompy P2 przed suchobiegiem | Pompa staje przy niskim poziomie | Negatywny, po poprawce pozytywny | Pozytywny
+ Zawory i przyrządy | 34 pozycje według P&ID | 32 zgodne, 2 oznaczenia zamienione | Otwarte
+ 1 Zamienione oznaczenia zaworów V-107 i V-108. | P&ID | Zamienić tabliczki, przesłać zdjęcie | Otwarte
+ 2 Przebarwienia powyżej uzgodnionej granicy na 3 z 18 spoin sprawdzonych endoskopem. | Zamówienie, wykończenie powierzchni | Trawić i pasywować, przesłać zapis | Otwarte
+ 3 Manometr wytwórcy miał nieważną kalibrację. | Procedura FAT | Próbę wykonano z manometrem kontrolnym inspektora | Zamknięte
+ 4 Pompa P2 nie zatrzymała się przy niskim poziomie. Czujnik poziomu był podłączony do złego wejścia. | Procedura FAT | Poprawiono podłączenie, próbę powtórzono dwa razy | Zamknięte
+ 5 Jedna podpora bez przekładki z tworzywa między obejmą a rurą nierdzewną. | Rysunek | Założyć przekładkę przed pakowaniem | Otwarte
+ 3. Kontrola w trakcie produkcji: spoole ze stali nierdzewnej
+ Wynik: Produkcja może trwać pod warunkami. Z 14 sprawdzonych spooli przyjęto 12, dwa wymagają poprawy. Od teraz tlen trzeba mierzyć przed każdą warstwą graniową.
+ Rodzaj: Kontrola w trakcie prefabrykacji
+ Wyrób: 36 spooli dla zakładu spożywczego, 1.4404, DN 25 do DN 80
+ Wymagania: EN 13480, EN ISO 5817 poziom B, specyfikacja spawalnicza projektu
+ Zakres: Złożenie, formowanie grani, spoiny, identyfikowalność. Sprawdzono 14 z 36 spooli
+ Wyposażenie: Endoskop, przyrząd hi-lo, spoinomierz, latarka
+ Kontrola | Sprawdzono | Przyjęto | Do poprawy
+ Złożenie przed spawaniem | 6 złączy | 5 | 1
+ Gotowe spoiny, wizualnie | 58 spoin | 55 | 3
+ Numery wytopów | 14 spooli | 13 | 1
+ Spoole razem | 14 | 12 | 2
+ 1 Tlen resztkowy 180 ppm przed warstwą graniową. WPS dopuszcza 50 ppm. | WPS | Spawanie wstrzymane, wymienione korki formujące, przed wznowieniem zmierzono 35 ppm | Zamknięte
+ 2 Spool 11: przesunięcie wewnętrzne 1,2 mm przy kolanie. Limit projektu to 0,5 mm. | Specyfikacja spawalnicza projektu | Wyciąć i złożyć ponownie, powtórzyć kontrolę | Otwarte
+ 3 Spool 07: trzy spoiny z niepełnym wypełnieniem rowka. | EN ISO 5817, poziom B | Naprawić według WPS, powtórzyć VT i PT | Otwarte
+ 4 Spool 04: w dzienniku spawania zamienione dwie cyfry numeru wytopu. | Identyfikowalność materiału | Dziennik poprawiony na podstawie oznaczenia na rurze | Zamknięte
+ 5 Gotowe spoole składowane bez zaślepek. | Zamówienie, czystość | Zaślepiać wszystkie końce w dniu ukończenia | Otwarte
+ 4. Wizyta kontrolna postępu: kanały odciągowe
+ Wynik: Opóźnienie, do odrobienia. Przyjęto 54 z 72 sekcji (75 %). Realna dostawa wypada tydzień po terminie z zamówienia, chyba że grupa C dostanie drugie stanowisko spawalnicze.
+ Rodzaj: Kontrola postępu i jakości (expediting)
+ Wyrób: 72 spawane sekcje kanałów z kołnierzami, stal węglowa, malowane
+ Wymagania: Rysunki, EN ISO 5817 poziom C, specyfikacja malarska (nominalna grubość powłoki 200 µm)
+ Zakres: Liczba części, postęp, spoiny, powłoka, prognoza dostawy
+ Wyposażenie: Miernik grubości powłoki, miarka, latarka
+ Grupa | Zamówiono | Przyjęto | Pozostało | Postęp
+ A, kanały proste | 24 | 24 | 0 | 100 %
+ B, kolana | 30 | 21 | 9 | 70 %
+ C, przejścia | 18 | 9 | 9 | 50 %
+ Razem | 72 | 54 | 18 | 75 %
+ 1 Cztery kolana zagruntowano przed kontrolą spoin. Dwa mają otwarte pory pod gruntem. | Uzgodniona kolejność kontroli | Usunąć grunt, naprawić, skontrolować, malować ponownie | Otwarte
+ 2 Zacieki w warstwie nawierzchniowej na trzech sekcjach, do 420 µm. | Specyfikacja malarska | Zeszlifować i pomalować ponownie | Otwarte
+ 3 Sekcja C-05: otwory kołnierza obrócone o pół podziałki. | Rysunek | Odciąć kołnierz i przyspawać we właściwym położeniu | Otwarte
+ 4 Ostre krawędzie na sześciu wycięciach. | Specyfikacja malarska, przygotowanie krawędzi | Zaokrąglić krawędzie przed gruntowaniem | Otwarte
+ 5 Wszystkie 24 sekcje grupy A policzone, zmierzone i oznaczone. | Rysunki, lista części | Brak | Przyjęte
+ 5. Weryfikacja oferenta: wytwórca kolektorów rurowych
+ Wynik: Odpowiedni, pod trzema warunkami. Wytwórca może wykonać ten wyrób. Warunki 1 do 3 trzeba wpisać do zamówienia przed podpisaniem.
+ Rodzaj: Audyt dostawcy przed zamówieniem
+ Wyrób: Planowane zamówienie: 20 kolektorów rozdzielczych z odgałęzieniami, 1.4307
+ Wymagania: Projekt zamówienia, EN 13480, EN ISO 3834-3
+ Zakres: Dokumenty spawalnicze, spawacze, wyposażenie, identyfikowalność, jeden kolektor w produkcji
+ Wyposażenie: Latarka, lusterko inspekcyjne, spoinomierz
+ Obszar | Co stwierdziliśmy | Ocena
+ Technologie spawania | WPQR obejmują materiał. Grubość ścianki poniżej 3 mm nie jest objęta | Warunek 1
+ Spawacze | 9 spawaczy. U 2 brak półrocznego potwierdzenia | Warunek 2
+ Kontrola w produkcji | Zadziory w otworach odgałęzień nie są wykrywane na czas | Warunek 3
+ Identyfikowalność | 3 części prześledzone od regału do atestu bez luk | Dobrze
+ Wyposażenie i magazyn | Stal nierdzewna i węglowa rozdzielone, spoiwo suche | Dobrze
+ 1 Brak WPQR dla grubości poniżej 3 mm. Zamówienie obejmuje odgałęzienia 2 mm. | EN ISO 15614-1 | Zakwalifikować technologię przed rozpoczęciem produkcji | Otwarte
+ 2 Świadectwa dwóch spawaczy bez potwierdzenia za ostatnie sześć miesięcy. | EN ISO 9606-1 | Potwierdzić lub powtórzyć egzamin, do tego czasu nie dopuszczać do prac | Otwarte
+ 3 Zadziory w 4 z 20 sprawdzonych otworów odgałęzień na kolektorze w produkcji. | Czystość wewnętrzna | Dodać kontrolę każdego otworu przed spawaniem odgałęzienia | Otwarte
+ 4 NDT zlecane na zewnątrz. Okazano ważne certyfikaty laboratorium. | EN ISO 9712 | Brak | Przyjęte
+ 6. Nadzór tygodniowy: rama do podnoszenia offshore
+ Wynik: Prace trwają, jeden punkt wstrzymania. Belki główne są pospawane. Sekcji skrzynkowej nie wolno zamknąć, dopóki spoiny wewnętrzne nie zostaną zbadane, a raporty przyjęte.
+ Rodzaj: Przedstawiciel klienta u wytwórcy, raport tygodniowy
+ Wyrób: Spawana rama do podnoszenia, S355, blachy 20 do 60 mm
+ Wymagania: DNV-OS-C401, specyfikacja klienta, ITP
+ Zakres: Materiał, podgrzewanie, spawanie, wymiary, terminy NDT
+ Wyposażenie: Pirometr, suwmiarka cyfrowa, spoinomierz
+ Zespół | Złożenie | Spawanie | NDT | Uwagi
+ Belki główne | 100 % | 100 % | 60 % | Zgodnie z planem
+ Sekcja skrzynkowa | 100 % | 40 % | 0 % | Punkt wstrzymania przed zamknięciem
+ Ucha | 50 % | 0 % | 0 % | Czekają na obróbkę
+ 1 Podgrzanie 75 °C przy krawędzi blachy na złączu 60 mm. WPS wymaga co najmniej 100 °C. | WPS | Spawanie wstrzymane, ponowne podgrzanie, przed wznowieniem zmierzono 115 °C | Zamknięte
+ 2 MT dwóch spoin wykonane 31 godzin po spawaniu. Projekt wymaga 48 godzin. | DNV-OS-C401, specyfikacja klienta | Powtórzyć badanie po 48 godzinach, unieważnić pierwszy raport | Otwarte
+ 3 Nieczytelny numer wytopu na 1 z 22 sprawdzonych blach. | Identyfikowalność materiału | Blacha odłożona do czasu potwierdzenia jej tożsamości | Otwarte
+ 4 Kąt rowka 52° na jednym uchu. Rysunek wymaga 60°. | Rysunek, WPS | Poprawiony przez szlifowanie i zmierzony ponownie | Zamknięte
+ 5 Sekcję skrzynkową przygotowano do zamknięcia bez raportów NDT. | ITP, punkt wstrzymania | Punkt wstrzymania potwierdzony z wytwórcą na piśmie | Otwarte
+ 7. Udział w próbie ciśnieniowej: rurociąg gorącej wody
+ Wynik: Pozytywny po powtórzeniu próby. Pierwszą próbę przerwano, bo ciśnienie spadało. Po dokręceniu dławnicy zaworu utrzymano 23,0 bar przez 30 minut bez przecieków.
+ Rodzaj: Udział jako świadek próby hydrostatycznej
+ Wyrób: Rurociąg gorącej wody, P235GH, DN 50 do DN 150, PS 16 bar
+ Wymagania: EN 13480-5, plan próby wytwórcy
+ Zakres: Przygotowanie, próba, kontrola spoin i połączeń, protokół
+ Wyposażenie: Własny manometr kontrolny 0 do 40 bar, klasa 0,6, ważna kalibracja
+ Etap | Ciśnienie | Czas | Obserwacja
+ Pierwsza próba | 23,0 do 22,6 bar | 10 min | Przerwana, przeciek na dławnicy zaworu
+ Powtórzona próba, 50 % | 11,5 bar | 5 min | Bez przecieków
+ Powtórzona próba, pełne ciśnienie | 23,0 bar | 30 min | Ciśnienie stabilne
+ Kontrola spoin | 16,0 bar | Do zakończenia | Bez przecieków i odkształceń
+ 1 Spadek ciśnienia o 0,4 bar w pierwszych 10 minutach. | EN 13480-5, szczelność | Dokręcono dławnicę jednego zaworu, próbę powtórzono | Zamknięte
+ 2 Najwyższy punkt bez odpowietrzenia. W rurociągu było powietrze. | Plan próby, odpowietrzenie | Odpowietrznik założony przed powtórzeniem próby | Zamknięte
+ 3 Dwa manometry różniły się o 0,1 bar. | Plan próby | W granicach dokładności manometrów | Przyjęte
+ 4 W protokole brakowało numerów seryjnych manometrów. | EN 13480-5, protokół próby | Uzupełniono przed podpisem | Zamknięte
+ 5 Rurociąg nieodwodniony po próbie. Na budowie możliwy mróz. | Plan próby | Odwodnić i osuszyć, przesłać potwierdzenie | Otwarte
 
 ## Mapa: dokąd jeździmy i gdzie już pracowaliśmy | SpecVisit
 URL: https://specvisit.com/pl/zasieg/
@@ -3332,7 +3491,7 @@ Zasięg i miejsca realizacji
  Ile wcześniej trzeba zarezerwować termin?
  Im wcześniej, tym lepiej. Przy locie tydzień wystarcza zwykle na rozsądną cenę biletu.
 
-## Doświadczenie i zdjęcia z inspekcji | SpecVisit
+## Doświadczenie i inspekcje | SpecVisit
 URL: https://specvisit.com/pl/doswiadczenie/
 
 Doświadczenie: po stronie wykonawcy i klienta
@@ -3375,40 +3534,23 @@ Doświadczenie: po stronie wykonawcy i klienta
  Technologia i spawacze
  Sprawdzamy, czy kwalifikacje spawaczy obejmują złącza przewidziane w projekcie. Wskazujemy braki oraz zakres potrzebnych prób.
  EN ISO 3834: wymagania jakości dla spawania 
- Zdjęcia z inspekcji
- Zdjęcia z realizacji, bez nazw firm i numerów projektów. Kliknięcie powiększa zdjęcie.
- Łukowa rama stalowa przenoszona suwnicą w hali wytwórni, Włochy.
- Namiot spawalniczy na styku dźwigarów przy montażu mostu, Norwegia.
- Walcowanie blach na segmenty monopali, Holandia.
- Spawanie styku dźwigara w namiocie na nocnej zmianie, Norwegia.
- Szlifowanie spoin dużej konstrukcji spawanej przed badaniami NDT.
- Filary i stalowy dźwigar mostu nad doliną, Norwegia.
- Segmenty monopali w hali, widok wzdłuż osi.
- Stężenia między dźwigarami mostu, widok od spodu.
- Zapis parametrów z pamięci spawarki: prąd, napięcie i energia, porównane z WPS.
- Kąt rowka 60° sprawdzany szablonem przed spawaniem.
- Pomiar temperatury podgrzewania wstępnego pirometrem przy spoinie.
- Numer wytopu na blasze porównany z atestem 3.1.
- Pomiar spoiny pachwinowej szablonem.
- Skid z rurociągami i aparaturą w czasie odbioru FAT.
- Spoina czołowa środnika dźwigara mostowego, Norwegia.
- Badanie UT spoiny obwodowej monopala.
- Badanie ultradźwiękowe (UT) spoiny wzdłużnej.
- Hala wytwórni monopali.
- Spoina wzdłużna płaszcza po szlifowaniu.
- Manometr w czasie próby ciśnieniowej rurociągu, Niemcy.
- Błony RT z opisem spoin.
- Wnętrze kotła przy montażu rurociągów.
- Plac wytwórni konstrukcji offshore we Włoszech.
- Element konstrukcji offshore na hali, przed spawaniem.
- Estakada rurowa elektrociepłowni zimą.
- Rurociąg z zaworem na estakadzie, po malowaniu.
- Komin i schody po montażu.
- Instalacja w hali, między rusztowaniami.
- Światło z boku pokazuje na spoinie to, czego nie widać z góry.
- Pory na powierzchni spoiny. Miarka pokazuje, który odcinek naprawić.
- Spoina z numerem. Od niego zaczyna się dokumentacja.
- Rdza i odpryski. Przed malowaniem muszą zniknąć.
+ Sceny z inspekcji
+ Obrazy wygenerowane przez AI, pokazują sceny z naszych rzeczywistych inspekcji. Nie publikujemy zdjęć od naszych klientów. Kliknięcie powiększa obraz.
+ Położenie króćców na kolektorze porównane z rysunkiem.
+ Kontrola wizualna trudno dostępnej spoiny lusterkiem i latarką.
+ Udział w próbie ciśnieniowej, zza ogrodzenia.
+ Łukowa rama stalowa przenoszona suwnicą.
+ Grań spoiny sprawdzana endoskopem.
+ Spoina węzła rurowego przed badaniami NDT.
+ Namiot spawalniczy na styku dźwigarów mostu.
+ Kontrola poziomu kołnierza przed odbiorem.
+ Pomiar grubości powłoki przy kołnierzu.
+ Badanie MT wykonywane przez laboratorium, w obecności inspektora klienta.
+ Walcowanie blach na segmenty monopali.
+ Przygotowanie krawędzi segmentu monopala.
+ Błony RT porównywane z raportem laboratorium.
+ Spawanie styku dźwigara w namiocie.
+ Obchód estakady rurociągów przed przekazaniem.
  Typowe przyczyny wstrzymania dostawy
  Sytuacje z inspekcji u wytwórców.
  Nowe stanowisko rusza, zanim ktoś sprawdzi parametry.

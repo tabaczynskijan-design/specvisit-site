@@ -10,7 +10,8 @@
 - Prices (net): document review €250–450; inspection day in Poland €550–750 including travel up to 150 km from Kraków; abroad €750–950 per day plus travel; pressure test witness from €390; welder tests from €150 per welder; supplier or bidder audit from €550; surveillance of a whole order €1,490–2,490.
 - Coverage: whole of Poland; by car to Germany, Czechia, Slovakia, Austria and Hungary; by direct flight from Kraków to Italy, the Netherlands, Belgium, Denmark, Norway, Sweden, Finland, the Baltic states, Romania, Bulgaria and others.
 - Experience since 2017: steel fabrication in Poland; boilers and piping near Halle and Leipzig, Germany (2023, contractor side); steel bridges in Porsgrunn and Bergen, Norway (2023-2024, contractor side); power plant piping to PED in Bydgoszcz, Poland (2024-2025, welding coordinator for a subcontractor to the main contractor); client representative for offshore wind structures and monopiles to DNV near Bergamo, Italy, and at Maasvlakte, Netherlands (2025-2026); EN 1090 implementation and audits (Zabrze, Panowice); welding wire claim (Poprad, Slovakia) and new wire trials (Bistrița, Romania); site piping weld inspection (Ploiești); skid fabrication inspection (Varna); offshore crane structures at a shipyard (Trieste); inspection of steel structures delivered from China (Tapolca, Hungary).
-- Sample reports (anonymised, from real inspections): https://specvisit.com/sample-inspection-reports/ and PDF https://specvisit.com/files/SpecVisit-Sample-Reports-EN.pdf
+- Sample reports (7 examples with fictional data and AI-generated images): https://specvisit.com/sample-inspection-reports/ and PDF https://specvisit.com/files/SpecVisit-Sample-Reports-EN.pdf
+- Images: The images on this site are AI-generated. They show scenes from our real inspections. We do not publish photos from our clients.
 - Education: engineer in foundry and welding engineering (AGH University of Krakow, Wrocław University of Science and Technology); IWE diploma from Gliwice (2023).
 - Business: Jan Tabaczyński, SpecVisit, ul. Piaskowa 12, 64-300 Nowy Tomyśl, Poland, tax ID (NIP) 7882029900. Inspections start from Kraków.
 - Contact and quote: https://specvisit.com/contact/ (German: https://specvisit.com/de/kontakt/)
@@ -40,9 +41,9 @@ Full text of the main pages: https://specvisit.com/llms-full.txt
 - [Piping inspection checklist (Word)](https://specvisit.com/piping-inspection-checklist/): Checklist for accepting piping at the supplier: documents, welds, testing, flanges, pressure test and shipping. Twenty points, Word file to print.
 - [Pressure test report template (Word)](https://specvisit.com/pressure-test-report-template/): Pressure test report template for piping or vessels with a filled-in example: pressure, hold time, gauges, course and result. Word download.
 - [Weld log template in Excel with NDT percentage](https://specvisit.com/weld-log-template/): Free weld log in Excel. It works out the NDT percentage, also for each welder, and warns you when a test was done too soon after welding.
-- [Sample inspection report: FAT of a stainless steel skid](https://specvisit.com/sample-inspection-reports/): A sample report from our inspection: FAT of a stainless steel skid. Findings, requirements, actions and status.
+- [7 sample inspection reports: FAT, pressure test, pre-shipment](https://specvisit.com/sample-inspection-reports/): Seven sample reports for suppliers of piping, skids, ducts and steel structures: result, findings, requirement, action and status. PDF download.
 - [Map: where we travel and where we have worked](https://specvisit.com/coverage/): Welding inspector based in Kraków. By car to Germany, Czechia, Slovakia, Austria and Hungary, by air wherever Kraków has a direct flight. Map of past work.
-- [Experience and inspection photos](https://specvisit.com/experience/): SpecVisit inspector on the contractor and client side: boilers and piping in Germany, bridges in Norway, PED piping in Bydgoszcz, offshore in Italy and the Netherlands. Inspection photos.
+- [Experience and inspections](https://specvisit.com/experience/): SpecVisit inspector on the contractor and client side: boilers and piping in Germany, bridges in Norway, PED piping in Bydgoszcz, offshore in Italy and the Netherlands. 
 - [Contact and quote](https://specvisit.com/contact/): Ask for a welding inspection or a document review at a supplier in Poland. Send the town, product and date and get a price before you book.
 - [Privacy policy](https://specvisit.com/privacy/): What data the SpecVisit form collects, why, how long we keep it, who processes it and what rights you have.
 
@@ -69,9 +70,9 @@ Full text of the main pages: https://specvisit.com/llms-full.txt
 - [Lista kontrolna odbioru rurociągu (Word)](https://specvisit.com/pl/lista-kontrolna-odbioru-rurociagu/): Wzór listy kontrolnej do odbioru rurociągu u dostawcy: dokumenty, spoiny, badania, kołnierze, próba i wysyłka. Dwadzieścia punktów, Word do druku.
 - [Protokół próby ciśnieniowej: wzór (Word)](https://specvisit.com/pl/protokol-proby-cisnieniowej-wzor/): Wzór protokołu próby ciśnieniowej rurociągu lub zbiornika z wypełnionym przykładem: ciśnienie, czas, manometry, przebieg i wynik. Word do pobrania.
 - [Dziennik spawania i lista spoin: wzór Excel](https://specvisit.com/pl/dziennik-spawania-wzor/): Darmowy dziennik spawania w Excelu. Liczy procent badań NDT, także dla każdego spawacza, i ostrzega, gdy badanie zrobiono za wcześnie po spawaniu.
-- [Przykładowy raport z inspekcji: odbiór FAT skidu](https://specvisit.com/pl/przykladowe-raporty-z-inspekcji/): Przykładowy raport z naszej inspekcji: odbiór FAT skidu ze stali nierdzewnej. Ustalenia, wymagania, działania i status.
+- [7 przykładowych raportów z inspekcji: FAT, próba ciśnieniowa, wysyłka](https://specvisit.com/pl/przykladowe-raporty-z-inspekcji/): Siedem przykładowych raportów z kontroli rurociągów, skidów, kanałów i konstrukcji: wynik, ustalenia, wymaganie, działanie i status. PDF do pobrania.
 - [Mapa: dokąd jeździmy i gdzie już pracowaliśmy](https://specvisit.com/pl/zasieg/): Inspektor spawalniczy z Krakowa. Samochodem do Niemiec, Czech, Słowacji, Austrii i na Węgry, samolotem tam, dokąd lata się z Krakowa. Mapa realizacji.
-- [Doświadczenie i zdjęcia z inspekcji](https://specvisit.com/pl/doswiadczenie/): Inspektor SpecVisit po stronie wykonawcy i klienta: kotły i rurociągi w Niemczech, mosty w Norwegii, rurociągi PED w Bydgoszczy, offshore we Włoszech i w Holandii. Zdjęcia z inspekcji.
+- [Doświadczenie i inspekcje](https://specvisit.com/pl/doswiadczenie/): Inspektor SpecVisit po stronie wykonawcy i klienta: kotły i rurociągi w Niemczech, mosty w Norwegii, rurociągi PED w Bydgoszczy, offshore we Włoszech i w Holandii. 
 - [Kontakt i wycena](https://specvisit.com/pl/kontakt/): Zapytaj o inspekcję spawalniczą lub kontrolę dokumentów u dostawcy w Polsce. Podaj miejscowość, wyrób i termin, a cenę poznasz przed decyzją.
 - [Polityka prywatności](https://specvisit.com/pl/polityka-prywatnosci/): Jakie dane zbiera formularz SpecVisit, po co, jak długo je przechowujemy, kto je przetwarza i jakie masz prawa.
 
@@ -98,22 +99,22 @@ Full text of the main pages: https://specvisit.com/llms-full.txt
 - [Checkliste Rohrleitungsabnahme (Word)](https://specvisit.com/de/checkliste-rohrleitungsabnahme/): Checkliste für die Abnahme von Rohrleitungen beim Lieferanten: Dokumente, Nähte, Prüfungen, Flansche, Druckprüfung, Versand. Zwanzig Punkte, Word.
 - [Druckprüfprotokoll: Muster (Word)](https://specvisit.com/de/druckpruefprotokoll-muster/): Muster für das Druckprüfprotokoll von Rohrleitungen oder Behältern mit ausgefülltem Beispiel: Druck, Haltezeit, Manometer, Verlauf, Ergebnis.
 - [Schweißnahtliste in Excel mit ZfP-Umfang](https://specvisit.com/de/schweissnahtliste-muster/): Kostenlose Schweißnahtliste in Excel. Sie berechnet den ZfP-Umfang, auch je Schweißer, und warnt, wenn zu früh nach dem Schweißen geprüft wurde.
-- [Beispielbericht: Werksabnahme (FAT) eines Edelstahl-Skids](https://specvisit.com/de/beispielberichte-inspektion/): Ein Beispielbericht aus unserer Inspektion: Werksabnahme eines Edelstahl-Skids. Feststellungen, Anforderungen, Maßnahmen und Status.
+- [7 Beispielberichte: Werksabnahme, Druckprüfung, Versandkontrolle](https://specvisit.com/de/beispielberichte-inspektion/): Sieben Beispielberichte zu Rohrleitungen, Skids, Kanälen und Stahlbau: Ergebnis, Feststellungen, Anforderung, Maßnahme und Status. PDF-Download.
 - [Karte: Einsatzgebiet und bisherige Einsätze](https://specvisit.com/de/einsatzgebiet/): Schweißinspektor aus Krakau. Mit dem Auto nach Deutschland, Tschechien, Slowakei, Österreich, Ungarn, sonst per Direktflug ab Krakau. Karte der Einsätze.
-- [Erfahrung und Inspektionsfotos](https://specvisit.com/de/erfahrung/): SpecVisit-Prüfer auf Auftragnehmer- und Kundenseite: Kessel und Rohrleitungen in Deutschland, Brücken in Norwegen, DGRL-Rohrleitungen in Bydgoszcz, Offshore in Italien und den Niederlanden. Inspektionsfotos.
+- [Erfahrung und Inspektionen](https://specvisit.com/de/erfahrung/): SpecVisit-Prüfer auf Auftragnehmer- und Kundenseite: Kessel und Rohrleitungen in Deutschland, Brücken in Norwegen, DGRL-Rohrleitungen in Bydgoszcz, Offshore in Italien und den Niederlanden. 
 - [Kontakt und Angebot](https://specvisit.com/de/kontakt/): Schweißtechnische Inspektion oder Dokumentenprüfung bei einem Lieferanten in Polen anfragen. Ort, Produkt und Termin genügen für einen Preis.
 - [Datenschutzerklärung](https://specvisit.com/de/datenschutz/): Welche Daten das Formular von SpecVisit erfasst, wozu, wie lange wir sie speichern, wer sie verarbeitet und welche Rechte Sie haben.
 
 ## Dansk
 
 - [Svejseinspektion og leverandørtilsyn i Polen og resten af Europa](https://specvisit.com/da/): Vi repræsenterer dig hos producenten. Vi kontrollerer svejsninger, følger produktionen og overværer prøvninger. Samme dag får du en rapport med billeder.
-- [To rapporter fra leverandørbesøg](https://specvisit.com/da/eksempelrapporter/): Kunde, producent og projekt er anonymiseret. Begge rapporter kan hentes på engelsk.
+- [7 eksempelrapporter: FAT, trykprøvning, kontrol før afsendelse](https://specvisit.com/da/eksempelrapporter/): Syv eksempelrapporter fra leverandørinspektioner: resultat, fund, krav, handling og status. Hent alle på engelsk som PDF.
 - [Forespørgsel om inspektion](https://specvisit.com/da/kontakt/): Beskriv produktet, stedet og tidspunktet. Vi bekræfter omfang, pris og ledige datoer pr. e-mail på engelsk eller polsk.
 - [Sådan behandler vi dine oplysninger](https://specvisit.com/da/privatliv/): Privatlivspolitik.
 
 ## Nederlands
 
 - [Lasinspectie en leveranciersinspectie in Polen en de rest van Europa](https://specvisit.com/nl/): Wij vertegenwoordigen u bij de fabrikant. We controleren het laswerk, volgen de productie en wonen beproevingen bij. Nog dezelfde dag ontvangt u een rapport met foto’s.
-- [Twee rapporten van leveranciersinspecties](https://specvisit.com/nl/voorbeeldrapporten/): Gegevens van klant, fabrikant en project zijn verwijderd. Beide volledige rapporten zijn beschikbaar in het Engels.
+- [7 voorbeeldrapporten: FAT, drukproef, controle vóór verzending](https://specvisit.com/nl/voorbeeldrapporten/): Zeven voorbeeldrapporten van leveranciersinspecties: resultaat, bevindingen, eis, actie en status. Download alles in het Engels als pdf.
 - [Een inspectie aanvragen](https://specvisit.com/nl/contact/): Beschrijf het product, de locatie en de gewenste datum. U ontvangt per e-mail een voorstel in het Engels of Pools.
 - [Hoe we uw gegevens verwerken](https://specvisit.com/nl/privacy/): Privacyverklaring.
