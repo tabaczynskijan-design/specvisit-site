@@ -134,7 +134,7 @@ Inspection at your supplier in Poland
  Want us to check whether your order covers this? Get in touch 
  What it costs
  A day at the supplier within 150 km of Kraków
- from €550 Travel, visual testing of the agreed welds and the report within 48 hours included.
+ from €550 Travel, visual testing of the agreed welds, a summary the same day and the report within 48 hours included.
  Longer trips
  from €750 All of Poland. Travel to the coast is quoted separately.
  Net prices. We confirm scope and price before we travel.
@@ -146,7 +146,7 @@ Inspection at your supplier in Poland
  Which regions do you cover?
  All of Poland. We are based in Kraków, close to Silesia. Travel to the coast is quoted separately.
  What do we not do?
- We do not issue notified body certificates and do not perform RT or UT. We can prepare the documents, and we check the test extent and the lab reports.
+ We do not issue notified body certificates and do not perform RT, UT, MT or PT ourselves; a laboratory does. We can prepare the documents, and we check the test extent and the lab reports.
 
 ## PED 2014/68/EU: categories, modules, welding requirements | SpecVisit
 URL: https://specvisit.com/ped-pressure-equipment-directive-categories/
@@ -756,7 +756,7 @@ Offshore welding inspection to DNV rules
 URL: https://specvisit.com/pre-shipment-inspection-poland/
 
 Pre-shipment inspection in Poland
- Before loading we verify four conditions: NCRs closed, everything on the packing list present, every item marked and protection suited to the transport. We release the shipment only when all four are met.
+ Before loading we verify four conditions: NCRs closed, everything on the packing list present, every item marked and protection suited to the transport. We release only the items that meet all four. You decide about the rest.
  Ask for a quote Inspection points
  1 Pipe ends
  Capped and dry. Spot check of the inside with a cap removed.
@@ -1917,7 +1917,7 @@ Inspekcja u Twojego dostawcy w Polsce
  Chcesz, żebyśmy sprawdzili, czy Twoje zamówienie to obejmuje? Napisz 
  Ile to kosztuje
  Dzień u dostawcy do 150 km od Krakowa
- od 550 € Z dojazdem, badaniem wizualnym uzgodnionych spoin i raportem w 48 godzin.
+ od 550 € Z dojazdem, badaniem wizualnym uzgodnionych spoin, podsumowaniem tego samego dnia i raportem do 48 godzin.
  Dalsze wyjazdy
  od 750 € Cała Polska. Dojazd na Wybrzeże wyceniamy osobno.
  Ceny netto. Zakres i cenę potwierdzamy, zanim wyjedziemy.
@@ -1929,7 +1929,7 @@ Inspekcja u Twojego dostawcy w Polsce
  Jakie regiony obsługujecie?
  Całą Polskę. Siedziba w Krakowie, Śląsk jest blisko. Dojazd na Wybrzeże wyceniamy osobno.
  Czego nie robimy?
- Nie wydajemy certyfikatów jednostki notyfikowanej i nie wykonujemy badań RT ani UT. Możemy przygotować dokumenty, a zakres badań i raporty laboratorium sprawdzamy.
+ Nie wydajemy certyfikatów jednostki notyfikowanej i nie wykonujemy sami badań RT, UT, MT ani PT; robi je laboratorium. Możemy przygotować dokumenty, a zakres badań i raporty laboratorium sprawdzamy.
 
 ## PED 2014/68/UE: kategorie, moduły, wymagania dla spawania | SpecVisit
 URL: https://specvisit.com/pl/dyrektywa-ped-kategorie-wymagania/
@@ -2539,7 +2539,7 @@ Inspekcja spawania offshore według przepisów DNV
 URL: https://specvisit.com/pl/kontrola-przed-wysylka/
 
 Kontrola przed wysyłką u dostawcy
- Przed załadunkiem weryfikujemy cztery warunki: zamknięte niezgodności, kompletność według listy pakowej, oznaczenie każdego elementu i zabezpieczenie dobrane do transportu. Zwolnienie do wysyłki wystawiamy dopiero po ich spełnieniu.
+ Przed załadunkiem weryfikujemy cztery warunki: zamknięte niezgodności, kompletność według listy pakowej, oznaczenie każdego elementu i zabezpieczenie dobrane do transportu. Zwalniamy tylko pozycje, które spełniają wszystkie cztery. O reszcie decydujesz Ty.
  Zapytaj o wycenę Punkty kontroli
  1 Końce rur
  Zaślepione i suche. Kontrola wyrywkowa wnętrza po zdjęciu zaślepki.
