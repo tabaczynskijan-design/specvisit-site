@@ -1763,7 +1763,14 @@ Experience: on the contractor and the client side
  Plate rolling for monopile cans.
  Edge preparation of a monopile can.
  RT films compared with the laboratory report.
- Welding a girder splice inside the tent.
+ Bolted joint of a girder checked after tightening.
+ Scratch on a flange sealing face, found before shipment.
+ Hydraulic unit with capped connections, checked before the crate is closed.
+ Bracing between bridge girders, seen from below.
+ Coating thickness measured next to a stiffener.
+ Orbital weld on a stainless steel pipe.
+ Overhead welding of a girder flange.
+ End of a stiffener weld marked for correction.
  Walkdown of a pipe rack before handover.
  Common reasons a delivery is stopped
  Situations from inspections at manufacturers.
@@ -3549,7 +3556,14 @@ Doświadczenie: po stronie wykonawcy i klienta
  Walcowanie blach na segmenty monopali.
  Przygotowanie krawędzi segmentu monopala.
  Błony RT porównywane z raportem laboratorium.
- Spawanie styku dźwigara w namiocie.
+ Kontrola połączenia śrubowego dźwigara po dokręceniu.
+ Rysa na przylgni kołnierza, wykryta przed wysyłką.
+ Agregat hydrauliczny z zaślepionymi przyłączami, kontrola przed zamknięciem skrzyni.
+ Stężenia między dźwigarami mostu, widok od spodu.
+ Pomiar grubości powłoki przy żebrze.
+ Spoina orbitalna na rurze ze stali nierdzewnej.
+ Spawanie pasa dźwigara w pozycji pułapowej.
+ Zakończenie spoiny żebra zaznaczone do poprawy.
  Obchód estakady rurociągów przed przekazaniem.
  Typowe przyczyny wstrzymania dostawy
  Sytuacje z inspekcji u wytwórców.
