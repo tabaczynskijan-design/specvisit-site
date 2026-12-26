@@ -22,7 +22,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 
 ## English
 
-- [One-day supplier inspection, report within 48 hours](https://specvisit.com/): We visit your supplier for you: production status, pre-shipment check, pressure tests, documents. Summary the same day, full report within 48 hours. From €550/day.
+- [Welding and supplier inspection in Poland](https://specvisit.com/): Welding engineer (IWE) visits your supplier for you: welds, pre-shipment check, pressure tests, documents. Summary same day, report within 48 h. From €550/day.
 - [Supplier inspection in Poland: how it works and what it costs](https://specvisit.com/supplier-inspection-poland/): One-day inspection at your supplier in Poland: welds, dimensions and documents, report within 48 hours. From €550 including travel within 150 km of Kraków.
 - [PED 2014/68/EU: categories, modules, welding requirements](https://specvisit.com/ped-pressure-equipment-directive-categories/): When equipment falls under the PED, how to find category I–IV, which conformity assessment module applies and what Annex I requires for welding, NDT, tests and certificates.
 - [EN 13480: NDT extent, pressure test, piping documents](https://specvisit.com/en-13480-piping-ndt-pressure-test/): EN 13480-5 table 8.2-1: VT, MT/PT and RT/UT extent by category and material group. Hydrostatic test, PWHT, WPQR and final documents.
@@ -32,7 +32,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 - [EN ISO 3834: welding quality requirements, parts 2–4](https://specvisit.com/en-iso-3834-welding-quality-requirements/): What EN ISO 3834-2, -3 and -4 cover, which part EN 13480, EN 13445 and EN 1090-2 require, what we check in a welding audit and the usual gaps.
 - [NDT reports: what a VT, PT, MT, UT, RT report must contain](https://specvisit.com/ndt-report-review/): What a VT, PT, MT, UT and RT report should contain and how we review reports at the manufacturer before documents start going back and forth. NDT witness with a level 3 inspector.
 - [Offshore welding inspection to DNV-OS-C401](https://specvisit.com/offshore-welding-inspection/): Inspection categories and NDT extent in DNV-OS-C401, the 48-hour wait before testing, consumable approval and what a weekly inspector checks at the fabricator.
-- [Pre-shipment inspection in Poland: checklist](https://specvisit.com/pre-shipment-inspection-poland/): What to check before the truck leaves a Polish supplier: marking, packing list, corrosion protection, open findings and loading, with a clause for your order.
+- [Pre-shipment inspection in Poland: checklist](https://specvisit.com/pre-shipment-inspection-poland/): What to check before the truck leaves a Polish supplier: marking, packing list, corrosion protection, open findings and loading, and what to agree beforehand.
 - [PED category, EXC class and NDT calculator](https://specvisit.com/requirements-check/): Free check for piping, vessels and steel structures: PED category, EXC2 or EXC3, NDT percentage, number of welds to test and the documents to ask for.
 - [PED calculator and guide to Directive 2014/68/EU](https://specvisit.com/ped-category-calculator/): PED category in seconds plus a practical guide: SEP and exclusions, assemblies, notified bodies, hazard analysis, CE marking, documents and inspection scope. With worked examples.
 - [Templates: inspection report, NCR, ITP, release](https://specvisit.com/templates/): Free templates for welding inspection: inspection report, NCR, inspection and test plan (ITP), release note and weld log. Word and Excel.
@@ -51,7 +51,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 
 ## Polski
 
-- [Inspekcja u dostawcy w jeden dzień, raport do 48 godzin](https://specvisit.com/pl/): Jedziemy do Twojego dostawcy zamiast Twojego specjalisty: status produkcji (expediting), kontrola przed wysyłką z listą pakową, próby ciśnieniowe, skidy, dokumentacja. Polska i Europa, z Krakowa.
+- [Inspekcje spawalnicze i odbiory u dostawców](https://specvisit.com/pl/): Inżynier spawalnik (IWE) jedzie do dostawcy za Ciebie: spoiny, kontrola przed wysyłką, próby, dokumenty. Podsumowanie tego samego dnia, raport do 48 h. Od 550 €.
 - [Inspekcja u dostawcy w Polsce: jak to działa i ile kosztuje](https://specvisit.com/pl/inspekcja-u-dostawcy-w-polsce/): Jednodniowa inspekcja u dostawcy w Polsce: spoiny, wymiary i dokumenty, raport w 48 godzin. Od 550 € z dojazdem do 150 km od Krakowa.
 - [PED 2014/68/UE: kategorie, moduły, wymagania dla spawania](https://specvisit.com/pl/dyrektywa-ped-kategorie-wymagania/): Kiedy urządzenie podlega PED, jak ustalić kategorię I–IV, który moduł oceny zgodności i co załącznik I wymaga od spawania, NDT, prób i atestów.
 - [EN 13480: zakres NDT, próba i dokumenty rurociągów](https://specvisit.com/pl/en-13480-rurociagi-ndt-proba/): EN 13480-5 tablica 8.2-1: zakres VT, MT/PT i RT/UT według kategorii i grupy materiału. Próba hydrauliczna, PWHT, WPQR i dokumentacja końcowa.
@@ -80,7 +80,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 
 ## Deutsch
 
-- [Lieferanteninspektion an einem Tag, Bericht in 48 Stunden](https://specvisit.com/de/): Wir fahren für Sie zum Lieferanten: Fertigungsstand, Versandkontrolle, Druckprüfung, Unterlagen. Zusammenfassung am selben Tag, Bericht in 48 Stunden. Ab 550 €/Tag.
+- [Schweißinspektion beim Lieferanten in Polen](https://specvisit.com/de/): Schweißingenieur (IWE) fährt für Sie zum Lieferanten: Nähte, Versandkontrolle, Druckprüfung, Unterlagen. Am selben Tag Kurzbericht, Bericht in 48 h. Ab 550 €.
 - [Lieferanteninspektion in Polen: Ablauf und Kosten](https://specvisit.com/de/lieferanteninspektion-polen/): Eintägige Inspektion bei Ihrem Lieferanten in Polen: Nähte, Maße und Unterlagen, Bericht in 48 Stunden. Ab 550 € inklusive Anfahrt bis 150 km von Krakau.
 - [DGRL 2014/68/EU: Kategorien, Module, Schweißen](https://specvisit.com/de/druckgeraeterichtlinie-dgrl-kategorien/): Wann ein Gerät unter die DGRL fällt, wie man die Kategorie I–IV bestimmt, welches Modul gilt und was Anhang I für Schweißen, ZfP, Prüfungen und Zeugnisse fordert.
 - [EN 13480: ZfP-Umfang, Druckprüfung, Dokumente](https://specvisit.com/de/en-13480-rohrleitungen-zfp-druckpruefung/): EN 13480-5 Tabelle 8.2-1: Umfang von VT, MT/PT und RT/UT nach Kategorie und Werkstoffgruppe. Wasserdruckprüfung, PWHT, WPQR und Enddokumentation.
