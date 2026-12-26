@@ -1750,28 +1750,18 @@ Experience: on the contractor and the client side
  EN ISO 3834: quality requirements for welding 
  Inspection scenes
  AI-generated images of scenes from our real inspections. We do not publish photos from our clients. Click to enlarge.
- Nozzle position on a header compared with the drawing.
  Visual inspection of a hard-to-reach weld with a mirror and torch.
  Pressure test witnessed from outside the barrier.
- Curved steel frame lifted by the overhead crane.
  Weld root checked with an endoscope.
  Weld of a tubular joint before NDT.
- Welding tent over a bridge girder splice.
- Flange levelness checked before acceptance.
- Coating thickness measured next to a flange.
  Magnetic testing by the laboratory, witnessed for the client.
- Plate rolling for monopile cans.
  Edge preparation of a monopile can.
- RT films compared with the laboratory report.
  Bolted joint of a girder checked after tightening.
  Scratch on a flange sealing face, found before shipment.
  Hydraulic unit with capped connections, checked before the crate is closed.
  Bracing between bridge girders, seen from below.
  Coating thickness measured next to a stiffener.
  Orbital weld on a stainless steel pipe.
- Overhead welding of a girder flange.
- End of a stiffener weld marked for correction.
- Walkdown of a pipe rack before handover.
  Common reasons a delivery is stopped
  Situations from inspections at manufacturers.
  A new welding station starts before anyone checks the parameters.
@@ -3543,28 +3533,18 @@ Doświadczenie: po stronie wykonawcy i klienta
  EN ISO 3834: wymagania jakości dla spawania 
  Sceny z inspekcji
  Obrazy wygenerowane przez AI, pokazują sceny z naszych rzeczywistych inspekcji. Nie publikujemy zdjęć od naszych klientów. Kliknięcie powiększa obraz.
- Położenie króćców na kolektorze porównane z rysunkiem.
  Kontrola wizualna trudno dostępnej spoiny lusterkiem i latarką.
  Udział w próbie ciśnieniowej, zza ogrodzenia.
- Łukowa rama stalowa przenoszona suwnicą.
  Grań spoiny sprawdzana endoskopem.
  Spoina węzła rurowego przed badaniami NDT.
- Namiot spawalniczy na styku dźwigarów mostu.
- Kontrola poziomu kołnierza przed odbiorem.
- Pomiar grubości powłoki przy kołnierzu.
  Badanie MT wykonywane przez laboratorium, w obecności inspektora klienta.
- Walcowanie blach na segmenty monopali.
  Przygotowanie krawędzi segmentu monopala.
- Błony RT porównywane z raportem laboratorium.
  Kontrola połączenia śrubowego dźwigara po dokręceniu.
  Rysa na przylgni kołnierza, wykryta przed wysyłką.
  Agregat hydrauliczny z zaślepionymi przyłączami, kontrola przed zamknięciem skrzyni.
  Stężenia między dźwigarami mostu, widok od spodu.
  Pomiar grubości powłoki przy żebrze.
  Spoina orbitalna na rurze ze stali nierdzewnej.
- Spawanie pasa dźwigara w pozycji pułapowej.
- Zakończenie spoiny żebra zaznaczone do poprawy.
- Obchód estakady rurociągów przed przekazaniem.
  Typowe przyczyny wstrzymania dostawy
  Sytuacje z inspekcji u wytwórców.
  Nowe stanowisko rusza, zanim ktoś sprawdzi parametry.
