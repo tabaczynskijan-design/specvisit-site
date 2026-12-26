@@ -18,6 +18,8 @@
 
 Full text of the main pages: https://specvisit.com/llms-full.txt
 
+Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVisit-Offer-EN.pdf), [Polski](https://specvisit.com/files/SpecVisit-Offer-PL.pdf), [Deutsch](https://specvisit.com/files/SpecVisit-Offer-DE.pdf)
+
 ## English
 
 - [One-day supplier inspection, report within 48 hours](https://specvisit.com/): We visit your supplier for you: production status, pre-shipment check, pressure tests, documents. Summary the same day, full report within 48 hours. From €550/day.

@@ -23,7 +23,7 @@ $t = array_filter(@json_decode(@file_get_contents($f), true) ?: [], fn($x) => $x
 if (count($t) >= 5) out(429, false);
 $t[] = time(); @file_put_contents($f, json_encode(array_values($t)));
 $lang = $clean('language', 5);
-$rows = ['E-mail' => $email, 'Firma' => $clean('company'), 'Usługa' => $clean('service'), 'Miejsce' => $clean('town'), 'Termin' => $clean('date', 20), 'Język strony' => $lang];
+$rows = ['E-mail' => $email, 'Firma' => $clean('company'), 'Usługa' => $clean('service'), 'Miejsce' => $clean('town'), 'Termin' => $clean('date', 20), 'Język strony' => $lang, 'Wysłano ze strony' => $clean('page', 160)];
 $body = '';
 foreach ($rows as $k => $v) if ($v !== '') $body .= "$k: $v\n";
 $body .= "\n" . $msg . "\n\n--\nWysłane z formularza na specvisit.com, " . date('Y-m-d H:i') . "\n";
