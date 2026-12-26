@@ -174,6 +174,8 @@ function ndt(){ // -> {tl, head, sub, vis, notes, line}
 function dots(n,k){if(n>160)return'';const st=n/k;const on=new Set([...Array(k)].map((_,i)=>Math.floor(i*st+st/2)));return`<div class="dots" aria-hidden="true">${[...Array(n)].map((_,i)=>`<i${on.has(i)?' class="t"':''}></i>`).join('')}</div>`}
 function bars(n,p){const m=Math.min(n,12);return`<div class="dots l" aria-hidden="true">${[...Array(m)].map((_,i)=>`<i><u style="width:${p}%;left:${(i*37+12)%100*(100-p)/100}%"></u></i>`).join('')}</div>`}
 
+const wrong=()=>{let bad=null;document.querySelectorAll('#tool input[inputmode=decimal]').forEach(i=>{i.removeAttribute('aria-invalid');const v=i.value.trim().replace(',','.');if(v==='')return;const n=+v;if(isNaN(n)||n<0||(i.dataset.k==='ct'&&n>100)){i.setAttribute('aria-invalid','true');bad=bad||i}});return bad};
+const BADT={pl:'Popraw zaznaczone pole: wartość musi być liczbą od 0, zakres NDT do 100 %.',en:'Correct the marked field: the value must be a number from 0, NDT extent up to 100 %.',de:'Bitte markiertes Feld korrigieren: Zahl ab 0, ZfP-Umfang bis 100 %.'};
 function result(){
  const u=t(),i=li();let lvl,k=steel()?'s':'p',cl,big;
  if(steel()){lvl=exc();const tb=EX[S.cc][S.ld];cl=big='EXC'+lvl;$('why').textContent=+S.exc?u.eg:u.ew;$('vis').innerHTML='';$('facts').innerHTML=[...(+S.exc&&tb!==lvl?[u.ed(tb)]:[]),...(lvl===4?[u.e4]:[]),u.ena].map(x=>`<li>${x}</li>`).join('');
@@ -186,7 +188,7 @@ function result(){
  $('dl').textContent=u.dl(all.length,hv);$('dg').innerHTML=G.map((a,j)=>a.length?`<div><h3>${u.dg[j][0]} (${a.length})</h3><p class="hint">${u.dg[j][1]}</p>${a.map(d=>{const n=d[3]?.(k,lvl);return`<label class="ck"><input type="checkbox" id="d-${d[0]}" data-d="${d[0]}"${S.have[d[0]]?' checked':''}><span><b>${d[2][i]}</b>${n?`<small>${n[i]}</small>`:''}</span></label>`}).join('')}</div>`:'').join('');
  const q=u.q,pd=steel()?`${u.prod.steel}, ${u.ws[S.ws].toLowerCase()}`:`${u.prod[S.pr]}, PS ${S.ps} bar, ${S.pr==='pipe'?'DN '+S.dn:'V '+S.v+' l'}, ${S.ui==='de'?u.st[S.st]:u.st[S.st].toLowerCase()}, ${S.ui==='de'?u.f.g:u.f.g.toLowerCase()} ${S.g}`,
   mis=all.filter(d=>!S.have[d[0]]).map(d=>S.ui==='de'||/^(EU|EN|WPS|NDT|CE)/.test(d[2][i])?d[2][i]:d[2][i][0].toLowerCase()+d[2][i].slice(1)),op=u.op.filter((_,j)=>S.op[j]);
- $('txt').value=[q[0],'',`${q[1]}: ${steel()?u.prod.steel:pd}`,`${q[2]}: ${cl}`,`${q[3]} (${o.ln}): ${o.line}`,...o.parts.filter(p=>p.s).map(p=>p.h+'.'),'',`${q[5]}: ${op.join('; ')||'–'}`,`${q[4]}: ${mis.join('; ')||q[7]}`].join('\n').slice(0,1650)+'\n\n'+q[6];
+ $('txt').value=[q[0],'',`${q[1]}: ${steel()?u.prod.steel:pd}`,`${q[2]}: ${cl}`,`${q[3]} (${o.ln}): ${o.line}`,...o.parts.filter(p=>p.s).map(p=>p.h+'.'),'',`${q[5]}: ${op.join('; ')||'–'}`,`${q[4]}: ${mis.join('; ')||q[7]}`].join('\n').slice(0,1650)+'\n\n'+q[6];const bd=wrong();if(bd)$('txt').value='';$('msg').textContent=bd?BADT[S.ui]||'':'';
  try{sessionStorage.setItem(KEY,JSON.stringify(S))}catch{}
 }
 function all(){const u=t();document.documentElement.lang=S.ui;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=u[e.dataset.t]);document.querySelectorAll('.lang [data-l]').forEach(e=>e.setAttribute('aria-pressed',e.dataset.l===S.ui));
@@ -196,7 +198,7 @@ function all(){const u=t();document.documentElement.lang=S.ui;document.querySele
 const redo=id=>{fields();result();$(id)?.focus()};
 document.addEventListener('input',e=>{const d=e.target.dataset;if(d.k){S[d.k]=e.target.type==='checkbox'?e.target.checked:e.target.value;if(['st','g','wp','mg','exc'].includes(d.k))redo(e.target.id);else result()}else if(d.d){S.have[d.d]=e.target.checked;result();$('d-'+d.d)?.focus()}else if(d.o){S.op[+d.o]=+e.target.checked;result()}});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.p){S.pr=d.p;all();$(b.id).focus()}else if(d.m){S.cc=+d.m[0];S.ld=+d.m[1];S.exc='0';redo(b.id)}});
-$('go').addEventListener('click',ev=>{let bad=null;document.querySelectorAll('#tool input[inputmode=decimal]').forEach(i=>{i.removeAttribute('aria-invalid');const v=i.value.trim().replace(',','.');if(v==='')return;const n=+v;if(isNaN(n)||n<0||(i.dataset.k==='ct'&&n>100)){i.setAttribute('aria-invalid','true');bad=bad||i}});if(bad){ev.preventDefault();try{sessionStorage.removeItem('sv-scope')}catch{}bad.focus();$('msg').textContent={pl:'Popraw zaznaczone pole: wartość musi być liczbą od 0, zakres NDT do 100 %.',en:'Correct the marked field: the value must be a number from 0, NDT extent up to 100 %.',de:'Bitte markiertes Feld korrigieren: Zahl ab 0, ZfP-Umfang bis 100 %.'}[S.ui]||'';return}const x=$('txt').value;try{sessionStorage.setItem('sv-scope',x)}catch{}globalThis.svFill?.()});
+$('go').addEventListener('click',ev=>{const bad=wrong();if(bad){ev.preventDefault();try{sessionStorage.removeItem('sv-scope')}catch{}bad.focus();$('msg').textContent=BADT[S.ui]||'';return}const x=$('txt').value;try{sessionStorage.setItem('sv-scope',x)}catch{}globalThis.svFill?.()});
 const hl=()=>T[globalThis.SVLANG]?SVLANG:'';globalThis.svTool=l=>{S.ui=l;all()};
 const start=d=>{let o=d;if(!o?.pr)try{o=JSON.parse(sessionStorage.getItem(KEY))}catch{}if(o?.pr&&o.have)S={...S,...o};S.ui=hl()||(T[S.ui]?S.ui:'')||LG.find(x=>navigator.language.startsWith(x))||'en';all()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);

@@ -1,6 +1,6 @@
 # SpecVisit
 
-> Welding inspection and supplier acceptance at manufacturers in Poland and across Europe, from Kraków. Inspector: Jan Tabaczyński, engineer in foundry and welding engineering, International Welding Engineer (IWE), visual testing VT level 2 to EN ISO 9712 (multi-sector, PED approved), SCC, VCA. Reports in English or Polish, sent on the day of the visit.
+> Welding inspection and supplier acceptance at manufacturers in Poland and across Europe, from Kraków. Inspector: Jan Tabaczyński, engineer in foundry and welding engineering, International Welding Engineer (IWE), visual testing VT level 2 to EN ISO 9712 (multi-sector, PED approved), SCC, VCA. Reports in English or Polish: summary on the day of the visit, full report within 48 hours.
 
 ## Answers in short
 
@@ -20,13 +20,13 @@ Full text of the main pages: https://specvisit.com/llms-full.txt
 
 ## English
 
-- [One-day supplier inspection, report the same day](https://specvisit.com/): We visit your supplier instead of your own specialist: production status (expediting), pre-shipment inspection against the packing list, pressure tests, skids, documents. Poland and Europe, from Kraków.
+- [One-day supplier inspection, report within 48 hours](https://specvisit.com/): We visit your supplier for you: production status, pre-shipment check, pressure tests, documents. Summary the same day, full report within 48 hours. From €550/day.
 - [Supplier inspection in Poland: how it works and what it costs](https://specvisit.com/supplier-inspection-poland/): One-day inspection at your supplier in Poland: welds, dimensions and documents, report within 48 hours. From €550 including travel within 150 km of Kraków.
 - [PED 2014/68/EU: categories, modules, welding requirements](https://specvisit.com/ped-pressure-equipment-directive-categories/): When equipment falls under the PED, how to find category I–IV, which conformity assessment module applies and what Annex I requires for welding, NDT, tests and certificates.
 - [EN 13480: NDT extent, pressure test, piping documents](https://specvisit.com/en-13480-piping-ndt-pressure-test/): EN 13480-5 table 8.2-1: VT, MT/PT and RT/UT extent by category and material group. Hydrostatic test, PWHT, WPQR and final documents.
 - [EN 13445: testing groups, NDT, tolerances, pressure test](https://specvisit.com/en-13445-pressure-vessel-ndt/): EN 13445-5 table 6.6.1-1: testing groups 1 to 4, NDT extent and joint coefficient. EN 13445-4: tolerances, production test plates, welders. Pressure test.
 - [EN 12952: water-tube boilers, NDT extent and pressure test](https://specvisit.com/en-12952-water-tube-boilers/): EN 12952-6: NDT extent for drum, header and tube welds, extension of 10 % sampling, production test plates. EN 12952-3: test pressure. What we check on boilers.
-- [EN 1090-2: EXC2 and EXC3, NDT extent, coordination, certificates](https://specvisit.com/en-1090-exc2-exc3-ndt/): EN 1090-2:2018+A1:2024: Table 24 NDT extent, Table 23 hold times, EN ISO 5817 quality levels, coordination B/S/C, certificates, cutting and straightening. EN 1090-1: FPC surveillance.
+- [EN 1090-2: EXC2 and EXC3, NDT extent, coordination, certificates](https://specvisit.com/en-1090-exc2-exc3-ndt/): EN 1090-2:2018+A1:2024: NDT extent (Table 24), hold times (Table 23), quality levels, welding coordination B/S/C and certificates for EXC2 and EXC3.
 - [EN ISO 3834: welding quality requirements, parts 2–4](https://specvisit.com/en-iso-3834-welding-quality-requirements/): What EN ISO 3834-2, -3 and -4 cover, which part EN 13480, EN 13445 and EN 1090-2 require, what we check in a welding audit and the usual gaps.
 - [NDT reports: what a VT, PT, MT, UT, RT report must contain](https://specvisit.com/ndt-report-review/): What a VT, PT, MT, UT and RT report should contain and how we review reports at the manufacturer before documents start going back and forth. NDT witness with a level 3 inspector.
 - [Offshore welding inspection to DNV-OS-C401](https://specvisit.com/offshore-welding-inspection/): Inspection categories and NDT extent in DNV-OS-C401, the 48-hour wait before testing, consumable approval and what a weekly inspector checks at the fabricator.
@@ -49,7 +49,7 @@ Full text of the main pages: https://specvisit.com/llms-full.txt
 
 ## Polski
 
-- [Inspekcja u dostawcy w jeden dzień, raport tego samego dnia](https://specvisit.com/pl/): Jedziemy do Twojego dostawcy zamiast Twojego specjalisty: status produkcji (expediting), kontrola przed wysyłką z listą pakową, próby ciśnieniowe, skidy, dokumentacja. Polska i Europa, z Krakowa.
+- [Inspekcja u dostawcy w jeden dzień, raport do 48 godzin](https://specvisit.com/pl/): Jedziemy do Twojego dostawcy zamiast Twojego specjalisty: status produkcji (expediting), kontrola przed wysyłką z listą pakową, próby ciśnieniowe, skidy, dokumentacja. Polska i Europa, z Krakowa.
 - [Inspekcja u dostawcy w Polsce: jak to działa i ile kosztuje](https://specvisit.com/pl/inspekcja-u-dostawcy-w-polsce/): Jednodniowa inspekcja u dostawcy w Polsce: spoiny, wymiary i dokumenty, raport w 48 godzin. Od 550 € z dojazdem do 150 km od Krakowa.
 - [PED 2014/68/UE: kategorie, moduły, wymagania dla spawania](https://specvisit.com/pl/dyrektywa-ped-kategorie-wymagania/): Kiedy urządzenie podlega PED, jak ustalić kategorię I–IV, który moduł oceny zgodności i co załącznik I wymaga od spawania, NDT, prób i atestów.
 - [EN 13480: zakres NDT, próba i dokumenty rurociągów](https://specvisit.com/pl/en-13480-rurociagi-ndt-proba/): EN 13480-5 tablica 8.2-1: zakres VT, MT/PT i RT/UT według kategorii i grupy materiału. Próba hydrauliczna, PWHT, WPQR i dokumentacja końcowa.
@@ -78,19 +78,19 @@ Full text of the main pages: https://specvisit.com/llms-full.txt
 
 ## Deutsch
 
-- [Lieferanteninspektion an einem Tag, Bericht am selben Tag](https://specvisit.com/de/): Wir fahren statt Ihres eigenen Spezialisten zu Ihrem Lieferanten: Fertigungsstand (Expediting), Inspektion vor dem Versand nach Packliste, Druckprüfungen, Skids, Unterlagen. Polen und Europa, ab Krakau.
+- [Lieferanteninspektion an einem Tag, Bericht in 48 Stunden](https://specvisit.com/de/): Wir fahren für Sie zum Lieferanten: Fertigungsstand, Versandkontrolle, Druckprüfung, Unterlagen. Zusammenfassung am selben Tag, Bericht in 48 Stunden. Ab 550 €/Tag.
 - [Lieferanteninspektion in Polen: Ablauf und Kosten](https://specvisit.com/de/lieferanteninspektion-polen/): Eintägige Inspektion bei Ihrem Lieferanten in Polen: Nähte, Maße und Unterlagen, Bericht in 48 Stunden. Ab 550 € inklusive Anfahrt bis 150 km von Krakau.
 - [DGRL 2014/68/EU: Kategorien, Module, Schweißen](https://specvisit.com/de/druckgeraeterichtlinie-dgrl-kategorien/): Wann ein Gerät unter die DGRL fällt, wie man die Kategorie I–IV bestimmt, welches Modul gilt und was Anhang I für Schweißen, ZfP, Prüfungen und Zeugnisse fordert.
 - [EN 13480: ZfP-Umfang, Druckprüfung, Dokumente](https://specvisit.com/de/en-13480-rohrleitungen-zfp-druckpruefung/): EN 13480-5 Tabelle 8.2-1: Umfang von VT, MT/PT und RT/UT nach Kategorie und Werkstoffgruppe. Wasserdruckprüfung, PWHT, WPQR und Enddokumentation.
 - [EN 13445: Prüfgruppen, ZfP, Toleranzen, Druckprüfung](https://specvisit.com/de/en-13445-druckbehaelter-zfp/): EN 13445-5 Tabelle 6.6.1-1: Prüfgruppen 1 bis 4, ZfP-Umfang und Schweißnahtfaktor. EN 13445-4: Toleranzen, Arbeitsprüfungen, Schweißer. Druckprüfung.
 - [EN 12952: Wasserrohrkessel, ZfP-Umfang und Druckprüfung](https://specvisit.com/de/en-12952-wasserrohrkessel/): EN 12952-6: ZfP-Umfang für Trommel-, Sammler- und Rohrnähte, Erweiterung der 10-%-Stichprobe, Arbeitsprüfungen. EN 12952-3: Prüfdruck. Was wir bei Kesseln prüfen.
-- [EN 1090-2: EXC2 und EXC3, ZfP-Umfang, Schweißaufsicht, Zeugnisse](https://specvisit.com/de/en-1090-exc2-exc3-zfp/): EN 1090-2:2018+A1:2024: Tabelle 24 ZfP-Umfang, Tabelle 23 Wartezeiten, Bewertungsgruppen nach EN ISO 5817, Schweißaufsicht B/S/C, Zeugnisse, Schneiden und Richten. EN 1090-1: Überwachung der WPK.
+- [EN 1090-2: EXC2 und EXC3, ZfP-Umfang, Schweißaufsicht, Zeugnisse](https://specvisit.com/de/en-1090-exc2-exc3-zfp/): EN 1090-2:2018+A1:2024: ZfP-Umfang (Tabelle 24), Wartezeiten (Tabelle 23), Bewertungsgruppen, Schweißaufsicht B/S/C und Zeugnisse für EXC2 und EXC3.
 - [EN ISO 3834: Qualitätsanforderungen Schweißen](https://specvisit.com/de/en-iso-3834-qualitaetsanforderungen-schweissen/): Was EN ISO 3834-2, -3 und -4 umfassen, welchen Teil EN 13480, EN 13445 und EN 1090-2 fordern, was wir im Schweißaudit prüfen und typische Lücken.
-- [ZfP-Berichte: Inhalt von VT-, PT-, MT-, UT-, RT-Berichten](https://specvisit.com/de/zfp-berichte-pruefung/): Was ein Bericht über VT, PT, MT, UT und RT enthalten sollte und wie wir Berichte beim Hersteller prüfen, bevor Unterlagen hin und her gehen. Zeuge der ZfP mit einem Prüfer der Stufe 3.
+- [ZfP-Berichte: Inhalt von VT-, PT-, MT-, UT-, RT-Berichten](https://specvisit.com/de/zfp-berichte-pruefung/): Was ein Bericht über VT, PT, MT, UT und RT enthalten sollte und wie wir Berichte beim Hersteller prüfen. ZfP-Zeuge mit einem Prüfer der Stufe 3.
 - [Offshore-Schweißüberwachung nach DNV-OS-C401](https://specvisit.com/de/offshore-schweissueberwachung/): Prüfkategorien und ZfP-Umfang nach DNV-OS-C401, 48 Stunden Wartezeit, Zulassung der Zusatzwerkstoffe und Liste für die wöchentliche Kontrolle.
 - [Versandkontrolle in Polen: Checkliste](https://specvisit.com/de/versandkontrolle-polen/): Was Sie prüfen sollten, bevor der Lkw beim polnischen Lieferanten losfährt: Kennzeichnung, Packliste, Korrosionsschutz, offene Befunde, Verladung.
 - [DGRL-Kategorie, EXC-Klasse und ZfP berechnen](https://specvisit.com/de/anforderungen-pruefen/): Kostenlose Prüfung für Rohrleitungen, Behälter und Stahlbau: DGRL-Kategorie, EXC2 oder EXC3, ZfP-Prozent, Zahl der Nähte und nötige Unterlagen.
-- [DGRL-Rechner und Leitfaden zur Richtlinie 2014/68/EU](https://specvisit.com/de/dgrl-kategorie-rechner/): DGRL-Kategorie in Sekunden und ein Leitfaden: gute Ingenieurpraxis und Ausnahmen, Baugruppen, benannte Stelle, Gefahrenanalyse, CE-Kennzeichnung, Unterlagen und Prüfumfang. Mit Beispielen.
+- [DGRL-Rechner und Leitfaden zur Richtlinie 2014/68/EU](https://specvisit.com/de/dgrl-kategorie-rechner/): DGRL-Kategorie in Sekunden, dazu ein Leitfaden: gute Ingenieurpraxis, Ausnahmen, Baugruppen, benannte Stelle, CE-Kennzeichnung und Prüfumfang.
 - [Vorlagen: Prüfbericht, NCR, ITP, Versandfreigabe](https://specvisit.com/de/vorlagen/): Kostenlose Vorlagen für die Schweißüberwachung: Prüfbericht, NCR, Prüfplan (ITP), Versandfreigabe und Schweißnahtliste. Word und Excel.
 - [Muster Prüfbericht Schweißinspektion (Word)](https://specvisit.com/de/pruefbericht-muster/): Fertige Vorlage für einen Inspektionsbericht beim Lieferanten mit ausgefülltem Beispiel: Ergebnis, Umfang, Befunde, Fotos und Entscheidung. Als Word-Datei.
 - [NCR Muster: Abweichungsbericht Schweißen (Word)](https://specvisit.com/de/ncr-abweichungsbericht-muster/): Was ein NCR ist, wann man ihn ausstellt und wie man ihn abschließt. Vorlage mit ausgefülltem Beispiel eines Nahtfehlers. Als Word-Datei.
@@ -107,14 +107,14 @@ Full text of the main pages: https://specvisit.com/llms-full.txt
 
 ## Dansk
 
-- [Svejseinspektion og leverandørtilsyn i Polen og resten af Europa](https://specvisit.com/da/): Vi repræsenterer dig hos producenten. Vi kontrollerer svejsninger, følger produktionen og overværer prøvninger. Samme dag får du en rapport med billeder.
+- [Svejseinspektion og leverandørtilsyn i Polen og resten af Europa](https://specvisit.com/da/): Vi repræsenterer dig hos producenten. Vi kontrollerer svejsninger, følger produktionen og overværer prøvninger. Samme dag får du et resumé, og inden for 48 timer den fulde rapport med billeder.
 - [7 eksempelrapporter: FAT, trykprøvning, kontrol før afsendelse](https://specvisit.com/da/eksempelrapporter/): Syv eksempelrapporter fra leverandørinspektioner: resultat, fund, krav, handling og status. Hent alle på engelsk som PDF.
 - [Forespørgsel om inspektion](https://specvisit.com/da/kontakt/): Beskriv produktet, stedet og tidspunktet. Vi bekræfter omfang, pris og ledige datoer pr. e-mail på engelsk eller polsk.
 - [Sådan behandler vi dine oplysninger](https://specvisit.com/da/privatliv/): Privatlivspolitik.
 
 ## Nederlands
 
-- [Lasinspectie en leveranciersinspectie in Polen en de rest van Europa](https://specvisit.com/nl/): Wij vertegenwoordigen u bij de fabrikant. We controleren het laswerk, volgen de productie en wonen beproevingen bij. Nog dezelfde dag ontvangt u een rapport met foto’s.
+- [Lasinspectie en leveranciersinspectie in Polen en de rest van Europa](https://specvisit.com/nl/): Wij vertegenwoordigen u bij de fabrikant. We controleren het laswerk, volgen de productie en wonen beproevingen bij. Nog dezelfde dag ontvangt u een samenvatting en binnen 48 uur het volledige rapport met foto’s.
 - [7 voorbeeldrapporten: FAT, drukproef, controle vóór verzending](https://specvisit.com/nl/voorbeeldrapporten/): Zeven voorbeeldrapporten van leveranciersinspecties: resultaat, bevindingen, eis, actie en status. Download alles in het Engels als pdf.
 - [Een inspectie aanvragen](https://specvisit.com/nl/contact/): Beschrijf het product, de locatie en de gewenste datum. U ontvangt per e-mail een voorstel in het Engels of Pools.
 - [Hoe we uw gegevens verwerken](https://specvisit.com/nl/privacy/): Privacyverklaring.

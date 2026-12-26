@@ -1,12 +1,12 @@
 # SpecVisit: full text of the main pages
 
-## One-day supplier inspection, report the same day | SpecVisit
+## One-day supplier inspection, report within 48 hours | SpecVisit
 URL: https://specvisit.com/
 
 Welding inspection and supplier acceptance in Poland and Europe
- We inspect your supplier’s work on your behalf. The same day you get a report with photos: what is ready to ship, what needs correction and what needs your decision. Every inspection is carried out personally by Jan Tabaczyński, International Welding Engineer (IWE).
+ We inspect your supplier’s work on your behalf. The same day you get a summary: what is ready to ship, what needs correction and what needs your decision. The full report with photos follows within 48 hours. Every inspection is carried out personally by Jan Tabaczyński, International Welding Engineer (IWE).
  Independent representative of the buyer
- Report with photos on the day of the visit
+ Summary the same day, full report within 48 hours
  IWE, VT level 2 with PED approval
  Based in Kraków, available across Europe
  Poland from €550/day, abroad from €750/day plus travel
@@ -37,7 +37,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  3 Visit at the supplier
  Usually 4 to 8 hours on site. Findings are agreed with the supplier and with you as we go.
  4 Report with photos
- On the day: what was checked, what is open and what needs your decision.
+ Summary on the day: what was checked, what is open and what needs your decision. Full report within 48 hours.
  Work we have done
  Netherlands, Maasvlakte Offshore monopiles: client representative at the manufacturer.
  Italy, Bergamo and Trieste Offshore structures to DNV, offshore crane structures at a shipyard.
@@ -57,7 +57,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  Document review
  Remote: WPS and WPQR, welder qualifications, material certificates, NDT plan, ITP or final dossier. List of gaps with the clause of the standard within 3 working days.
  €250–450 Inspection day in Poland
- Up to 8 hours at the manufacturer, report on the day. Travel up to 150 km from Kraków included, further by distance.
+ Up to 8 hours at the manufacturer, summary the same day, full report within 48 hours. Travel up to 150 km from Kraków included, further by distance.
  €550–750 Inspection abroad
  Plus travel and accommodation at cost. By car: DE, CZ, SK, AT, HU. By direct flight from Kraków: IT, NL, DK, NO, RO, BG and others.
  €750–950 / day Pressure test witness
@@ -74,7 +74,7 @@ Welding inspection and supplier acceptance in Poland and Europe
  Is a same-day return possible?
  Often yes: by car in Poland, Czechia, Slovakia and parts of Germany, by plane where there is a morning flight from Kraków and the factory is close to the airport. We check this before quoting.
  What report do I get?
- A report in English or Polish with photos: scope, items checked, non-conformities, open points and a recommendation. Sent on the day of the visit.
+ A report in English or Polish with photos: scope, items checked, non-conformities, open points and a recommendation. You get a summary on the day of the visit and the full report within 48 hours.
  How soon can you go?
  Usually within a few working days. Send the date and we confirm availability.
  Do you carry out NDT?
@@ -84,7 +84,7 @@ Welding inspection and supplier acceptance in Poland and Europe
 URL: https://specvisit.com/supplier-inspection-poland/
 
 Inspection at your supplier in Poland
- No need to send your own engineer. We visit the plant, check welds, dimensions and documents, and you get the report within 48 hours.
+ No need to send your own engineer. We visit the plant, check welds, dimensions and documents, and you get a summary the same day and the full report within 48 hours.
  Ask for a date Sample reports Within the marked circle an inspection day costs from €550 including travel.
  How it works
  1 Tell us what and where
@@ -1783,13 +1783,13 @@ Inspection enquiry
  Business Jan Tabaczyński, SpecVisit Registered address ul. Piaskowa 12, 64-300 Nowy Tomyśl, Poland Tax ID (NIP) 7882029900 Inspections start from Kraków E-mail contact@specvisit.com Privacy
  We collect only what you type into the form and use it only to reply to you. Privacy policy
 
-## Inspekcja u dostawcy w jeden dzień, raport tego samego dnia | SpecVisit
+## Inspekcja u dostawcy w jeden dzień, raport do 48 godzin | SpecVisit
 URL: https://specvisit.com/pl/
 
 Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
- Sprawdzamy pracę Twojego dostawcy w Twoim imieniu. Tego samego dnia dostajesz raport ze zdjęciami: co jest gotowe do wysyłki, co trzeba poprawić i co wymaga Twojej decyzji. Każdą inspekcję prowadzi osobiście Jan Tabaczyński, międzynarodowy inżynier spawalnik (IWE).
+ Sprawdzamy pracę Twojego dostawcy w Twoim imieniu. Tego samego dnia dostajesz podsumowanie: co jest gotowe do wysyłki, co trzeba poprawić i co wymaga Twojej decyzji. Pełny raport ze zdjęciami wysyłamy do 48 godzin. Każdą inspekcję prowadzi osobiście Jan Tabaczyński, międzynarodowy inżynier spawalnik (IWE).
  Niezależny przedstawiciel kupującego
- Raport ze zdjęciami w dniu wizyty
+ Podsumowanie tego samego dnia, pełny raport do 48 godzin
  IWE, VT 2 z zatwierdzeniem PED
  Baza w Krakowie, inspekcje w całej Europie
  Polska od 550 €/dzień, za granicą od 750 €/dzień + podróż
@@ -1820,7 +1820,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  3 Wizyta u dostawcy
  Zwykle 4 do 8 godzin na miejscu. Ustalenia na bieżąco z dostawcą i z Tobą.
  4 Raport ze zdjęciami
- W dniu wizyty: co sprawdzono, co jest otwarte i co wymaga Twojej decyzji.
+ Podsumowanie w dniu wizyty: co sprawdzono, co jest otwarte i co wymaga Twojej decyzji. Pełny raport do 48 godzin.
  Co już robiliśmy
  Holandia, Maasvlakte Monopale offshore: przedstawiciel klienta u wytwórcy.
  Włochy, Bergamo i Triest Konstrukcje offshore według DNV, konstrukcje dźwigów offshore w stoczni.
@@ -1840,7 +1840,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Przegląd dokumentacji
  Zdalnie: WPS i WPQR, kwalifikacje spawaczy, atesty, plan NDT, ITP lub teczka końcowa. Lista braków z odniesieniem do normy w 3 dni robocze.
  250–450 € Dzień inspekcji w Polsce
- Do 8 godzin u wytwórcy, raport w dniu wizyty. Dojazd do 150 km od Krakowa w cenie, dalszy według odległości.
+ Do 8 godzin u wytwórcy, podsumowanie tego samego dnia, pełny raport do 48 godzin. Dojazd do 150 km od Krakowa w cenie, dalszy według odległości.
  550–750 € Inspekcja za granicą
  Plus koszty podróży i noclegu według rzeczywistych kosztów. Samochodem: DE, CZ, SK, AT, HU. Lotem bezpośrednim z Krakowa: m.in. IT, NL, DK, NO, RO, BG.
  750–950 € / dzień Świadek próby ciśnieniowej
@@ -1857,7 +1857,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
  Czy da się wrócić tego samego dnia?
  Często tak: samochodem w Polsce, Czechach, na Słowacji i w części Niemiec, samolotem tam, gdzie jest poranny lot z Krakowa, a zakład leży blisko lotniska. Sprawdzamy to przed wyceną.
  Jaki raport dostanę?
- Raport po angielsku lub po polsku, ze zdjęciami: zakres, sprawdzone pozycje, niezgodności, otwarte punkty i zalecenie. Wysyłamy go w dniu wizyty.
+ Raport po angielsku lub po polsku, ze zdjęciami: zakres, sprawdzone pozycje, niezgodności, otwarte punkty i zalecenie. Podsumowanie dostajesz w dniu wizyty, pełny raport do 48 godzin.
  Jak szybko możecie pojechać?
  Zwykle w ciągu kilku dni roboczych. Napisz termin, potwierdzimy dostępność.
  Czy wykonujecie badania NDT?
@@ -1867,7 +1867,7 @@ Inspekcje spawalnicze i odbiory u dostawców w Polsce i Europie
 URL: https://specvisit.com/pl/inspekcja-u-dostawcy-w-polsce/
 
 Inspekcja u Twojego dostawcy w Polsce
- Nie musisz wysyłać swojego człowieka. Przyjedziemy do zakładu, sprawdzimy spoiny, wymiary i dokumenty, a raport dostaniesz w 48 godzin.
+ Nie musisz wysyłać swojego człowieka. Przyjedziemy do zakładu, sprawdzimy spoiny, wymiary i dokumenty, a Ty dostaniesz podsumowanie tego samego dnia i pełny raport do 48 godzin.
  Zapytaj o termin Przykładowe raporty W zaznaczonym kręgu dzień inspekcji kosztuje od 550 € z dojazdem.
  Jak to wygląda
  1 Napisz, co i gdzie
