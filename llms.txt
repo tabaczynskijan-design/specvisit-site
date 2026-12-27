@@ -24,6 +24,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 
 - [Welding and supplier inspection in Poland](https://specvisit.com/): Welding engineer (IWE) visits your supplier for you: welds, pre-shipment check, pressure tests, documents. Summary same day, report within 48 h. From €550/day.
 - [Supplier inspection in Poland: how it works and what it costs](https://specvisit.com/supplier-inspection-poland/): One-day inspection at your supplier in Poland: welds, dimensions and documents, report within 48 hours. From €550 including travel within 150 km of Kraków.
+- [Steel structures from Poland: inspection before delivery](https://specvisit.com/steel-fabrication-poland-inspection/): Steel structures from Poland checked at the fabricator: welds, dimensions, coating and EN 1090 documents, before painting and loading. From €550 a day.
 - [PED 2014/68/EU: categories, modules, welding requirements](https://specvisit.com/ped-pressure-equipment-directive-categories/): When equipment falls under the PED, how to find category I–IV, which conformity assessment module applies and what Annex I requires for welding, NDT, tests and certificates.
 - [EN 13480: NDT extent, pressure test, piping documents](https://specvisit.com/en-13480-piping-ndt-pressure-test/): EN 13480-5 table 8.2-1: VT, MT/PT and RT/UT extent by category and material group. Hydrostatic test, PWHT, WPQR and final documents.
 - [EN 13445: testing groups, NDT, tolerances, pressure test](https://specvisit.com/en-13445-pressure-vessel-ndt/): EN 13445-5 table 6.6.1-1: testing groups 1 to 4, NDT extent and joint coefficient. EN 13445-4: tolerances, production test plates, welders. Pressure test.
@@ -54,6 +55,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 
 - [Inspekcje spawalnicze i odbiory u dostawców](https://specvisit.com/pl/): Inżynier spawalnik (IWE) jedzie do dostawcy za Ciebie: spoiny, kontrola przed wysyłką, próby, dokumenty. Podsumowanie tego samego dnia, raport do 48 h. Od 550 €.
 - [Inspekcja u dostawcy w Polsce: jak to działa i ile kosztuje](https://specvisit.com/pl/inspekcja-u-dostawcy-w-polsce/): Jednodniowa inspekcja u dostawcy w Polsce: spoiny, wymiary i dokumenty, raport w 48 godzin. Od 550 € z dojazdem do 150 km od Krakowa.
+- [Odbiór konstrukcji stalowej u wytwórcy przed wysyłką](https://specvisit.com/pl/odbior-konstrukcji-stalowej/): Odbiór konstrukcji stalowej u wytwórcy: spoiny, wymiary, powłoka i dokumenty według EN 1090, przed malowaniem i załadunkiem. Od 550 € za dzień.
 - [PED 2014/68/UE: kategorie, moduły, wymagania dla spawania](https://specvisit.com/pl/dyrektywa-ped-kategorie-wymagania/): Kiedy urządzenie podlega PED, jak ustalić kategorię I–IV, który moduł oceny zgodności i co załącznik I wymaga od spawania, NDT, prób i atestów.
 - [EN 13480: zakres NDT, próba i dokumenty rurociągów](https://specvisit.com/pl/en-13480-rurociagi-ndt-proba/): EN 13480-5 tablica 8.2-1: zakres VT, MT/PT i RT/UT według kategorii i grupy materiału. Próba hydrauliczna, PWHT, WPQR i dokumentacja końcowa.
 - [EN 13445: grupy badań, NDT, tolerancje i próba zbiorników](https://specvisit.com/pl/en-13445-zbiorniki-cisnieniowe-ndt/): EN 13445-5 tablica 6.6.1-1: grupy badań 1 do 4, zakres NDT i współczynnik złącza. EN 13445-4: tolerancje, płyty próbne, spawacze. Próba ciśnieniowa.
@@ -84,6 +86,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 
 - [Schweißinspektion beim Lieferanten in Polen](https://specvisit.com/de/): Schweißingenieur (IWE) fährt für Sie zum Lieferanten: Nähte, Versandkontrolle, Druckprüfung, Unterlagen. Am selben Tag Kurzbericht, Bericht in 48 h. Ab 550 €.
 - [Lieferanteninspektion in Polen: Ablauf und Kosten](https://specvisit.com/de/lieferanteninspektion-polen/): Eintägige Inspektion bei Ihrem Lieferanten in Polen: Nähte, Maße und Unterlagen, Bericht in 48 Stunden. Ab 550 € inklusive Anfahrt bis 150 km von Krakau.
+- [Stahlbau aus Polen: Abnahme vor der Lieferung](https://specvisit.com/de/stahlbau-aus-polen-abnahme/): Stahlbau aus Polen beim Hersteller geprüft: Nähte, Maße, Beschichtung und Unterlagen nach EN 1090, vor dem Beschichten und Verladen. Ab 550 € pro Tag.
 - [DGRL 2014/68/EU: Kategorien, Module, Schweißen](https://specvisit.com/de/druckgeraeterichtlinie-dgrl-kategorien/): Wann ein Gerät unter die DGRL fällt, wie man die Kategorie I–IV bestimmt, welches Modul gilt und was Anhang I für Schweißen, ZfP, Prüfungen und Zeugnisse fordert.
 - [EN 13480: ZfP-Umfang, Druckprüfung, Dokumente](https://specvisit.com/de/en-13480-rohrleitungen-zfp-druckpruefung/): EN 13480-5 Tabelle 8.2-1: Umfang von VT, MT/PT und RT/UT nach Kategorie und Werkstoffgruppe. Wasserdruckprüfung, PWHT, WPQR und Enddokumentation.
 - [EN 13445: Prüfgruppen, ZfP, Toleranzen, Druckprüfung](https://specvisit.com/de/en-13445-druckbehaelter-zfp/): EN 13445-5 Tabelle 6.6.1-1: Prüfgruppen 1 bis 4, ZfP-Umfang und Schweißnahtfaktor. EN 13445-4: Toleranzen, Arbeitsprüfungen, Schweißer. Druckprüfung.
@@ -113,6 +116,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 ## Dansk
 
 - [Svejseinspektion og leverandørtilsyn i Polen og resten af Europa](https://specvisit.com/da/): Vi repræsenterer dig hos producenten. Vi kontrollerer svejsninger, følger produktionen og overværer prøvninger. Samme dag får du et resumé, og inden for 48 timer den fulde rapport med billeder.
+- [Stålkonstruktioner fra Polen: kontrol før levering](https://specvisit.com/da/staalkonstruktioner-fra-polen/): Stålkonstruktioner fra Polen kontrolleret hos producenten: svejsninger, mål, maling og EN 1090-dokumenter før maling og læsning. Fra 550 € pr. dag.
 - [7 eksempelrapporter: FAT, trykprøvning, kontrol før afsendelse](https://specvisit.com/da/eksempelrapporter/): Syv eksempelrapporter fra leverandørinspektioner: resultat, fund, krav, handling og status. Hent alle på engelsk som PDF.
 - [Forespørgsel om inspektion](https://specvisit.com/da/kontakt/): Beskriv produktet, stedet og tidspunktet. Vi bekræfter omfang, pris og ledige datoer pr. e-mail på engelsk eller polsk.
 - [Sådan behandler vi dine oplysninger](https://specvisit.com/da/privatliv/): Privatlivspolitik.
@@ -120,6 +124,7 @@ Offer and prices on one page (PDF): [English](https://specvisit.com/files/SpecVi
 ## Nederlands
 
 - [Lasinspectie en leveranciersinspectie in Polen en de rest van Europa](https://specvisit.com/nl/): Wij vertegenwoordigen u bij de fabrikant. We controleren het laswerk, volgen de productie en wonen beproevingen bij. Nog dezelfde dag ontvangt u een samenvatting en binnen 48 uur het volledige rapport met foto’s.
+- [Staalconstructies uit Polen: controle vóór levering](https://specvisit.com/nl/staalconstructies-uit-polen/): Staalconstructies uit Polen gecontroleerd bij de fabrikant: lassen, maten, coating en documenten volgens EN 1090, vóór het coaten en laden. Vanaf € 550 per dag.
 - [7 voorbeeldrapporten: FAT, drukproef, controle vóór verzending](https://specvisit.com/nl/voorbeeldrapporten/): Zeven voorbeeldrapporten van leveranciersinspecties: resultaat, bevindingen, eis, actie en status. Download alles in het Engels als pdf.
 - [Een inspectie aanvragen](https://specvisit.com/nl/contact/): Beschrijf het product, de locatie en de gewenste datum. U ontvangt per e-mail een voorstel in het Engels of Pools.
 - [Hoe we uw gegevens verwerken](https://specvisit.com/nl/privacy/): Privacyverklaring.

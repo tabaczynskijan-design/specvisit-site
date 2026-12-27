@@ -69,8 +69,8 @@ Welding inspection and supplier acceptance in Poland and Europe
  €1,490–2,490 Supplier audit or bidder verification
  A day at a manufacturer in Poland with an assessment report for the buyer. Abroad at the day rate plus travel.
  from €550 Questions buyers ask
- What does a visit cost?
- An inspection day in Poland is €550–750 net including travel up to 150 km from Kraków; abroad €750–950 per day plus travel.
+ Will the supplier accept an inspector?
+ Most exporters are used to it, and we speak Polish with the workshop. Put it in the order, because later the supplier may refuse or charge for it.
  Is a same-day return possible?
  Often yes: by car in Poland, Czechia, Slovakia and parts of Germany, by plane where there is a morning flight from Kraków and the factory is close to the airport. We check this before quoting.
  What report do I get?
@@ -3727,3 +3727,45 @@ URL: https://specvisit.com/pl/audyt-dostawcy-spawalnictwo-lista-kontrolna/
 22. Czy trzy zamknięte niezgodności mają przyczynę i dowód naprawy? (Rejestr NCR, instrukcja naprawy, ponowne badanie)
 23. Czy dokumentacja końcowa podobnego zamówienia jest kompletna? (Atesty, mapa spoin, protokoły NDT, protokoły prób, deklaracja)
 24. Czy gotowe wyroby są zabezpieczone, oznaczone i spakowane według listy? (Zaślepki, oznaczenia, lista pakowa, zdjęcia)
+
+## Steel structures from Poland: inspection before delivery
+URL: https://specvisit.com/steel-fabrication-poland-inspection/
+
+We visit the fabricator for you and check welds, dimensions, coating and EN 1090 documents while repairs are still easy. The same day you know what can be shipped.
+
+### When a visit pays off
+- First finished members: Assembly, weld sizes and procedures on the first beams or columns. A mistake found here is not repeated in the whole series.
+- Before painting: Welds, holes, edges and dimensions are still visible. After coating, faults disappear under the paint.
+- Before loading: Number of pieces and marks against the list, coating thickness, packing and documents.
+
+### What we check in the workshop
+- Welds: Visual testing to EN ISO 5817: level C for EXC2, level B for EXC3. Throat thickness against the drawing.
+- Dimensions: Lengths, hole spacing, end plates and base plates against the drawing and the tolerances in Annex B of EN 1090-2.
+- Bolted connections: Hole diameters, burrs and contact surfaces. Friction surfaces masked where the drawing requires it.
+- Edges before painting: Weld spatter, sharp edges and surface defects, to the preparation grade in your paint specification.
+- Coating: Dry film thickness, runs, missed areas and damage from handling.
+- Material: Steel grade and heat numbers on the parts against the certificates.
+
+### Documents to ask for
+- EN 1090-1 certificate: It is valid, names the workshop that makes your parts and covers the execution class of your order.
+- Welding certificate: Processes, materials and the welding coordinator match the order.
+- Declaration of performance, CE marking: They refer to the components of your order and state the execution class.
+- Material certificates to EN 10204: The type required by Table 1 of EN 1090-2, for example 3.1 for S355. The heat numbers are on the parts.
+- WPS, WPQR, welder certificates: They cover the joints, thicknesses and positions used in the workshop.
+- NDT reports: Extent to Table 24 of EN 1090-2, time since welding, testers certified to EN ISO 9712.
+- Coating record: Surface preparation, temperature and humidity, thickness of each coat.
+
+### What to write in the order
+- The execution class, EXC2 or EXC3 to EN 1090-2, as given by the designer.
+- Supplementary NDT to Table 24 for the welds of this order. Without this sentence the percentage applies to the fabricator’s yearly production.
+- Your inspector may enter the workshop and see parts, materials and records.
+- The fabricator tells you 5 working days before painting and before loading. Both start after release.
+- You get the documents before the truck leaves.
+
+### Short answers
+Does CE marking mean the steel is fine? Not by itself. The fabricator signs the declaration of performance. The notified body certifies the factory production control and comes back every one to three years. It does not check your beams.
+Can you check the steel after delivery? Yes, we have inspected steel structures after delivery. Repairs cost more on site, because the paint has to come off and the fabricator is far away.
+Which execution class do I need? The designer states it. Buildings with static loads are often EXC2. Structures with fatigue loads, such as crane girders and bridges, are usually EXC3.
+Do you do UT or MT? A laboratory does. We check the extent and the reports and can be present during testing. Visual testing we do ourselves: VT level 2 to EN ISO 9712.
+How long does a visit take? Usually 4 to 8 hours on site. For a large order we agree with you before the visit which members to check.
+Which language do you work in? Polish with the fabricator, English or Polish in the report.
