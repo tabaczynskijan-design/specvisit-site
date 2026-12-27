@@ -34,6 +34,13 @@ land.addEventListener('click',e=>{const m=svg.getScreenCTM().inverse(),p=new DOM
 $('.qgo').addEventListener('click',e=>{const f=document.querySelector('#ask form.frm');if(!f)return;e.preventDefault();const s=scope(),z=state(),m=f.message,
  t=S.names[s]+(s==='docs'?'':', '+S.at.replace('#',z.n))+'.\n'+S.ask;if(!m.value.trim()||m.value===auto){m.value=auto=t;m.rows=5}
  const q=matchMedia('(prefers-reduced-motion:reduce)').matches;f.scrollIntoView({behavior:q?'auto':'smooth',block:'center'});setTimeout(()=>f.email.focus({preventScroll:true}),q?0:600)});
-sel.value=D.d;set(D.d);
+// shareable price: /?t=radom&s=test#price
+const slug=t=>t.toLowerCase().replace(/ł/g,'l').replace(/ø/g,'o').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,'-'),
+ names=[...sel.options].map(o=>[o.value,...o.textContent.split(/[()]/).map(x=>slug(x.trim())).filter(Boolean)]),
+ U=new URLSearchParams(location.search),wt=slug(U.get('t')||''),want=names.find(n=>n.slice(1).includes(wt))||names.find(n=>wt==='warszawa'&&n[1]==='warsaw'),radio=[...R.querySelectorAll('input')].find(i=>i.value===U.get('s'));
+if(radio)radio.checked=true;
+const cp=$('.qcp');cp.addEventListener('click',()=>{const s=scope(),link=location.origin+location.pathname+'?t='+names.find(n=>n[0]===sel.value).at(-1)+(s==='day'?'':'&s='+s)+'#price',done=()=>{cp.textContent=S.ok;setTimeout(()=>cp.textContent=S.cp,2500)};
+ navigator.clipboard?navigator.clipboard.writeText(link).then(done,()=>prompt('',link)):prompt('',link)});
+sel.value=want?want[0]:D.d;set(sel.value);
 if('IntersectionObserver'in window){const o=new IntersectionObserver(x=>{if(x[0].isIntersecting){o.disconnect();draw()}},{threshold:.35});o.observe(svg)}
 });

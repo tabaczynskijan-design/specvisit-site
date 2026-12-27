@@ -22,7 +22,7 @@ document.addEventListener('click',e=>{document.querySelectorAll('details.dd[open
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(d=>{d.open=false;d.querySelector('summary').focus()})});
 // enlarge photos
 document.addEventListener('click',e=>{const i=e.target.closest('.gal img,.plg img');if(!i)return;let d=document.querySelector('dialog.lbx');if(!d){d=document.createElement('dialog');d.className='lbx';d.innerHTML='<img alt=""><p></p><button type="button" aria-label="Zamknij / Close">×</button>';document.body.append(d);d.addEventListener('click',x=>{if(x.target===d||x.target.closest('button'))d.close()})}
- d.querySelector('img').src=i.currentSrc||i.src;d.querySelector('img').alt=i.alt;d.querySelector('p').textContent=[i.closest('figure').querySelector('figcaption').innerText,i.parentNode.querySelector('.ai')?.textContent].filter(Boolean).join(' · ');d.showModal()});
+ d.querySelector("img").src=i.src;d.querySelector('img').alt=i.alt;d.querySelector('p').textContent=[i.closest('figure').querySelector('figcaption').innerText,i.parentNode.querySelector('.ai')?.textContent].filter(Boolean).join(' · ');d.showModal()});
 // sample reports: open the report named in the address
 const hop=()=>{const d=/^#r\d$/.test(location.hash)&&document.querySelector('details'+location.hash);if(d){d.open=true;d.scrollIntoView()}};hop();addEventListener('hashchange',hop);
 globalThis.svFill=()=>each('form.frm',fill);
