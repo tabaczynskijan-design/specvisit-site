@@ -103,15 +103,15 @@ function upd(){
 }
 function ex(){
  const sel=[...box.querySelectorAll('input[name="ex"]:checked')].map(i=>i.value),o=$('pc-ex'),c=cur?cur.c:null,s=cur&&cur.s;
- let h;
+ let h,out='';$('pc-res').querySelector('.exw')?.remove();
  if(c===-1)h=S.exlow;
  else if(!sel.length)h=S.exn;
  else{const ok=sel.filter(k=>!(k==='f'&&c!==null&&c>1)&&!(k==='r'&&s&&!(s.prod==='ves'&&s.ps<=7&&s.ps*s.x<=500)));const msg=[];
-  if(ok.length)msg.push(S.exy.replace('{x}',ok.join(', ')));
+  if(ok.length)msg.push(out=S.exy.replace('{x}',ok.join(', ')));
   if(sel.includes('f')&&c!==null&&c>1)msg.push(S.exf.replace('{c}',S.cat[c+1]));
   if(sel.includes('r')&&s&&!(s.prod==='ves'&&s.ps<=7&&s.ps*s.x<=500))msg.push(S.exr);
   h=msg.join(' ')}
- o.innerHTML=`<p>${e(h)}</p>`;
+ o.innerHTML=`<p>${e(h)}</p>`;if(cur)cur.out=out;if(out&&c!==null)$('pc-res').insertAdjacentHTML('afterbegin',`<p class="exw">${e(out)}</p>`);
 }
 function draw(s,c){
  const cv=$('pc-cv'),W=Math.min(cv.parentNode.clientWidth||520,620),H=Math.round(W*.62),dpr=window.devicePixelRatio||1;
@@ -132,10 +132,10 @@ function draw(s,c){
 }
 function summary(){
  if(!cur)return'';const s=cur.s,sel=[...box.querySelectorAll('input[name="ex"]:checked')].map(i=>i.value);
- return S.sum.replace('{p}',{ves:S.pv,pipe:S.pp,valve:S.pa}[s.prod]).replace('{s}',s.st==='gas'?S.sg:S.sl).replace('{g}',s.g).replace('{ps}',fmt(s.ps)).replace('{x}',s.dn?'DN '+s.x:'V '+fmt(s.x)+' L').replace('{c}',S.cat[cur.c+1]).replace('{t}',cur.c<0?S.low:S.tab.replace('{t}',cur.t)).replace('{e}',sel.length?S.lit+' '+sel.join(', '):S.none);
+ return S.sum.replace('{p}',{ves:S.pv,pipe:S.pp,valve:S.pa}[s.prod]).replace('{s}',s.st==='gas'?S.sg:S.sl).replace('{g}',s.g).replace('{ps}',fmt(s.ps)).replace('{x}',s.dn?'DN '+s.x:'V '+fmt(s.x)+' L').replace('{c}',S.cat[cur.c+1]).replace('{t}',cur.c<0?S.low:S.tab.replace('{t}',cur.t)).replace('{e}',sel.length?S.lit+' '+sel.join(', '):S.none)+(cur.out?'\n'+cur.out:'');
 }
 box.addEventListener('input',upd);box.addEventListener('change',upd);
-$('pc-send').addEventListener('click',()=>{const t=summary();try{if(t)sessionStorage.setItem('sv-scope',t)}catch{}location.href=CT+'?s=2'});
+$('pc-send').addEventListener('click',()=>{const t=summary();try{if(t)sessionStorage.setItem('sv-scope',t)}catch{}location.href=CT+'?k=docs'});
 $('pc-copy').addEventListener('click',async ev=>{const t=summary();if(!t)return;try{await navigator.clipboard.writeText(t);ev.target.textContent=S.copied;setTimeout(()=>ev.target.textContent=S.copy,2000)}catch{}});
 let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>draw(cur?cur.s:state(),cur?cur.c:null),150)});
 upd();

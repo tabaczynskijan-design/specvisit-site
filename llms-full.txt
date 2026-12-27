@@ -13,11 +13,19 @@ We inspect your supplier’s work on your behalf and tell you what is ready to s
 - Poland from €550/day, abroad from €750/day plus travel
 
 ### What does a visit to your supplier cost?
-Wrocław · 240 km from Kraków, straight line
-- Travel included, the exact price depends on the distance
+Wrocław · 235 km from Kraków, straight line
+- Travel included. The further from Kraków, the closer to the upper price
 - Up to 8 hours on site: welds, dimensions, documents, packing
 - Summary the same day, full report within 48 hours
 Net prices. You get a fixed price by e-mail before you book. Full price list
+
+### The same day: a summary
+A short e-mail after the visit. Example, fictional data.
+
+#### Pre-shipment inspection: headers and tube bundles
+
+### Within 48 hours: the full report
+Result first, then every finding with the requirement, action, status and photos.
 
 ### What we check on a short visit
 
@@ -53,14 +61,6 @@ We compare the list of required documents with the acceptance dossier provided. 
 - 3 Visit at the supplier Usually 4 to 8 hours on site. Findings are agreed with the supplier and with you as we go.
 - 4 Report with photos Summary on the day: what was checked, what is open and what needs your decision. Full report within 48 hours.
 
-### The same day: a summary
-A short e-mail after the visit. Example, fictional data.
-
-#### Pre-shipment inspection: headers and tube bundles
-
-### Within 48 hours: the full report
-Result first, then every finding with the requirement, action, status and photos.
-
 ### Work we have done
 - Netherlands, Maasvlakte Offshore monopiles: client representative at the manufacturer.
 - Italy, Bergamo and Trieste Offshore structures to DNV, offshore crane structures at a shipyard.
@@ -85,7 +85,7 @@ Net prices. Invoiced in EUR or PLN. We confirm scope and price before the job.
 Remote: WPS and WPQR, welder qualifications, material certificates, NDT plan, ITP or final dossier. List of gaps with the clause of the standard within 3 working days. Ask for this
 
 #### Inspection day in Poland
-Up to 8 hours at the manufacturer, summary the same day, full report within 48 hours. Travel up to 150 km from Kraków included, further by distance. Ask for this
+Up to 8 hours at the manufacturer, summary the same day, full report within 48 hours. Travel included: €550 within 150 km of Kraków, up to €750 further away. Travel to the coast is quoted separately. Ask for this
 
 #### Inspection abroad
 Plus travel and accommodation at cost. By car: DE, CZ, SK, AT, HU. By direct flight from Kraków: IT, NL, DK, NO, RO, BG and others. Ask for this
@@ -164,8 +164,8 @@ See sample reports
 Want us to check whether your order covers this? Get in touch
 
 ### What it costs
-Wrocław · 240 km from Kraków, straight line
-- Travel included, the exact price depends on the distance
+Wrocław · 235 km from Kraków, straight line
+- Travel included. The further from Kraków, the closer to the upper price
 - Up to 8 hours on site: welds, dimensions, documents, packing
 - Summary the same day, full report within 48 hours
 Net prices. You get a fixed price by e-mail before you book. Full price list
@@ -173,7 +173,7 @@ Net prices. You get a fixed price by e-mail before you book. Full price list
 ### Price list, net
 | Service | Price | What you get |
 |---|---|---|
-| Inspection day in Poland | €550–750 | Up to 8 hours at the manufacturer, summary the same day, full report within 48 hours. Travel up to 150 km from Kraków included, further by distance. |
+| Inspection day in Poland | €550–750 | Up to 8 hours at the manufacturer, summary the same day, full report within 48 hours. Travel included: €550 within 150 km of Kraków, up to €750 further away. Travel to the coast is quoted separately. |
 | Inspection abroad | €750–950 / day | Plus travel and accommodation at cost. By car: DE, CZ, SK, AT, HU. By direct flight from Kraków: IT, NL, DK, NO, RO, BG and others. |
 | Pressure test witness | from €390 | Up to 4 hours at a manufacturer in Poland, with our own check gauge. Record with Pt, holding time and result. |
 | Document review | €250–450 | Remote: WPS and WPQR, welder qualifications, material certificates, NDT plan, ITP or final dossier. List of gaps with the clause of the standard within 3 working days. |
@@ -297,8 +297,8 @@ EXC2 and EXC3 in detail: NDT extent, hold times, coordinator
 Want us to check your order text? Write to us
 
 ### What does a visit to your supplier cost?
-Wrocław · 240 km from Kraków, straight line
-- Travel included, the exact price depends on the distance
+Wrocław · 235 km from Kraków, straight line
+- Travel included. The further from Kraków, the closer to the upper price
 - Up to 8 hours on site: welds, dimensions, documents, packing
 - Summary the same day, full report within 48 hours
 Net prices. You get a fixed price by e-mail before you book. Full price list
@@ -1246,11 +1246,19 @@ Sprawdzamy pracę Twojego dostawcy w Twoim imieniu i mówimy, co jest gotowe do 
 - Polska od 550 €/dzień, za granicą od 750 €/dzień + podróż
 
 ### Ile kosztuje wizyta u Twojego dostawcy?
-Wrocław · 240 km od Krakowa w linii prostej
-- Dojazd w cenie, dokładna kwota zależy od odległości
+Wrocław · 235 km od Krakowa w linii prostej
+- Dojazd w cenie. Im dalej od Krakowa, tym bliżej górnej kwoty
 - Do 8 godzin na miejscu: spoiny, wymiary, dokumenty, pakowanie
 - Podsumowanie tego samego dnia, pełny raport do 48 godzin
 Ceny netto. Stałą cenę dostajesz e-mailem przed zleceniem. Pełny cennik
+
+### Tego samego dnia: podsumowanie
+Krótki e-mail po wizycie. Przykład, dane fikcyjne.
+
+#### Kontrola przed wysyłką: kolektory i wiązki rur
+
+### Do 48 godzin: pełny raport
+Najpierw wynik, potem każde ustalenie z wymaganiem, działaniem, statusem i zdjęciami.
 
 ### Co sprawdzamy podczas krótkiej wizyty
 
@@ -1286,14 +1294,6 @@ Porównujemy wykaz wymaganych dokumentów z przekazaną teczką odbiorową. Wska
 - 3 Wizyta u dostawcy Zwykle 4 do 8 godzin na miejscu. Ustalenia na bieżąco z dostawcą i z Tobą.
 - 4 Raport ze zdjęciami Podsumowanie w dniu wizyty: co sprawdzono, co jest otwarte i co wymaga Twojej decyzji. Pełny raport do 48 godzin.
 
-### Tego samego dnia: podsumowanie
-Krótki e-mail po wizycie. Przykład, dane fikcyjne.
-
-#### Kontrola przed wysyłką: kolektory i wiązki rur
-
-### Do 48 godzin: pełny raport
-Najpierw wynik, potem każde ustalenie z wymaganiem, działaniem, statusem i zdjęciami.
-
 ### Co już robiliśmy
 - Holandia, Maasvlakte Monopale offshore: przedstawiciel klienta u wytwórcy.
 - Włochy, Bergamo i Triest Konstrukcje offshore według DNV, konstrukcje dźwigów offshore w stoczni.
@@ -1318,12 +1318,12 @@ Ceny netto. Fakturujemy w EUR lub PLN. Zakres i cenę potwierdzamy przed zleceni
 Zdalnie: WPS i WPQR, kwalifikacje spawaczy, atesty, plan NDT, ITP lub teczka końcowa. Lista braków z odniesieniem do normy w 3 dni robocze. Zapytaj o to
 
 #### Dzień inspekcji w Polsce
-Do 8 godzin u wytwórcy, podsumowanie tego samego dnia, pełny raport do 48 godzin. Dojazd do 150 km od Krakowa w cenie, dalszy według odległości. Zapytaj o to
+Do 8 godzin u wytwórcy, podsumowanie tego samego dnia, pełny raport do 48 godzin. Dojazd w cenie: do 150 km od Krakowa 550 €, dalej do 750 €. Dojazd nad morze wyceniamy osobno. Zapytaj o to
 
 #### Inspekcja za granicą
 Plus koszty podróży i noclegu według rzeczywistych kosztów. Samochodem: DE, CZ, SK, AT, HU. Lotem bezpośrednim z Krakowa: m.in. IT, NL, DK, NO, RO, BG. Zapytaj o to
 
-#### Świadek próby ciśnieniowej
+#### Udział w próbie ciśnieniowej
 Do 4 godzin u wytwórcy w Polsce, z własnym manometrem kontrolnym. Protokół z wartością Pt, czasem utrzymania i wynikiem. Zapytaj o to
 
 #### Testy i egzaminy spawaczy
@@ -1354,7 +1354,7 @@ Zwykle w ciągu kilku dni roboczych. Napisz termin, potwierdzimy dostępność.
 Badania wizualne tak (VT 2 według EN ISO 9712). RT, UT, MT i PT wykonuje laboratorium; sprawdzamy zakres i raporty, a na życzenie jesteśmy świadkiem.
 
 #### Czy pracujecie dla agencji inspekcyjnych i pośredników w produkcji?
-Tak. Bierzemy pojedyncze wizyty w Polsce i w krajach obok jako Twój podwykonawca. Raport piszemy na Twoim wzorze, a z Twoim klientem kontaktujemy się tylko przez Ciebie. Prześlij plan kontroli i termin.
+Tak. Bierzemy pojedyncze wizyty w Polsce i w krajach sąsiednich jako Twój podwykonawca. Raport piszemy na Twoim wzorze, a z Twoim klientem kontaktujemy się tylko przez Ciebie. Prześlij plan kontroli i termin.
 
 ---
 
@@ -1372,7 +1372,7 @@ W zaznaczonym kręgu dzień inspekcji kosztuje od 550 € z dojazdem.
 ### Kiedy przyjechać
 Najlepiej w jednym z trzech momentów produkcji.
 - Pierwsze spoiny Najtańszy moment na zmiany: technologia, parametry, uprawnienia spawaczy.
-- Jedna wizyta? Wybierz tę Przed malowaniem Spoiny i wymiary są jeszcze widoczne. Po malowaniu wady znikają pod farbą.
+- Jedna wizyta? Wybierz tę Przed malowaniem Spoiny i wymiary są jeszcze widoczne. Po malowaniu części wad już nie widać.
 - Przed załadunkiem Kompletność, oznaczenia, pakowanie i dokumenty, zanim wyjedzie ciężarówka.
 
 ### Co sprawdzamy na miejscu
@@ -1397,8 +1397,8 @@ Zobacz przykładowe raporty
 Chcesz, żebyśmy sprawdzili, czy Twoje zamówienie to obejmuje? Napisz
 
 ### Ile to kosztuje
-Wrocław · 240 km od Krakowa w linii prostej
-- Dojazd w cenie, dokładna kwota zależy od odległości
+Wrocław · 235 km od Krakowa w linii prostej
+- Dojazd w cenie. Im dalej od Krakowa, tym bliżej górnej kwoty
 - Do 8 godzin na miejscu: spoiny, wymiary, dokumenty, pakowanie
 - Podsumowanie tego samego dnia, pełny raport do 48 godzin
 Ceny netto. Stałą cenę dostajesz e-mailem przed zleceniem. Pełny cennik
@@ -1406,9 +1406,9 @@ Ceny netto. Stałą cenę dostajesz e-mailem przed zleceniem. Pełny cennik
 ### Cennik, ceny netto
 | Usługa | Cena | Co obejmuje |
 |---|---|---|
-| Dzień inspekcji w Polsce | 550–750 € | Do 8 godzin u wytwórcy, podsumowanie tego samego dnia, pełny raport do 48 godzin. Dojazd do 150 km od Krakowa w cenie, dalszy według odległości. |
+| Dzień inspekcji w Polsce | 550–750 € | Do 8 godzin u wytwórcy, podsumowanie tego samego dnia, pełny raport do 48 godzin. Dojazd w cenie: do 150 km od Krakowa 550 €, dalej do 750 €. Dojazd nad morze wyceniamy osobno. |
 | Inspekcja za granicą | 750–950 € / dzień | Plus koszty podróży i noclegu według rzeczywistych kosztów. Samochodem: DE, CZ, SK, AT, HU. Lotem bezpośrednim z Krakowa: m.in. IT, NL, DK, NO, RO, BG. |
-| Świadek próby ciśnieniowej | od 390 € | Do 4 godzin u wytwórcy w Polsce, z własnym manometrem kontrolnym. Protokół z wartością Pt, czasem utrzymania i wynikiem. |
+| Udział w próbie ciśnieniowej | od 390 € | Do 4 godzin u wytwórcy w Polsce, z własnym manometrem kontrolnym. Protokół z wartością Pt, czasem utrzymania i wynikiem. |
 | Przegląd dokumentacji | 250–450 € | Zdalnie: WPS i WPQR, kwalifikacje spawaczy, atesty, plan NDT, ITP lub teczka końcowa. Lista braków z odniesieniem do normy w 3 dni robocze. |
 | Audyt dostawcy lub weryfikacja oferenta | od 550 € | Dzień u wytwórcy w Polsce z raportem oceny dla kupującego. Za granicą według stawki dziennej plus koszty podróży. |
 | Nadzór nad zamówieniem | 1 490–2 490 € | Plan kontroli, przegląd dokumentacji, do dwóch wizyt (start produkcji i odbiór), raport postępu produkcji, zamknięcie NCR i zwolnienie do wysyłki. |
@@ -1432,7 +1432,7 @@ Całą Polskę. Siedziba w Krakowie, Śląsk jest blisko. Dojazd na Wybrzeże wy
 Nie wydajemy certyfikatów jednostki notyfikowanej i nie wykonujemy sami badań RT, UT, MT ani PT; robi je laboratorium. Możemy przygotować dokumenty, a zakres badań i raporty laboratorium sprawdzamy.
 
 #### Czy pracujecie dla agencji inspekcyjnych i pośredników w produkcji?
-Tak. Bierzemy pojedyncze wizyty w Polsce i w krajach obok jako Twój podwykonawca. Raport piszemy na Twoim wzorze, a z Twoim klientem kontaktujemy się tylko przez Ciebie. Prześlij plan kontroli i termin.
+Tak. Bierzemy pojedyncze wizyty w Polsce i w krajach sąsiednich jako Twój podwykonawca. Raport piszemy na Twoim wzorze, a z Twoim klientem kontaktujemy się tylko przez Ciebie. Prześlij plan kontroli i termin.
 
 #### Czy sprawdzicie dostawcę przed zamówieniem?
 Tak. W jednodniowym audycie sprawdzamy certyfikaty, nadzór spawalniczy, spawaczy, WPQR, wyposażenie i identyfikowalność materiału. Od 550 € netto. Pytania są na naszej liście kontrolnej.
@@ -1446,7 +1446,7 @@ Jedziemy do wytwórcy za Ciebie i sprawdzamy spoiny, wymiary, powłokę i dokume
 
 ### Kiedy wizyta daje najwięcej
 - Pierwsze gotowe elementy Montaż, grubości spoin i technologia na pierwszych belkach lub słupach. Błąd znaleziony tutaj nie powtórzy się w całej serii.
-- Tylko jedna wizyta? Ta Przed malowaniem Spoiny, otwory, krawędzie i wymiary są jeszcze widoczne. Po malowaniu wady znikają pod farbą.
+- Tylko jedna wizyta? Ta Przed malowaniem Spoiny, otwory, krawędzie i wymiary są jeszcze widoczne. Po malowaniu części wad już nie widać.
 - Przed załadunkiem Liczba sztuk i oznaczenia z listą, grubość powłoki, pakowanie i dokumenty.
 
 ### Co sprawdzamy na hali
@@ -1480,8 +1480,8 @@ EXC2 i EXC3 w szczegółach: zakres NDT, czas przed badaniem, koordynator
 Mamy sprawdzić treść zamówienia? Napisz do nas
 
 ### Ile kosztuje wizyta u Twojego dostawcy?
-Wrocław · 240 km od Krakowa w linii prostej
-- Dojazd w cenie, dokładna kwota zależy od odległości
+Wrocław · 235 km od Krakowa w linii prostej
+- Dojazd w cenie. Im dalej od Krakowa, tym bliżej górnej kwoty
 - Do 8 godzin na miejscu: spoiny, wymiary, dokumenty, pakowanie
 - Podsumowanie tego samego dnia, pełny raport do 48 godzin
 Ceny netto. Stałą cenę dostajesz e-mailem przed zleceniem. Pełny cennik
@@ -1519,11 +1519,19 @@ Wir prüfen die Arbeit Ihres Lieferanten in Ihrem Auftrag und sagen Ihnen, was v
 - Polen ab 550 €/Tag, Ausland ab 750 €/Tag zzgl. Reise
 
 ### Was kostet ein Besuch bei Ihrem Lieferanten?
-Breslau · 240 km Luftlinie von Krakau
-- Anfahrt inklusive, der genaue Preis hängt von der Entfernung ab
+Breslau · 235 km Luftlinie von Krakau
+- Anfahrt inklusive. Je weiter von Krakau, desto näher am oberen Preis
 - Bis zu 8 Stunden vor Ort: Nähte, Maße, Unterlagen, Verpackung
 - Zusammenfassung am selben Tag, vollständiger Bericht in 48 Stunden
 Nettopreise. Den festen Preis erhalten Sie per E-Mail vor dem Auftrag. Ganze Preisliste
+
+### Am selben Tag: die Zusammenfassung
+Eine kurze E-Mail nach dem Besuch. Beispiel mit erfundenen Daten.
+
+#### Inspektion vor dem Versand: Sammler und Rohrbündel
+
+### In 48 Stunden: der vollständige Bericht
+Zuerst das Ergebnis, dann jeder Befund mit Anforderung, Maßnahme, Status und Fotos.
 
 ### Was wir bei einem kurzen Besuch prüfen
 
@@ -1558,14 +1566,6 @@ Wir vergleichen die Liste der geforderten Dokumente mit der übergebenen Abnahme
 - 3 Besuch beim Lieferanten Meist 4 bis 8 Stunden vor Ort. Befunde werden laufend mit dem Lieferanten und mit Ihnen abgestimmt.
 - 4 Bericht mit Fotos Zusammenfassung am selben Tag: was geprüft wurde, was offen ist und was Ihre Entscheidung braucht. Vollständiger Bericht innerhalb von 48 Stunden.
 
-### Am selben Tag: die Zusammenfassung
-Eine kurze E-Mail nach dem Besuch. Beispiel mit erfundenen Daten.
-
-#### Inspektion vor dem Versand: Sammler und Rohrbündel
-
-### In 48 Stunden: der vollständige Bericht
-Zuerst das Ergebnis, dann jeder Befund mit Anforderung, Maßnahme, Status und Fotos.
-
 ### Was wir schon gemacht haben
 - Niederlande, Maasvlakte Offshore-Monopiles: Vertreter des Kunden beim Hersteller.
 - Italien, Bergamo und Triest Offshore-Strukturen nach DNV, Offshore-Kranstrukturen auf einer Werft.
@@ -1590,7 +1590,7 @@ Nettopreise. Rechnung in EUR oder PLN. Umfang und Preis bestätigen wir vor dem 
 Aus der Ferne: WPS und WPQR, Schweißerprüfungen, Zeugnisse, ZfP-Plan, ITP oder Enddokumentation. Mängelliste mit Normverweis in 3 Arbeitstagen. Anfragen
 
 #### Inspektionstag in Polen
-Bis zu 8 Stunden beim Hersteller, Zusammenfassung am selben Tag, vollständiger Bericht innerhalb von 48 Stunden. Anfahrt bis 150 km ab Krakau inklusive, darüber nach Entfernung. Anfragen
+Bis zu 8 Stunden beim Hersteller, Zusammenfassung am selben Tag, vollständiger Bericht innerhalb von 48 Stunden. Anfahrt inklusive: bis 150 km ab Krakau 550 €, darüber bis 750 €. Fahrten an die Küste bieten wir gesondert an. Anfragen
 
 #### Inspektion im Ausland
 Zuzüglich Reise- und Übernachtungskosten nach Aufwand. Mit dem Auto: DE, CZ, SK, AT, HU. Direktflug ab Krakau: u. a. IT, NL, DK, NO, RO, BG. Anfragen
@@ -1669,8 +1669,8 @@ Beispielberichte ansehen
 Sollen wir prüfen, ob Ihre Bestellung das abdeckt? Schreiben Sie uns
 
 ### Was es kostet
-Breslau · 240 km Luftlinie von Krakau
-- Anfahrt inklusive, der genaue Preis hängt von der Entfernung ab
+Breslau · 235 km Luftlinie von Krakau
+- Anfahrt inklusive. Je weiter von Krakau, desto näher am oberen Preis
 - Bis zu 8 Stunden vor Ort: Nähte, Maße, Unterlagen, Verpackung
 - Zusammenfassung am selben Tag, vollständiger Bericht in 48 Stunden
 Nettopreise. Den festen Preis erhalten Sie per E-Mail vor dem Auftrag. Ganze Preisliste
@@ -1678,7 +1678,7 @@ Nettopreise. Den festen Preis erhalten Sie per E-Mail vor dem Auftrag. Ganze Pre
 ### Preisliste, netto
 | Leistung | Preis | Was enthalten ist |
 |---|---|---|
-| Inspektionstag in Polen | 550–750 € | Bis zu 8 Stunden beim Hersteller, Zusammenfassung am selben Tag, vollständiger Bericht innerhalb von 48 Stunden. Anfahrt bis 150 km ab Krakau inklusive, darüber nach Entfernung. |
+| Inspektionstag in Polen | 550–750 € | Bis zu 8 Stunden beim Hersteller, Zusammenfassung am selben Tag, vollständiger Bericht innerhalb von 48 Stunden. Anfahrt inklusive: bis 150 km ab Krakau 550 €, darüber bis 750 €. Fahrten an die Küste bieten wir gesondert an. |
 | Inspektion im Ausland | 750–950 € / Tag | Zuzüglich Reise- und Übernachtungskosten nach Aufwand. Mit dem Auto: DE, CZ, SK, AT, HU. Direktflug ab Krakau: u. a. IT, NL, DK, NO, RO, BG. |
 | Zeuge der Druckprüfung | ab 390 € | Bis zu 4 Stunden bei einem Hersteller in Polen, mit eigenem Kontrollmanometer. Protokoll mit Prüfdruck, Haltezeit und Ergebnis. |
 | Prüfung der Unterlagen | 250–450 € | Aus der Ferne: WPS und WPQR, Schweißerprüfungen, Zeugnisse, ZfP-Plan, ITP oder Enddokumentation. Mängelliste mit Normverweis in 3 Arbeitstagen. |
@@ -1752,8 +1752,8 @@ EXC2 und EXC3 im Detail: ZfP-Umfang, Wartezeiten, Schweißaufsicht
 Sollen wir Ihren Bestelltext prüfen? Schreiben Sie uns
 
 ### Was kostet ein Besuch bei Ihrem Lieferanten?
-Breslau · 240 km Luftlinie von Krakau
-- Anfahrt inklusive, der genaue Preis hängt von der Entfernung ab
+Breslau · 235 km Luftlinie von Krakau
+- Anfahrt inklusive. Je weiter von Krakau, desto näher am oberen Preis
 - Bis zu 8 Stunden vor Ort: Nähte, Maße, Unterlagen, Verpackung
 - Zusammenfassung am selben Tag, vollständiger Bericht in 48 Stunden
 Nettopreise. Den festen Preis erhalten Sie per E-Mail vor dem Auftrag. Ganze Preisliste
