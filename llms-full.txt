@@ -3567,3 +3567,163 @@ Zapytanie o inspekcję
  Inżynier odlewnictwa i spawalnictwa AGH w Krakowie, Politechnika Wrocławska Międzynarodowy inżynier spawalnik (IWE) Gliwice, dyplom z 2023 r., bezterminowo Badania wizualne VT 2, EN ISO 9712, sektor wielobranżowy, z zatwierdzeniem PED Ważne do maja 2028 SCC dla kadry kierowniczej Ważne do września 2028 VCA dla kadry kierowniczej (VOL) Ważne do lutego 2036 Dane firmy
  Firma Jan Tabaczyński, SpecVisit Adres ul. Piaskowa 12, 64-300 Nowy Tomyśl, Polska NIP 7882029900 Wyjazdy na inspekcje z Krakowa E-mail contact@specvisit.com Prywatność
  Zbieramy tylko to, co wpiszesz w formularzu, i używamy tego wyłącznie do odpowiedzi. Polityka prywatności
+
+## Welding supplier audit checklist in Excel | SpecVisit
+URL: https://specvisit.com/welding-supplier-audit-checklist/
+
+ Welding supplier audit checklist
+ 24 questions that show in one day whether a workshop can make your product. The sheet adds up the score and says stop when a key answer is “no”.
+ Download checklist (Excel) Price of an audit in Poland
+ No sign-up and no e-mail needed.
+ Example with invented data.
+ Welding supplier audit
+ Product
+ Pipe supports, S355J2, EXC2
+ Result
+ 77 %
+ Decision
+ Order with conditions
+ Question What we saw Score
+ Responsible welding coordinator IWT, in the workshop every day 2
+ Welder certificates PF position missing for one welder 1
+ Three parts traced to the certificate All three traced in 12 minutes 2
+ Waiting time before NDT End of welding missing in two reports 1
+ Hold points for the buyer No hold points for the buyer 0
+ 77 % means an order with conditions. Before welding starts, the supplier adds the buyer’s hold points to the inspection plan and qualifies one welder for the PF position.
+ Six questions that stop the order
+ 1 Does the certificate cover your product?
+ Check the scope, the address and the expiry date. A certificate for steel structures says nothing about pressure piping.
+ 2 Is there a responsible welding coordinator?
+ Ask for the name, the proof of knowledge and the hours on site. Someone who comes once a month does not supervise your order.
+ 3 Do the welder certificates cover your hardest joint?
+ Compare process, position, thickness, diameter and material group with the drawing.
+ 4 Is there a WPQR for your material and process?
+ If not, a new qualification uses up part of your delivery time.
+ 5 Can three parts be traced to the certificate?
+ Pick the parts yourself, from the floor, not from a prepared folder.
+ 6 Are the NDT staff certified?
+ EN ISO 9712 for the method, plus a written procedure. This also applies to a subcontracted laboratory.
+ How to read the result
+ Result Decision
+ One of the six answers is 0 Do not order yet
+ 80 % or more, and no stop question below 2 Can order
+ 60 to 79 %, or a stop question with 1 Order with conditions, written in the order
+ Below 60 % Do not order yet
+ The limits are a suggestion, not a standard. You can change them in the sheet.
+ We can do the audit for you
+ One day at a manufacturer in Poland, from €550 net. You get an assessment report with photos and a clear recommendation: order, order with conditions, or look for another supplier.
+ Check the price for your supplier Ask for a date
+ Short answers
+ How long does a supplier audit take?
+ One day on site for one product group. Ask for the certificates and WPQRs beforehand, so the day is spent in the workshop.
+ Is an ISO 9001 certificate enough?
+ No. It does not say how welding is controlled. For that, ask about EN ISO 3834 , and for steel structures also about EN 1090 .
+ What if the supplier refuses an audit?
+ Ask for the certificates, the WPQRs for your material and the dossier of a finished order. If you do not get those either, that is an answer too.
+ Does an audit replace inspection during production?
+ No. It shows whether the workshop is able to make the product, not how your order was made. For that there is a check before shipping .
+
+1. Does the certificate cover this product, this process and this address? (EN ISO 3834, EN 1090-1 or PED certificate: scope, address, expiry date)
+2. Is there free capacity for your order? (Orders in production, shift plan, delivery dates of current orders)
+3. Which work goes to subcontractors, and who checks it? (List of subcontractors, acceptance records for their work)
+4. Did someone review the technical requirements of the order? (Signed review with open points and dates)
+5. Do the drawings in the workshop have the latest revision? (Pick two drawings at the workstations and compare them with the list)
+6. Is there an inspection plan with hold points for the buyer? (ITP of a current order, signatures at the hold points)
+7. Is there a responsible welding coordinator with proof of knowledge? (Name, IWE, IWT or other proof to EN ISO 14731, hours on site)
+8. Do the welder certificates cover your hardest joint? (EN ISO 9606-1: process, position, thickness, diameter, material group)
+9. Are the certificates confirmed every six months? (Signatures of the coordinator, expiry dates)
+10. Is there a WPQR for each process and material group in your order? (EN ISO 15614-1: range of thickness, material, heat input, impact tests)
+11. Do the welders have the WPS at the workplace and keep to it? (Measure current, voltage and preheat at one workstation)
+12. Are preheating and heat treatment recorded? (Chart, thermocouple positions, calibration of the recorder)
+13. Can the workshop trace three parts to the 3.1 certificate? (Pick the parts yourself, from the floor)
+14. Are stainless and carbon steel kept apart? (Tools, racks, grinding discs, slings)
+15. Are consumables stored, dried and issued as the manufacturer requires? (Temperature and humidity in the store, oven log, open packages)
+16. Are the welding machines checked at fixed intervals? (Stickers, records of current and voltage checks)
+17. Do the measuring instruments have a valid calibration? (Pick three: weld gauge, pressure gauge, thermometer)
+18. Can the cranes, the space and the test equipment handle your product? (Weight, dimensions, test pressure, coating area)
+19. Are the NDT staff certified for the method, also at the subcontractor? (EN ISO 9712 certificates, sector, written procedures)
+20. Are welds tested after the required waiting time and before coating? (End of welding and time of testing in one report)
+21. Can you find the weld that an old NDT report describes? (Pick one report and go to the weld map)
+22. Do three closed non-conformities show the cause and proof of repair? (NCR register, repair instruction, new test)
+23. Is the final dossier of a similar order complete? (Certificates, weld map, NDT reports, test records, declaration)
+24. Are finished goods protected, marked and packed to a list? (End caps, marking, packing list, photos)
+
+## Audyt dostawcy: lista kontrolna w Excelu | SpecVisit
+URL: https://specvisit.com/pl/audyt-dostawcy-spawalnictwo-lista-kontrolna/
+
+ Audyt dostawcy: lista kontrolna dla spawalnictwa
+ 24 pytania, które w jeden dzień pokażą, czy zakład poradzi sobie z Twoim wyrobem. Arkusz liczy wynik i mówi „stop”, gdy kluczowa odpowiedź brzmi „nie”.
+ Pobierz listę (Excel) Cena audytu w Polsce
+ Bez rejestracji i bez podawania e-maila.
+ Przykład ze zmyślonymi danymi.
+ Audyt dostawcy: spawalnictwo
+ Wyrób
+ Podpory rurociągów, S355J2, EXC2
+ Wynik
+ 77 %
+ Decyzja
+ Zamówienie z warunkami
+ Pytanie Co widzieliśmy Ocena
+ Odpowiedzialny nadzór spawalniczy IWT, codziennie na hali 2
+ Uprawnienia spawaczy Jednemu spawaczowi brakuje pozycji PF 1
+ Trzy części i ich atesty Wszystkie trzy znalezione w 12 minut 2
+ Czas oczekiwania przed NDT W dwóch protokołach brak końca spawania 1
+ Punkty zatrzymania dla kupującego Brak punktów zatrzymania dla kupującego 0
+ 77 % oznacza zamówienie z warunkami. Przed spawaniem dostawca dopisze do planu kontroli punkty zatrzymania dla kupującego i uzupełni jednemu spawaczowi uprawnienia o pozycję PF.
+ Sześć pytań, które zatrzymują zamówienie
+ 1 Czy certyfikat obejmuje Twój wyrób?
+ Sprawdź zakres, adres i datę ważności. Certyfikat na konstrukcje stalowe nic nie mówi o rurociągach ciśnieniowych.
+ 2 Czy jest odpowiedzialny nadzór spawalniczy?
+ Zapytaj o nazwisko, dowód wiedzy i godziny w zakładzie. Ktoś, kto przyjeżdża raz w miesiącu, nie nadzoruje Twojego zamówienia.
+ 3 Czy uprawnienia spawaczy obejmują najtrudniejsze złącze?
+ Porównaj z rysunkiem proces, pozycję, grubość, średnicę i grupę materiałową.
+ 4 Czy jest WPQR na Twój materiał i proces?
+ Jeśli nie, nowa kwalifikacja zabierze część czasu dostawy.
+ 5 Czy da się dojść od trzech części do atestu?
+ Wybierz części samodzielnie, z hali, a nie z przygotowanego segregatora.
+ 6 Czy personel NDT ma certyfikaty?
+ EN ISO 9712 na daną metodę i pisemna procedura. Dotyczy to też laboratorium podwykonawcy.
+ Jak czytać wynik
+ Wynik Decyzja
+ Jedna z sześciu odpowiedzi to 0 Jeszcze nie zamawiać
+ 80 % lub więcej i każde pytanie STOP z oceną 2 Można zamawiać
+ 60–79 % albo pytanie STOP z oceną 1 Zamówienie z warunkami, wpisanymi do zamówienia
+ Poniżej 60 % Jeszcze nie zamawiać
+ Progi to propozycja, a nie norma. Możesz je zmienić w arkuszu.
+ Możemy zrobić audyt za Ciebie
+ Dzień u wytwórcy w Polsce, od 550 € netto. Dostajesz raport z oceną i zdjęciami oraz jasną rekomendację: zamawiać, zamawiać z warunkami albo szukać innego dostawcy.
+ Sprawdź cenę dla swojego dostawcy Zapytaj o termin
+ Krótkie odpowiedzi
+ Ile trwa audyt dostawcy?
+ Jeden dzień na miejscu dla jednej grupy wyrobów. Poproś wcześniej o certyfikaty i WPQR, wtedy dzień zostaje na halę.
+ Czy certyfikat ISO 9001 wystarczy?
+ Nie. Nie mówi, jak zakład panuje nad spawaniem. O to pytaj przez EN ISO 3834 , a przy konstrukcjach stalowych także EN 1090 .
+ Co, jeśli dostawca odmawia audytu?
+ Poproś o certyfikaty, WPQR na Twój materiał i dokumentację zakończonego zamówienia. Jeśli i tego nie dostaniesz, to też jest odpowiedź.
+ Czy audyt zastępuje kontrolę w produkcji?
+ Nie. Pokazuje, czy zakład potrafi zrobić wyrób, a nie jak zrobił Twoje zamówienie. Od tego jest kontrola przed wysyłką .
+
+1. Czy certyfikat obejmuje ten wyrób, ten proces i ten adres? (Certyfikat EN ISO 3834, EN 1090-1 lub PED: zakres, adres, data ważności)
+2. Czy zakład ma wolne moce na Twoje zamówienie? (Zamówienia w produkcji, plan zmian, terminy bieżących dostaw)
+3. Które prace idą do podwykonawców i kto je sprawdza? (Lista podwykonawców, protokoły odbioru ich prac)
+4. Czy ktoś przejrzał wymagania techniczne zamówienia? (Podpisany przegląd z otwartymi punktami i datami)
+5. Czy rysunki na hali mają aktualną rewizję? (Wybierz dwa rysunki ze stanowisk i porównaj z wykazem)
+6. Czy jest plan kontroli z punktami zatrzymania dla kupującego? (ITP bieżącego zamówienia, podpisy w punktach zatrzymania)
+7. Czy jest odpowiedzialny nadzór spawalniczy z potwierdzoną wiedzą? (Nazwisko, IWE, IWT lub inny dowód wg EN ISO 14731, godziny w zakładzie)
+8. Czy uprawnienia spawaczy obejmują Twoje najtrudniejsze złącze? (EN ISO 9606-1: proces, pozycja, grubość, średnica, grupa materiałowa)
+9. Czy uprawnienia są potwierdzane co sześć miesięcy? (Podpisy nadzoru, daty ważności)
+10. Czy jest WPQR na każdy proces i grupę materiałową z zamówienia? (EN ISO 15614-1: zakres grubości, materiał, energia liniowa, udarność)
+11. Czy spawacze mają WPS na stanowisku i go przestrzegają? (Zmierz prąd, napięcie i podgrzewanie na jednym stanowisku)
+12. Czy podgrzewanie i obróbka cieplna są zapisywane? (Wykres, położenie termoelementów, wzorcowanie rejestratora)
+13. Czy zakład dojdzie od trzech części do atestu 3.1? (Wybierz części samodzielnie, z hali)
+14. Czy stal nierdzewna i czarna są rozdzielone? (Narzędzia, regały, tarcze, zawiesia)
+15. Czy materiały dodatkowe są przechowywane, suszone i wydawane według wymagań producenta? (Temperatura i wilgotność w magazynie, zapisy suszenia, otwarte opakowania)
+16. Czy spawarki są regularnie sprawdzane? (Naklejki, zapisy kontroli prądu i napięcia)
+17. Czy przyrządy pomiarowe mają ważne wzorcowanie? (Wybierz trzy: spoinomierz, manometr, termometr)
+18. Czy suwnice, miejsce i stanowisko prób wystarczą na Twój wyrób? (Masa, wymiary, ciśnienie próby, malarnia)
+19. Czy personel NDT ma certyfikaty na daną metodę, także u podwykonawcy? (Certyfikaty EN ISO 9712, sektor, pisemne procedury)
+20. Czy spoiny są badane po wymaganym czasie i przed malowaniem? (Koniec spawania i godzina badania w jednym protokole)
+21. Czy znajdziesz spoinę opisaną w starym protokole NDT? (Wybierz jeden protokół i sprawdź mapę spoin)
+22. Czy trzy zamknięte niezgodności mają przyczynę i dowód naprawy? (Rejestr NCR, instrukcja naprawy, ponowne badanie)
+23. Czy dokumentacja końcowa podobnego zamówienia jest kompletna? (Atesty, mapa spoin, protokoły NDT, protokoły prób, deklaracja)
+24. Czy gotowe wyroby są zabezpieczone, oznaczone i spakowane według listy? (Zaślepki, oznaczenia, lista pakowa, zdjęcia)
