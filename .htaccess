@@ -22,7 +22,7 @@ RewriteRule ^(.*)$ https://specvisit.com/nl/ [R=301,L]
 RewriteCond %{HTTP_HOST} specvisit\.(eu|info|net)$ [NC]
 RewriteRule ^(.*)$ https://specvisit.com/ [R=301,L]
 # one address: https://specvisit.com without www (OVH: port 80 means plain http)
-RewriteCond %{HTTP_HOST} ^www\.specvisit\.com$ [NC]
+RewriteCond %{HTTP_HOST} ^(www|nowa)\.specvisit\.com$ [NC]
 RewriteRule ^(.*)$ https://specvisit.com/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^specvisit\.com$ [NC]
 RewriteCond %{SERVER_PORT} ^80$
